@@ -7,7 +7,6 @@ The tool allows to write rhythmic notation of each sound event within a sequence
 * or via a **topographic drum sequencer from the Eurorack module Grids**, which has recently been integrated into the tool thanks to the port in C++ code by Mutable Instruments and then to SuperCollider code (https://github.com/capital-G/sc-grids).
 
 
-
 ![ModuleRyhtme](https://user-images.githubusercontent.com/1010040/214558895-e615f5c4-7115-4f7e-bcf5-640e8ba9755a.jpg)
 
 Zoom on a part of the rhythm section within the Sequence view:
