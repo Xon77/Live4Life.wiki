@@ -1,3 +1,6 @@
+Time control is not rep- resented with x-time axis, but with multisliders, where you can draw a list of onset values or durations. Besides euclidean algorithms controlling rhythm, a topographic drum sequencer from the Eurorack module Grids has also been integrated into the tool thanks to the port in C++ code by Mutable Instruments and then to SuperCollider code (https://github.com/capital-G/sc-grids)
+
+
 Addition of multiple sliders to control Sc Grids and Euclidean variations :
 - ~proBjorGridsX, ~proBjorGridsY, ~gridsDens, ~proBjor3, ~proGridsBias, ~proBjor4, ~proWeight, ~proDrumType
 
