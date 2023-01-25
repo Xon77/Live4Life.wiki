@@ -1,0 +1,22 @@
+## **Motivations behind the spatial performance tool : _Live 4 Life_**
+
+### **A dream for Free and Open source living Art: _Free parties will survive_**
+
+Like the composer Francis Dhomont, my main concerns in music, art and life do not concern those of “pure music”, referring only to itself, but touch on extra-musical themes (capitalism, free parties, loneliness). 
+
+I could qualify my sound improvisations in the same way as Francis Dhomont does for his piece Phœnix XXI: “a music that is abstract in its realisation, but figurative in its intentionality”.
+
+I try to use free code as much as possible, in order to not reproduce and encourage this commercial world.
+
+Not wishing to adapt my ideas to a commercial product, I chose in 2011 to develop my own spatialised sound performance tool on the open source SuperCollider platform, with the ultimate goal of going beyond the simple sharing of listening or looking. Indeed, the ultimate objective was to tend towards a liberalisation of modes of creations, focusing more on doing it together outside the market and the sharing of creative practices open to all, by giving all the code developed over the years, like many artists who distribute their codes in open source, such as Fredrik Olofsson or CHDH with egregore or vivarium projects.
+
+I also have my contradictions and my development limits, in the sense that I also use commercial products, especially with controllers or the Mac computer. However, I try to tend towards free, at least in terms of software. Currently, I do not use Linux, because a lot of spatialisation systems I used were connected in ethernet with Dante, which does offer drivers only for Mac and Windows. The use of Linux would then have required the purchase of an expensive and bulky sound card. And, if I chose to use cheap and professional commer- cial physical controllers, it is so that anyone can make the tool their own, without having to build their own interfaces.
+
+According to Jacques T. Godbout, “the work of art is a gift because the gift, [...] is what confirms to one another that we are not things” [19]. How then to express this gift in music, electronic performance or digital art? Is showing or hearing an experience or a composition a sufficient form of expression and sharing? How to transmit more and create stronger links with others, by making the barrier that sepa- rates the researcher artist from the public fade and that the latter exchange their roles?
+
+My tool and technology practice aims to focus not just on what is created and entertainment, but on the how and how the work is done though code sharing and future training workshops or participative performance installations.
+
+On the grave of Karl Marx, there is the following epitaph: “The philosophers have only interpreted the world in vari- ous ways. The point however is to change it”.
+The development, promotion and almost exclu- sive use of open source software represented my utopian way of changing my world, however small, like a little dust to stop the capitalist machine.
+
+However, by persevering in this radical position, I have also excluded myself from the "world", because I no longer consider the profusion of electronic productions made with commercial software, even if I may like them, because they do not intrinsically transmit the idea of sharing and are not intended to put into questions dominant positions in society.
