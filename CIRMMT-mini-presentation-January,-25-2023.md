@@ -15,7 +15,7 @@ I also have my contradictions and my development limits, in the sense that I als
 According to Jacques T. Godbout, “the work of art is a gift because the gift, [...] is what confirms to one another that we are not things”. 
 * How then to express this gift in music, electronic performance or digital art? 
 * Is showing or hearing an experience or a composition a sufficient form of expression and sharing? 
-*How to transmit more and create stronger links with others, by making the barrier that separates the researcher artist from the public fade and that the latter exchange their roles?
+* How to transmit more and create stronger links with others, by making the barrier that separates the researcher artist from the public fade and that the latter exchange their roles?
 
 My tool and technology practice aims to focus not just on what is created and entertainment, but on the how and how the work is done though code sharing and future training workshops or participative performance installations.
 
