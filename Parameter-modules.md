@@ -6,6 +6,8 @@ The Sequence View determines sequences / streams of values for each parameter of
 * Space (5 modules)
 * FX (2 modules)
 
+![table](https://user-images.githubusercontent.com/1010040/214525513-a746171d-f912-4b77-999f-aaa83bd83d56.jpg)
+
 ![SeqB](https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg)
 
 ![ParO3](https://user-images.githubusercontent.com/1010040/214437395-1a049ef5-5872-4147-9912-1ad324c3d064.jpg)
