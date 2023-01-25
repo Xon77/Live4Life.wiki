@@ -22,6 +22,6 @@ The Sequence View determines sequences / streams of values for each parameter of
 
 ***
 
-<h3 align="center">Ambisonic effects</h3> 
+<h3 align="center">Ambisonic FX</h3> 
 
 ![FXA](https://user-images.githubusercontent.com/1010040/214522622-6c05708d-8ff0-4f01-8c3c-9aa11a23dd94.jpg)
