@@ -6,7 +6,7 @@ The Sequence View determines sequences / streams of values for each parameter of
 * Space (5 modules)
 * FX (2 modules)
 
-Sequences of parameters allow to create sequences of spa- tialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different ef- fect parameters on each loudspeaker.
+Sequences of parameters allow to create sequences of spa- tialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different effect parameters on each loudspeaker.
 
 ![SeqB](https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg)
 
