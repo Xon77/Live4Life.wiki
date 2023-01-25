@@ -6,4 +6,4 @@ Like the composer Francis Dhomont, my main concerns in music, art and life do no
 
 I could qualify my sound improvisations in the same way as Francis Dhomont does for his piece Phœnix XXI: “a music that is abstract in its realisation, but figurative in its intentionality”.
 
-I try to use free code as much as possible, so as not to reproduce and encour- age this commercial world.
+I try to use free code as much as possible, so as not to reproduce and encourage this commercial world.
