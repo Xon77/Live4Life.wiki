@@ -1,6 +1,6 @@
 <h3 align="center">Sequence View</h3> 
 
-The Sequence View determines sequences / streams of values for each parameter of the 4 main sections:
+The Sequence View determines sequences / streams of values (via patterns or algorithms) for each parameter of the 4 main sections:
 * Time (4 modules)
 * Spectrum (11 modules) 
 * Space (5 modules)
