@@ -56,7 +56,7 @@ What makes the difference with other spatialisation tools?
 
 **It is not only a spatialisation tool, but a whole sound creation system to play with sequences of parameters** (rhythm, spectrum, space and effects), **integrating spatialisation at different levels, both at the heart of each sound synthesis and each loudspeaker**.
 
-# **Links to excerpts**
+# **Links to concert excerpts**
 
-* [1-minute concert excerpt at Journées d’Informatique Musicale in 2019: Free parties will survive](https://youtu.be/gtzLdNBU2as)
-* [Parmegiani meets SuperCollider (excerpt)](https://youtu.be/PItu0WIPAFk)
+* [1-minute concert excerpt at Journées d’Informatique Musicale in 2019: _Free parties will survive_](https://youtu.be/gtzLdNBU2as)
+* [2'30 concert excerpt: _Parmegiani meets SuperCollider_](https://youtu.be/PItu0WIPAFk)
