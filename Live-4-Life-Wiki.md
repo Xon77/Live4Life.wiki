@@ -1,1 +1,1 @@
-# Welcome to the Live4Life wiki (in construction)!
+# Welcome to the Live 4 Life wiki (in construction)!
