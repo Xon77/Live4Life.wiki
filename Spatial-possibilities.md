@@ -1,6 +1,6 @@
 <h3 align="center"> Spatial modules </h3>
 
-<img width="798" alt="SpaModues" src="https://user-images.githubusercontent.com/1010040/214568871-f94e48e8-6394-4275-bf71-4124c19428c3.png">
+<img width="1045" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214569109-88dca51b-3958-490f-961f-8387cdd2d8ef.png">
 
 ***
 
