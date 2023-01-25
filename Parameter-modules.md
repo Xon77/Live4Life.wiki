@@ -1,6 +1,6 @@
 Sequences of parameters allow to create sequences of spatialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different effect parameters on each loudspeaker.
 
-<h3 align="center">Composing with sequences of parameters with the Sequence View</h3> 
+<h1 align="center">Composing with sequences of parameters with the Sequence View</h1> 
 
 The Sequence View determines patterns or algorithms for each parameter of the 4 main sections:
 * Time (4 modules)
@@ -18,7 +18,7 @@ Sequence view representing several parameter modules (summarised and detailed be
 
 ***
 
-<h3 align="center">To meet a multi-channel effect environment with FX Views</h3> 
+<h1 align="center">To meet a multi-channel effect environment with FX Views</h1> 
 
 **Spatialized sounds are then sent either to hardware outputs or to a layer of 5 multi-channel effects (distortions, filters, delays, pitch shifts, frequency shifts, reverberations, in series or in parallel) that have different kinds of (local) parameters according to the loudspeaker.** 
 
@@ -30,7 +30,7 @@ This approach, by adding different effects to each loudspeaker or changing the p
 
 ***
 
-<h3 align="center">Ambisonic FX</h3> 
+<h1 align="center">Ambisonic FX</h1> 
 
 **The space defined for each sound event** among different spatial control approaches or placements in a sound scene **can be eg. encoded ambisonically, reshaped and distorted by filtering or focussing on a region of the soundfield or by pushing or pressing the spatial imaging of sounds through the Ambisonic Toolkit** (http://www.ambisonictoolkit.net).
 
