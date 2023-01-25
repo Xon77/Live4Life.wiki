@@ -4,6 +4,8 @@
 
 ![ModuleRyhtme](https://user-images.githubusercontent.com/1010040/214558895-e615f5c4-7115-4f7e-bcf5-640e8ba9755a.jpg)
 
+# Recent additions
+
 Addition of multiple sliders to control Sc Grids and Euclidean variations :
 - ~proBjorGridsX, ~proBjorGridsY, ~gridsDens, ~proBjor3, ~proGridsBias, ~proBjor4, ~proWeight, ~proDrumType
 
