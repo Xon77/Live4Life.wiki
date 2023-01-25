@@ -26,7 +26,7 @@ However, by persevering in this radical position, I have also excluded myself fr
 
 ## **A research on how to link and associate rhythm and space of sound events with dynamic, finite event-based spatialisation**
 
-Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporaliity (rhythm, density, duration and amplitude) of spatialised sound events.
+Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporality (rhythm, density, duration and amplitude) of spatialised sound events.
 
 In **continuous input-based spatialisation**, you choose the position or trajectory of each continuous input (like in most spatialisation plugins such as Ircam Spat). It tends to create more simple and clear spatialisation.
 
