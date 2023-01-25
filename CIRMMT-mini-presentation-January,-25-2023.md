@@ -58,4 +58,5 @@ What makes the difference with other spatialisation tools?
 
 # **Links to excerpts**
 
-[Parmegiani meets SuperCollider (excerpt)](https://youtu.be/PItu0WIPAFk)
+* [1-minute concert excerpt at Journées d’Informatique Musicale in 2019: Free parties will survive](https://youtu.be/gtzLdNBU2as)
+* [Parmegiani meets SuperCollider (excerpt)](https://youtu.be/PItu0WIPAFk)
