@@ -23,7 +23,7 @@ Zoom on a part of the rhythm section within the Sequence view:
 
 ***
 
-# Recent additions
+# Raw Recent additions (To Do)
 
 Addition of multiple sliders to control Sc Grids and Euclidean variations :
 - ~proBjorGridsX, ~proBjorGridsY, ~gridsDens, ~proBjor3, ~proGridsBias, ~proBjor4, ~proWeight, ~proDrumType
