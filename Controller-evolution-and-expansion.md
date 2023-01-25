@@ -4,17 +4,17 @@
 
 ***
 
-### In 2019
+<h3 align="center"> in 2019 </h3>
 ![Controllers2019](https://user-images.githubusercontent.com/1010040/214438855-baa258d5-5722-4ea8-be2c-af517694dbdd.jpg)
 
 ***
 
-### In 2019 at JIM conference in Bayonne in France
+<h3 align="center"> in 2019 at JIM conference in Bayonne in France </h3>
 ![ConcertJIM](https://user-images.githubusercontent.com/1010040/214438921-436dc1bf-f46a-4aaf-87cb-a09cda82e8bc.jpg)
 
 ***
 
-### In 2018
+<h3 align="center"> in 2018 </h3>
 ![Controllers2018](https://user-images.githubusercontent.com/1010040/214438840-6f8d49fe-ddde-4e75-9597-9acc60454ab8.jpg)
 
 
