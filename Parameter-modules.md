@@ -32,7 +32,7 @@ This approach, by adding different effects to each loudspeaker or changing the p
 
 <h3 align="center">Ambisonic FX</h3> 
 
-The space defined for each sound event among different spatial control approaches or placements in a sound scene can be eg. encoded ambisonically, reshaped and distorted by filtering or focussing on a region of the soundfield or by pushing or pressing the spatial imaging of sounds through the Ambisonic Toolkit (http://www.ambisonictoolkit.net).
+**The space defined for each sound event** among different spatial control approaches or placements in a sound scene **can be eg. encoded ambisonically, reshaped and distorted by filtering or focussing on a region of the soundfield or by pushing or pressing the spatial imaging of sounds through the Ambisonic Toolkit** (http://www.ambisonictoolkit.net).
 
 However, since Higher Order Ambisonics is not currently implemented, First Order Ambisonics can be used to blur the spatialization and act in contrast with very localized sound events, sent directly to the lousdspeakers or spatialized with Vector Base Amplitude Panning. The clarity of localisation can be sometimes regarded as a weakness, since "partially hidden things can be much more exciting than the whole thing uncovered" and may prevent from sparking the imagination of the listener.
 
