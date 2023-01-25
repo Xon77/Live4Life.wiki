@@ -5,8 +5,8 @@
 ![ModuleRyhtme](https://user-images.githubusercontent.com/1010040/214558895-e615f5c4-7115-4f7e-bcf5-640e8ba9755a.jpg)
 
 Zoom on a part of the rhythm section within the Sequence view:
-* 0. Proportional rhythmic notation. ⃝1 Module that defines the onsets (time between events).
-* 1. Module that defines the probability to trigger an event.
+* 0 Proportional rhythmic notation. ⃝1 Module that defines the onsets (time between events).
+* 1 Module that defines the probability to trigger an event.
 3. Multislider that defines the sequence of the onsets parameter, in this case, 8 values. ⃝4 Ranges- lider that defines the beginning and the end of the sequence of onsets. ⃝5 Rangeslider that scales the raw data of the multislider. ⃝6 Multiplier of the scale. ⃝7 List of the 8 scaled onsets resulting in a sequence lasting 4 beats. ⃝8 Algorithmic generator, with, in this case, an euclidean algo- rithm, where 5 out of 8 events are eventually played back in loop. ⃝9 Playback slider bar within a sequence, positioned on the second event of the sequence, in this case, a rest of 0.5 beats.
 
 # Recent additions
