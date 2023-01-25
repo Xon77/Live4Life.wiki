@@ -46,9 +46,9 @@ A **channel-based paradigm (sound or effect sent to a physical loudspeaker posit
 
 I categorise two main kinds of spatialisation from the point of view of the composer.
 
-**Abstract spatialisation**, which refers to a specific spatial trajectory or precise position applied to a sound, is present in almost all spatialisation tools, maybe because it is direct and the most controllable and the easiest way to conceive abstractly a position in space. 
+**Abstract spatialisation, which refers to a specific spatial trajectory or precise position applied to a sound**, is present in almost all spatialisation tools, maybe because it is direct and the most controllable and the easiest way to conceive abstractly a position in space. 
 
-**Concrete spatialisation** takes more into account the internal parameters of the sound, either with correlation by linking a spectral parameter or intensity of the sound to a spatial dimension, or with micro/macro decorrelation – for example, on time, phase, playback speeds, transposition or distortion – which tends to create a diffuse/contrasted space.
+**Concrete spatialisation takes more into account the internal parameters of the sound**, either with correlation by linking a spectral parameter or intensity of the sound to a spatial dimension, or with micro/macro decorrelation – for example, on time, phase, playback speeds, transposition or distortion – which tends to create a diffuse/contrasted space.
 
 # **The characteristics of this spatial performance tool**
 
