@@ -9,3 +9,11 @@ The Sequence View determines sequences / streams of values for each parameter of
 ![SeqB](https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg)
 
 ![ParO3](https://user-images.githubusercontent.com/1010040/214437395-1a049ef5-5872-4147-9912-1ad324c3d064.jpg)
+
+<h3 align="center">FX Views</h3> 
+
+![FX1](https://user-images.githubusercontent.com/1010040/214522588-d7970df4-f3b5-440d-8272-fd7b57ffd6f8.jpg)
+
+![FX2](https://user-images.githubusercontent.com/1010040/214522603-6d6c3e04-ba0e-4ca1-a4e9-9da49702e242.jpg)
+
+![FXA](https://user-images.githubusercontent.com/1010040/214522622-6c05708d-8ff0-4f01-8c3c-9aa11a23dd94.jpg)
