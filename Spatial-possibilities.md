@@ -1,4 +1,4 @@
-<h3 align="center"> Spatial modules </h3>
+<h1 align="center"> Spatial modules </h1>
 
 <img width="1045" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214569109-88dca51b-3958-490f-961f-8387cdd2d8ef.png">
 
