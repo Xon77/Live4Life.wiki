@@ -29,3 +29,5 @@ Sequence view representing several parameter modules (summarised and detailed be
 <h3 align="center">Ambisonic FX</h3> 
 
 ![FXA](https://user-images.githubusercontent.com/1010040/214522622-6c05708d-8ff0-4f01-8c3c-9aa11a23dd94.jpg)
+
+The space defined for each sound event among different spatial control approaches or placements in a sound scene can be eg. encoded ambisonically, reshaped and distorted by filtering or focussing on a region of the soundfield or by pushing or pressing the spatial imaging of sounds through the Ambisonic Toolkit (http://www.ambisonictoolkit.net).
