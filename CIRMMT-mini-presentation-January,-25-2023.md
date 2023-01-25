@@ -50,7 +50,7 @@ I categorise two main kinds of spatialisation from the point of view of the comp
 
 **Concrete spatialisation** takes more into account the internal parameters of the sound, either with correlation by linking a spectral parameter or intensity of the sound to a spatial dimension, or with micro/macro decorrelation – for example, on time, phase, playback speeds, transposition or distortion – which tends to create a diffuse/contrasted space.
 
-# **The characteristics of this spatial performance tool : _Live 4 Life_**
+# **The characteristics of this spatial performance tool**
 
 What makes the difference with other spatialisation tools? 
 
