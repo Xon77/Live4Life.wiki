@@ -21,6 +21,8 @@ Zoom on a part of the rhythm section within the Sequence view:
 * 8: Algorithmic generator, with, in this case, an euclidean algorithm, where 5 out of 8 events are eventually played back in loop.
 * 9: Playback slider bar within a sequence, positioned on the second event of the sequence, in this case, a rest of 0.5 beats.
 
+***
+
 # Recent additions
 
 Addition of multiple sliders to control Sc Grids and Euclidean variations :
