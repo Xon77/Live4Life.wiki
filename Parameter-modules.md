@@ -18,6 +18,8 @@ The Sequence View determines sequences / streams of values for each parameter of
 
 ![FX2](https://user-images.githubusercontent.com/1010040/214522603-6d6c3e04-ba0e-4ca1-a4e9-9da49702e242.jpg)
 
+***
+
 <h3 align="center">Ambisonic effects</h3> 
 
 ![FXA](https://user-images.githubusercontent.com/1010040/214522622-6c05708d-8ff0-4f01-8c3c-9aa11a23dd94.jpg)
