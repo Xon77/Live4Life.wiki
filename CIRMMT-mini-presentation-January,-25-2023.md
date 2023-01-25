@@ -54,4 +54,4 @@ I categorise two main kinds of spatialisation from the point of view of the comp
 
 What makes the difference with other spatialisation tools? 
 
-**It is not only a spatialisation tool, but a whole sound creation system to play with sequences of parameters** (rhythm, spectrum, space and effects), integrating spatialisation at different levels, both at the heart of each sound synthesis and each loudspeaker.
+**It is not only a spatialisation tool, but a whole sound creation system to play with sequences of parameters** (rhythm, spectrum, space and effects), **integrating spatialisation at different levels, both at the heart of each sound synthesis and each loudspeaker**.
