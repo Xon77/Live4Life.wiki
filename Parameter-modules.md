@@ -20,7 +20,9 @@ Sequence view representing several parameter modules (summarised and detailed be
 
 <h3 align="center">To meet a multi-channel effect environment with FX Views</h3> 
 
-**Spatialized sounds are then sent either to hardware outputs or to a layer of 5 multi-channel effects (distortions, filters, delays, pitch shifts, frequency shifts, reverberations, in series or in parallel) that have different kinds of (local) parameters according to the loudspeaker.** This approach, by adding different effects to each loudspeaker or changing the parameter of a multi-channel effect for each loudspeaker channel directly reminds of the acousmonium with loudspeakers of different colors, sizes and frequency responses. Currently, for some effect parameters, a slider distributes progressively the values for each channel, linearly across a range, to articulate FX spatial texture. The library from Erik Nystrom will be implemented in the tool in order to get different FX parameter distributions across all the channels or loudspeakers.
+**Spatialized sounds are then sent either to hardware outputs or to a layer of 5 multi-channel effects (distortions, filters, delays, pitch shifts, frequency shifts, reverberations, in series or in parallel) that have different kinds of (local) parameters according to the loudspeaker.** 
+
+This approach, by adding different effects to each loudspeaker or changing the parameter of a multi-channel effect for each loudspeaker channel directly reminds of the acousmonium with loudspeakers of different colors, sizes and frequency responses. Currently, for some effect parameters, a slider distributes progressively the values for each channel, linearly across a range, to articulate FX spatial texture. The library from Erik Nystrom will be implemented in the tool in order to get different FX parameter distributions across all the channels or loudspeakers.
 
 ![FX1](https://user-images.githubusercontent.com/1010040/214522588-d7970df4-f3b5-440d-8272-fd7b57ffd6f8.jpg)
 
