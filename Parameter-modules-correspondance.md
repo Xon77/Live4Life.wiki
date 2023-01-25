@@ -1,5 +1,7 @@
-to determine sequences for each parameter of the 3 main sections: 
-Time, spectrum, space
+Sequence View to determine sequences for each parameter of the 3 main sections: 
+* Time
+* Spectrum 
+* Space
 
 ![SeqB](https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg)
 
