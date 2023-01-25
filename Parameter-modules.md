@@ -10,6 +10,8 @@ The Sequence View determines patterns or algorithms for each parameter of the 4 
 
 ![SeqB](https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg)
 
+Sequence view representing several parameter modules (summarised below) generating series of values for the arguments of the sound synthesis. In this case, each module plays back 24 parameter values, possibly with different loops or algorithms.
+
 ![table](https://user-images.githubusercontent.com/1010040/214525513-a746171d-f912-4b77-999f-aaa83bd83d56.jpg)
 
 ![ParO3](https://user-images.githubusercontent.com/1010040/214437395-1a049ef5-5872-4147-9912-1ad324c3d064.jpg)
