@@ -1,6 +1,6 @@
 Sequences of parameters allow to create sequences of spatialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different effect parameters on each loudspeaker.
 
-<h3 align="center">Sequence View</h3> 
+<h3 align="center">Composing with sequences of parameters with the Sequence View</h3> 
 
 The Sequence View determines patterns or algorithms for each parameter of the 4 main sections:
 * Time (4 modules)
