@@ -23,3 +23,5 @@ On the grave of Karl Marx, there is the following epitaph: “The philosophers h
 **The development, promotion and almost exclusive use of open source software represented my utopian way of changing my world, however small, like a little dust to stop the capitalist machine.**
 
 However, by persevering in this radical position, I have also excluded myself from the "world", because I no longer consider the profusion of electronic productions made with commercial software, even if I may like them, because they do not intrinsically transmit the idea of sharing and are not intended to put into questions dominant positions in society.
+
+### **A research on how to link and associate rhythm and space of sound events**
