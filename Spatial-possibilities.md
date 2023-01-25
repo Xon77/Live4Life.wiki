@@ -1,5 +1,7 @@
 <h3 align="center"> Spatial modules </h3>
 
+<img width="798" alt="SpaModues" src="https://user-images.githubusercontent.com/1010040/214568871-f94e48e8-6394-4275-bf71-4124c19428c3.png">
+
 ***
 
 <h3 align="center"> Spatial models and algorithms </h3>
