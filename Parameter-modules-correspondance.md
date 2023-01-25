@@ -1,7 +1,7 @@
 Sequence View to determine sequences for each parameter of the 4 main sections: 
 * Time (4 modules)
 * Spectrum (11 modules) 
-* Space
+* Space (5 modules)
 * FX (2 modules)
 
 ![SeqB](https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg)
