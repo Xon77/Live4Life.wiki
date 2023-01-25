@@ -41,3 +41,11 @@ An **object-based paradigm (sound sent to a virtual 3D position)** involves that
 A **channel-based paradigm (sound or effect sent to a physical loudspeaker position)** involves that spatialisation cannot be reproduced in the exact same way on different loudspeaker configurations. The simple spatial algorithm tends to reinforce the presence of loudspeakers and have a low CPU usage, which has the effect of increasing the maximum number of spatialised events in real time.
 
 **Despite the tendency towards object-based paradigm for reasons of standardisation and reproduction in every space regardless of speaker setup, mixing channel- and object-based paradigms to be used on every sound event allows to take advantage of the strengths of channel approach. Sending a sound directly to a specific loudspeaker can have much more impact (and at least a different effect)** than sending it at the exact same coordinates of the loudspeaker through VBAP or ambisonics algorithm. However, it has also the effect that sequences integrating channel-based or a multichannel effect system are different according to the number of loudspeakers available and cannot be reproduced in the same way on different loudspeaker configurations
+
+### Mixing abstract and concrete spatialisation techniques
+
+I categorise two main kinds of spatialisation from the point of view of the composer.
+
+**Abstract spatialisation**, which refers to a specific spatial trajectory or precise position ap- plied to a sound, is present in almost all spatialisation tools, maybe because it is direct and the most controllable and the easiest way to conceive abstractly a position in space. 
+
+**Concrete spatialisation** takes more into account the internal parameters of the sound, either with correlation by linking a spectral parameter or intensity of the sound to a spatial dimension, or with micro/macro decorrelation – for example, on time, phase, playback speeds, transposition or distortion – which tends to create a diffuse/contrasted space.
