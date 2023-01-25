@@ -2,7 +2,7 @@
 
 ### **A dream for Free and Open source living Art: _Free parties will survive_**
 
-Like the composer Francis Dhomont, my main concerns in music, art and life do not concern those of “pure music”, referring only to itself, but touch on extra-musical themes (capitalism, free parties, loneliness). 
+Like the composer Francis Dhomont, my main concerns in music, art and life do not concern those of “pure music”, referring only to itself, but touch on extra-musical themes (**capitalism, free parties, loneliness**). 
 
 I could qualify my sound improvisations in the same way as Francis Dhomont does for his piece Phœnix XXI: “a music that is abstract in its realisation, but figurative in its intentionality”.
 
@@ -12,7 +12,7 @@ Not wishing to adapt my ideas to a commercial product, I chose in 2011 to develo
 
 I also have my contradictions and my development limits, in the sense that I also use commercial products, especially with controllers or the Mac computer. However, I try to tend towards free, at least in terms of software. Currently, I do not use Linux, because a lot of spatialisation systems I used were connected in ethernet with Dante, which does offer drivers only for Mac and Windows. The use of Linux would then have required the purchase of an expensive and bulky sound card. And, if I chose to use cheap and professional commercial physical controllers, it is so that anyone can make the tool their own, without having to build their own interfaces.
 
-According to Jacques T. Godbout, “the work of art is a gift because the gift, [...] is what confirms to one another that we are not things”. 
+According to Jacques T. Godbout, “**the work of art is a gift because the gift, [...] is what confirms to one another that we are not things**”. 
 * How then to express this gift in music, electronic performance or digital art? 
 * Is showing or hearing an experience or a composition a sufficient form of expression and sharing? 
 * How to transmit more and create stronger links with others, by making the barrier that separates the researcher artist from the public fade and that the latter exchange their roles?
