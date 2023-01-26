@@ -60,5 +60,5 @@ The **spatial performance tool** ***Live 4 Life*** aims to simplify the creation
 
 # **Links to concert excerpts**
 
-* [1-minute concert excerpt at Journées d’Informatique Musicale in 2019: _Free parties will survive_](https://youtu.be/gtzLdNBU2as)
-* [2'30 concert excerpt: _Parmegiani meets SuperCollider_](https://youtu.be/PItu0WIPAFk)
+* [1-minute concert excerpt at Journées d’Informatique Musicale in May 2019: _Free parties will survive_](https://youtu.be/gtzLdNBU2as)
+* [2'30 concert excerpt at Ultrasons Festival in January 2020: _Parmegiani meets SuperCollider_](https://youtu.be/PItu0WIPAFk)
