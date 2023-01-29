@@ -1,4 +1,4 @@
-**English version**
+### **English version**
 * [Home](https://github.com/Xon77/Live4Life/wiki)
 * [Photos](https://github.com/Xon77/Live4Life/wiki/Controller-evolution-and-expansion)
 * [Motivations and objectives](https://github.com/Xon77/Live4Life/wiki/Motivations-and-objectives)
@@ -8,4 +8,4 @@
   * [Spatial modules](https://github.com/Xon77/Live4Life/wiki/Spatial-modules)
   * [Representation of sound events](https://github.com/Xon77/Live4Life/wiki/Representation-of-sound-events-generated)
 
-**Version française (à venir)**
+### **Version française (à venir)**
