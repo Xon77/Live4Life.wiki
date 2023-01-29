@@ -1,4 +1,4 @@
-# **Motivations behind the spatial performance tool : _Live 4 Life_**
+# **Motivations behind the spatial performance tool: _Live 4 Life_**
 
 ## **A dream for Free and Open source living Art: _Free parties will survive_**
 
