@@ -7,6 +7,6 @@
   * [Rhythmic modules](https://github.com/Xon77/Live4Life/wiki/Rhythmic-modules) 
   * [Spatial modules](https://github.com/Xon77/Live4Life/wiki/Spatial-modules)
 * [Audiovisual extension](https://github.com/Xon77/Live4Life/wiki/Audiovisual-extension)
-  * [Graphical representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Representation-of-sound-events-generated)
+  * [Graphical representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)
 
 ### **Version française (à venir)**
