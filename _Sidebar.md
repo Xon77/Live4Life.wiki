@@ -10,4 +10,4 @@
   * [Graphical representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)
 
 ### **Version française (à venir)**
-[Raccourcis clavier](https://github.com/Xon77/Live4Life/wiki/Raccourcis-clavier)
+* [Raccourcis clavier](https://github.com/Xon77/Live4Life/wiki/Raccourcis-clavier)
