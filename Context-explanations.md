@@ -1,1 +1,1 @@
-# Why did I stop all my relationships with Université de Montréal?
+# Why did I stop all my relationships with Université de Montréal and do not consider promotion of commercial softwares?
