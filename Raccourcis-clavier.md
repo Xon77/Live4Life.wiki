@@ -41,7 +41,6 @@ Si le Tab est le Global (Pas d'autres distinctions hormis P pour Preset) (A fair
 ### 1.c. FX :
 * :/ : Random des paramètres des 5 FX
 * += : Random des paramètres de modulation des HP des 5 FX
-
 * shift + ?, + protection Perf : Random des 5 FX
 * alt + shift + :/ : Switch Série / Parallèle des FX
 * alt + shift + += : Shuffle des FX
@@ -52,10 +51,8 @@ F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres d
 ### 1.e. Changement Séquence :
 * ^¨ : Changement vers la séquence -1 dans la liste de la piste de sélection des séquences
 * *$ : Changement vers la séquence +1 dans la liste de la piste de sélection des séquences
-
 * alt + ^¨ : Changement vers la séquence précédente (précédemment appelée)
 * alt + *$ : Changement vers la séquence suivante
-
 * alt + M : Changement aléatoire de séquence dans la liste de la piste de sélection des séquences (auparavant -> Changement aléatoire du Preset dans la liste de preset, éventuellement dans un type de preset - mais sur l'autre piste A ou B avec Xfade) (A transformer en alt + shift + M ou conserver alt + M si le suivant est M ?)
 (A faire XXX) alt + M : Changement aléatoire de séquence du même type de séquence que la séquence sélectionnée
 
