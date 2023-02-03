@@ -3,12 +3,11 @@
 -> A considérer l’ergonomie et les possibilités d'erreur avec les modulateurs (shift) ou la désactivation du Caps Lock ou la proximité des touches. Par exemple, M, qui a un impact important en modifiant une séquence aléatoirement, est susceptible d’être appelé malencontreusement lors du mode de jeu avec les vitesses de lecture
 
 ## 0. ShortCuts graphiques (modification de la vue des onglets et des modules) :
-Les 4 touches en haut à droite (comprenant le Backspace)
 
+Les 4 touches en haut à droite (comprenant le Backspace) :
 * <- / (Backspace) : Switch entre la Vue Seq & Global
 * shift + <- / (Backspace) : Switch du scroll dans la Vue FX
-* alt + <- / (Backspace) : Switch entre la Vue FX2 EQ & Spatialisation ambisonique
-(Valable même si le caps lock est désenclenché à la différence d’en dessous XXX)
+* alt + <- / (Backspace) : Switch entre la Vue FX2 EQ & Spatialisation ambisonique (Valable même si le caps lock est désenclenché à la différence d’en dessous XXX)
 
 * 0à : Switch de vue dans la Seq : BUF / ENV / SPA / MUL RAT ... (pourrait agir sur d'autres choses dans d'autres vues)
 * alt + 0à : Focalisation sur le module de spatialisation
