@@ -26,7 +26,7 @@ Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'
 
 Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûrement à le faire...
 
-Citations:
+**Citations:**
 
 "La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais: Dieu merci!" Albert Einstein
 
