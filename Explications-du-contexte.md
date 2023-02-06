@@ -14,6 +14,8 @@ Je peux comprendre que que les pratiques soient de plus en plus diversifiées et
 Cependant, je suis une personne entière. Je ne suis pas un diplomate. Je ne peux faire de compromis en ce que je ne crois pas.
 Je ne suis pas un musicien qui recherche à tout prix à faire une multitude de compositions sonores, pièce après pièce, mais davantage un activiste, de la manière que je peux.
 
+Je suis loin d'être un saint, tout comme toutes personnes sur cette planète, hormis quelques exceptions comme Mère Térésa ou Soeur Emmanuelle. Aussi, face à des remarques hâtives et dures, je ne peux répondre que de la même manière avec la même sévérité. Je ne remets aucunement en question la qualité du personnel enseignant et leurs compétences. Mais, en raison de ma solitude et pour le bien de mon projet, je ne souhaite pas m'entourer de personnes négatives à celui-ci. Toute discussion serait une perte de temps, avec des personnes qui n'ont pas les mêmes valeurs. Et je n'ai plus de temps à perdre.
+
 J'ai connu la faculté de Montréal à un moment de transition:
 Autrefois, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) avec Olivier Bélanger ou Patrick Saint Denis, les défenseurs et représentants de l'open source ont disparu petit à petit.
 Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'agit que de considérations esthétiques.
