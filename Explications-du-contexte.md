@@ -27,3 +27,5 @@ Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûre
 "Nous n'avons besoin de morale que faute d'amour" André Comte Sponville
 
 # Début d'une critique sur mes principes open source
+
+Comme pourrait l'enseigner une leçon du petit prince, "il n'y a pas de bonnes ou de mauvaises personnes, il y a des gens qui font ce qu'ils peuvent du mieux qu'ils peuvent, en fonction de ce dont ils disposent et de ce qu'ils ont reçu. Une personne ne peut pas donner ce qu'elle n'a pas, il est donc important de toujours cultiver l'amour."
