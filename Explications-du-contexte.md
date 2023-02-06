@@ -13,7 +13,7 @@ Cependant, je suis une personne entière. Je ne suis pas un diplomate. Je ne peu
 Je ne suis pas un musicien qui recherche à tout prix à faire une multitude de compositions sonores, pièce après pièce, mais davantage un activiste, de la manière que je peux.
 
 J'ai connu la faculté de Montréal à un moment de transition:
-Autrefois, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) avec Olivier Bélanger ou Patrick Saint Denis, les défenseurs et représentants de l'open source ont disparu.
+Autrefois, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) avec Olivier Bélanger ou Patrick Saint Denis, les défenseurs et représentants de l'open source ont disparu petit à petit.
 Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'agit que de considérations esthétiques.
 
 Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûrement à le faire...
