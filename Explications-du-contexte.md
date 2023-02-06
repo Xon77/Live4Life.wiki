@@ -1,6 +1,8 @@
 # Quelle est la raison pour laquelle je ne peux et veux pas considérer la promotion des logiciels commerciaux ?
 
-Les raisons sont en partie expliquées dans la [section précédente](https://github.com/Xon77/Live4Life/wiki/Motivations-and-objectives-(short))Je ne souhaite plus "interagir" avec les gens qui utilisent et font la promotion de logiciels commerciaux.
+Les raisons sont en partie expliquées dans la [section précédente](https://github.com/Xon77/Live4Life/wiki/Motivations-and-objectives-(short)). J'ai travaillé dans le business aussi bien dans des banques d'affaires (Morgan Stanley), des multinationales dans la communication (AOL) ou dans l'industrie (Pirelli), auxquelles j'ai choisi de claquer la porte. Je ne peux valider un capitalisme non réglementé, où je n'ai pu observer que des règles de barbare, qui pressurisent les gens jusqu'à les anéantir. Je suis pour les gens et non pour la préservation de structures inhumaines, bien qu'elles soient efficaces. 
+
+Je ne souhaite plus "interagir" avec les gens qui utilisent et font la promotion de logiciels commerciaux.
 Ces entreprises ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
 La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la "promotion". Et, je n'ai plus envie d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soient de très bons outils.
 
