@@ -5,7 +5,7 @@ Je tiens tout d'abord à remercier mon ancien directeur de recherche, qui m'a so
 Cependant, après plus de dix ans de travail et de recherche sur mon outil de performance spatiale, et une pandémie aboutissant à faire ma soutenance sur l'improvisation spatiale via Zoom (ce qui est ironique), je ne pouvais accepter certains commentaires et insinuations d'un membre du jury sur ma thèse, surtout que je n'ai jamais eu d'aide technique au cours de mon parcours.
 
 Je ne souhaite plus "interagir" avec les gens qui utilisent et font la promotion de logiciels commerciaux.
-Ils ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
+Ces entreprises ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
 La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la "promotion". Et, je suis fatigué d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soit de très bons outils.
 
 J'ai connu la faculté de Montréal à un moment de transition:
