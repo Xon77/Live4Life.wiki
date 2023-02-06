@@ -2,7 +2,7 @@
 
 Je tiens tout d'abord à remercier mon ancien directeur de recherche, qui m'a soutenu et aidé du mieux qu'il le pouvait dans ma recherche.
 
-Cependant, après plus de dix ans de travail et de recherche sur mon outil de performance spatiale, et une pandémie aboutissant à faire ma soutenance sur l'improvisation spatiale via Zoom (ce qui est ironique), je ne pouvais accepter certains commentaires et insinuations d'un membre du jury sur ma thèse, surtout que je n'ai jamais eu d'aide technique au cours de mon parcours.
+Cependant, après plus de dix ans de travail et de recherche sur mon outil de performance spatiale, et la frustration issue des faibles opportunités de jouer et pour finir, une pandémie aboutissant à faire ma soutenance sur l'improvisation spatiale via Zoom (ce qui est ironique), je ne pouvais accepter certains commentaires et insinuations d'un membre du jury sur ma thèse, qui ne sont pas bienveillants, constructifs et susceptibles de diminuer ma puissance d'agir (référence à Spinoza), surtout que je n'ai jamais eu d'aide technique au cours de mon parcours.
 
 Je ne souhaite plus "interagir" avec les gens qui utilisent et font la promotion de logiciels commerciaux.
 Ces entreprises ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
