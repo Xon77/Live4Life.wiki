@@ -1,1 +1,1 @@
-Why did I stop all my relationships with Université de Montréal and do not consider promotion of commercial softwares?
+# Pourquoi ai je mis fin à mes relations avec l'Université de Montréal et pourquoi je ne peux considérer la promotion des logiciels commerciaux ?
