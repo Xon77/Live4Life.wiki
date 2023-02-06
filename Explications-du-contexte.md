@@ -17,3 +17,5 @@ Autrefois, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) ave
 Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'agit que de considérations esthétiques.
 
 Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûrement à le faire...
+
+"Nous n'avons besoin de morale que faute d'amour" André Comte Sponville
