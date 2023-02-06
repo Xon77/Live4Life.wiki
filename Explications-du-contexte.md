@@ -30,7 +30,7 @@ Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûre
 
 "La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais: Dieu merci!" _Albert Einstein_
 
-"Nous n'avons besoin de morale que faute d'amour" _André Comte Sponville_
+"Nous n'avons besoin de morale que faute d'amour." _André Comte Sponville_
 
 # Début d'une critique sur mes principes militant pour l'open source
 
