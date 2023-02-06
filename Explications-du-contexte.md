@@ -17,7 +17,7 @@ Je ne suis pas un musicien qui recherche à tout prix à faire une multitude de 
 Je suis loin d'être un saint, tout comme toutes personnes sur cette planète, hormis quelques exceptions comme Mère Térésa ou Soeur Emmanuelle. Aussi, face à des remarques hâtives et dures, je ne peux répondre que de la même manière avec la même sévérité. Je ne remets aucunement en question la qualité du personnel enseignant et leurs compétences. Mais, en raison de ma solitude et pour le bien de mon projet, je ne souhaite pas m'entourer de personnes négatives à celui-ci. Toute discussion serait une perte de temps, avec des personnes qui n'ont pas les mêmes valeurs. Et je n'ai plus de temps à perdre.
 
 J'ai connu la faculté de Montréal à un moment de transition:
-Autrefois, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) avec Olivier Bélanger ou Patrick Saint Denis, les défenseurs et représentants de l'open source ont disparu petit à petit.
+Autrefois, au début de mes études en 2015, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) avec Olivier Bélanger ou Patrick Saint Denis, les défenseurs et représentants de l'open source ont disparu petit à petit.
 Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'agit que de considérations esthétiques.
 
 Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûrement à le faire...
