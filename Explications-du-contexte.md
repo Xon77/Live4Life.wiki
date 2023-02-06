@@ -6,7 +6,7 @@ Cependant, après plus de dix ans de travail et de recherche sur mon outil de pe
 
 Je ne souhaite plus "interagir" avec les gens qui utilisent et font la promotion de logiciels commerciaux.
 Ces entreprises ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
-La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la "promotion". Et, je n'ai plus envie d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soit de très bons outils.
+La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la "promotion". Et, je n'ai plus envie d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soient de très bons outils.
 
 Je peux comprendre que que les pratiques soient de plus en plus diversifiées et que l'enseignement se doit de refléter cela.
 Cependant, je suis une personne entière. Je ne suis pas un diplomate. Je ne peux faire de compromis en ce que je ne crois pas.
