@@ -7,8 +7,11 @@ Cependant, après plus de dix ans de travail et de recherche sur mon outil de pe
 Je ne souhaite plus "interagir" avec les gens qui utilisent et font la promotion de logiciels commerciaux.
 Ces entreprises ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
 La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la "promotion". Et, je n'ai plus envie d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soit de très bons outils.
+Je peux comprendre que que les pratiques soient de plus en plus diversifiées et que l'enseignement se doit de refléter cela.
+Cependant, je suis une personne entière. Je ne suis pas un diplomate. Je ne peux faire de compromis en ce que je ne crois pas.
 
 J'ai connu la faculté de Montréal à un moment de transition:
 Autrefois, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) avec Olivier Bélanger ou Patrick Saint Denis, les défenseurs et représentants de l'open source ont disparu.
 Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'agit que de considérations esthétiques.
 
+Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûrement à le faire...
