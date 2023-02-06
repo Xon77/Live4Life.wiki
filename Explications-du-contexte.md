@@ -1,4 +1,4 @@
-# Quelle est la raison pour laquelle je ne peux considérer la promotion des logiciels commerciaux ?
+# Quelle est la raison pour laquelle je ne peux et veux pas considérer la promotion des logiciels commerciaux ?
 
 Je ne souhaite plus "interagir" avec les gens qui utilisent et font la promotion de logiciels commerciaux.
 Ces entreprises ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
