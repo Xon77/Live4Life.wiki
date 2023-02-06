@@ -22,4 +22,4 @@ Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûre
 
 "Nous n'avons besoin de morale que faute d'amour" André Comte Sponville
 
-# Début d'une critique sur mes principes open source ?
+# Début d'une critique sur mes principes open source
