@@ -43,3 +43,5 @@ Cette radicalité dans la recherche et création, en utilisant pratiquement excl
 
 Enfin, je finirai de la même manière que le fait Lewis (2018, p. 128) dans son article _Why do we want our computers to improvise ?_, en citant Arnold Davidson :
 « What we say about human / computer interaction is all too frequently dictated by an already determinate picture of the boundaries of the possible and the impossible. [...] When one is pushed to go beyond already established models of intelligibility and habitual practices of the self, when one searches for new forms of self and of social intelligibility, new modes of freedom, the improvisatory way of life assumes not only all of its ethico-political force, but also all of its very real risks of unintelligibility and self-collapse. »
+
+Ceci dit, ce que je me souhaite pour le futur, c'est de pouvoir dire au jour du crépuscule de ma vie, à l'instar de Daniel Pennac,  qui poursuit la saga de la famille Malausaine depuis 40 ans : "Je ne m'attendais pas à ce que cela dure, comme dure une vie".
