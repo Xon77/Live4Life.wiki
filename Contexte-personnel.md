@@ -45,3 +45,11 @@ Enfin, je finirai de la même manière que le fait Lewis (2018, p. 128) dans son
 « What we say about human / computer interaction is all too frequently dictated by an already determinate picture of the boundaries of the possible and the impossible. [...] When one is pushed to go beyond already established models of intelligibility and habitual practices of the self, when one searches for new forms of self and of social intelligibility, new modes of freedom, the improvisatory way of life assumes not only all of its ethico-political force, but also all of its very real risks of unintelligibility and self-collapse. »
 
 Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon "amour", c'est de pouvoir dire au crépuscule de ma vie, à l'instar de Daniel Pennac, qui poursuit la saga de la famille Malausaine depuis 40 ans : "Je ne m'attendais pas à ce que cela dure, comme dure une vie". 
+
+# Questions infinies
+
+Issu du film _Val Kilmer - Une vie entre "Top Gun" et "The Doors"_, où Val Kilmer joue et reprend les propose de Mark Twain :
+"Comment guérit on un coeur brisé ? Quels sont les mots qui guérissent un coeur brisé ? 
+Je sais bien que ce n’est pas la plus importante question du monde monde, mais c’est le boulet et la chaîne autour de ma mémoire ce soir."
+Tentative de réponse momentanée: Si la personne est toujours en vie, un coeur ne peut guérir que de cette même personne qui l'a brisé.
+Si elle n'est plus en vie, la guérison ne peut venir que de la foi dans la vie et dans ce monde, en donnant le plus d'amour possible...
