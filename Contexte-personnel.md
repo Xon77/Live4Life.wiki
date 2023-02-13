@@ -51,5 +51,6 @@ Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon 
 Issu du film _Val Kilmer - Une vie entre "Top Gun" et "The Doors"_, où Val Kilmer joue et reprend les propose de Mark Twain :
 "Comment guérit on un coeur brisé ? Quels sont les mots qui guérissent un coeur brisé ? 
 Je sais bien que ce n’est pas la plus importante question du monde monde, mais c’est le boulet et la chaîne autour de ma mémoire ce soir."
+
 Tentative de réponse momentanée: Si la personne est toujours en vie, un coeur ne peut guérir que de cette même personne qui l'a brisé.
 Si elle n'est plus en vie, la guérison ne peut venir que de la foi dans la vie et dans ce monde, en donnant le plus d'amour possible...
