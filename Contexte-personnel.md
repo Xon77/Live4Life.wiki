@@ -6,7 +6,7 @@ Certains peuvent considérer élaborer une critique du capitalisme en mettant en
 
 Je ne souhaite donc actuellement plus « interagir » avec les gens qui utilisent et font la promotion de logiciels commerciaux.
 Ces entreprises ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
-La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la « promotion ». Et, je n'ai plus envie d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soient de très bons outils, et que je sois contraint à les utiliser par la suite (voire plus bas). Ce formatage et manque de diversité en source libre est selon moi à combattre.
+La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la « promotion ». Et, je n'ai plus envie d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soient de très bons outils, et que je sois contraint à les utiliser par la suite (voire plus bas). Ce formatage et manque de diversité au détriment de l'open source est selon moi à combattre.
 
 # Pourquoi ai je mis fin à mes relations avec l'Université de Montréal ?
 
