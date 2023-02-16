@@ -48,6 +48,8 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 Comme pourrait l'enseigner une leçon du petit prince, « il n'y a pas de bonnes ou de mauvaises personnes, il y a des gens qui font ce qu'ils peuvent du mieux qu'ils peuvent, en fonction de ce dont ils disposent et de ce qu'ils ont reçu. Une personne ne peut pas donner ce qu'elle n'a pas, il est donc important de toujours cultiver l'amour. »
 
+Bien que Louis Aragon ne se soit jamais considéré comme un écrivain engagé (du moins au sens de Jean Paul Sartre, et davantage au sens de la concierge)
+
 Comme je l'écris en conclusion de ma thèse de doctorat :
 mon souhait n’est pas de rester seul dans cette aventure. En livrant ce programme en source libre, j’espère aussi faire vivre et perdurer l’outil de performance spatiale, en rencontrant de réels compagnons de travail et de combat dans SuperCollider et les logiciels audiovisuels en source libre, pour collaborer autour de nuits de concerts autour des thèmes du rythme, de la danse et de l’espace. Dans le cas contraire, il est aussi possible que je résigne à mes idéaux et rêves et utilise des logiciels commerciaux, comme la référence Live d’Ableton, mais dans l’idée de le hacker via d’autres programmes comme gibberwocky (Roberts et Wakefield, 2017), pour ne pas rester seul dans la création.
 
@@ -57,6 +59,16 @@ Enfin, je finirai de la même manière que le fait Lewis (2018, p. 128) dans son
 « What we say about human / computer interaction is all too frequently dictated by an already determinate picture of the boundaries of the possible and the impossible. [...] When one is pushed to go beyond already established models of intelligibility and habitual practices of the self, when one searches for new forms of self and of social intelligibility, new modes of freedom, the improvisatory way of life assumes not only all of its ethico-political force, but also all of its very real risks of unintelligibility and self-collapse. »
 
 Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon « amour » éventuel, c'est de pouvoir dire au crépuscule de ma vie, à l'instar de Daniel Pennac, qui poursuit dans ses livres la saga de la famille Malausaine depuis 40 ans : « Je ne m'attendais pas à ce que cela dure, comme dure une vie. » 
+
+J'aimerais (ou aurais aimé) pouvoir former un couple à l'instar de Louis Aragon et Elsa Triolet et inventer et déclarer mon amour : 
+
+« J'inventerai pour toi la rose des doigts adorants
+
+Qui formaient nef et se croisèrent et se défeuillent. 
+
+J'inventerai pour toi la rose sous le porche 
+
+Des amants qui n'ont point d'autre lit que leurs bras. »
 
 # Questions infinies
 
