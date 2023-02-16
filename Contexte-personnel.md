@@ -34,6 +34,8 @@ Ma vision et philosophie sont à modérer évidemment et le temps et la vie (si 
 
 « Nous n'avons besoin de morale que faute d'amour. » _André Comte Sponville_
 
+« Il existe deux ensembles de principes. Les principes de pouvoir et de privilège et les principes de vérité et de justice. Si vous courez après le pouvoir et les privilèges, ce sera toujours au détriment de la vérité et de la justice. » _Noam Chomsky_
+
 « Le principal ennemi de la vérité, ce n'est pas le mensonge, c'est la croyance. » _Friedrich Nietzsche_
 
 # Début d'une critique sur mes principes ou croyances militant pour l'open source et ses conséquences et contradictions
