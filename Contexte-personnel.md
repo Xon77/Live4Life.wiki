@@ -20,7 +20,7 @@ Je ne suis pas un musicien qui recherche à tout prix à faire une multitude de 
 
 Je suis loin d'être un saint, tout comme toutes personnes sur cette planète, hormis quelques exceptions comme Mère Térésa ou Soeur Emmanuelle. Aussi, face à des remarques hâtives et dures, je ne peux répondre que de la même manière avec la même sévérité et dureté, en coupant les contacts. Je ne remets aucunement en question la qualité du personnel enseignant et leurs compétences. Mais, en raison de mon hyper-sensibilité, de ma solitude (amoureuse) et pour le bien de mon projet, je ne souhaite pas m'entourer de personnes négatives et critiques envers celui-ci et qui ne me nourrissent pas. Toute discussion serait une perte de temps, avec des personnes qui n'ont pas les mêmes valeurs et avec qui je ne peux rien partager concrètement avec le monde. Et je n'ai plus de temps à perdre. Être seul dans ce monde professionnel et concurrentiel ne me dérange pas. La seule chose qui m'a manqué dans ce monde est un véritable amour, profond et durable, que le milieu professionnel, ni même l'art ne pourront jamais m'apporter.
 
-J'ai connu la faculté de Montréal à un moment de transition:
+J'ai connu la faculté de Montréal à un moment de transition :
 Autrefois, au début de mes études en 2015, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) avec Olivier Bélanger ou Patrick Saint Denis, les défenseurs et représentants de l'open source ont finalement disparu petit à petit au cours de mon parcours et ont été rattrapés par la vie (ce qui m'arrivera sûrement).
 Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'agit que de considérations esthétiques ou de marché.
 
@@ -30,7 +30,7 @@ Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûre
 
 "Aimons la goutte qui fait déborder le vase. C'est grâce à elle que commence le changement." _Inconnu_
 
-"La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais: Dieu merci!" _Albert Einstein_
+"La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais : Dieu merci!" _Albert Einstein_
 
 "Nous n'avons besoin de morale que faute d'amour." _André Comte Sponville_
 
@@ -54,5 +54,5 @@ Issu du film _Val Kilmer - Une vie entre "Top Gun" et "The Doors"_, où Val Kilm
 "Comment guérit on un coeur brisé ? Quels sont les mots qui guérissent un coeur brisé ? 
 Je sais bien que ce n’est pas la plus importante question du monde monde, mais c’est le boulet et la chaîne autour de ma mémoire ce soir."
 
-Tentative de réponse momentanée : Si la personne est toujours en vie, un coeur pourrait parfois guérir que de cette même personne qui l'a brisé en la prenant dans ses bras et par une simple et belle phrase: je t'aime.
+Tentative de réponse momentanée : Si la personne est toujours en vie, un coeur pourrait parfois guérir que de cette même personne qui l'a brisé en la prenant dans ses bras et par une simple et belle phrase : je t'aime.
 Si elle n'est plus en vie ou quoiqu'il en soit, la guérison ne peut venir que de la foi dans la vie et dans ce monde, en donnant le plus d'amour possible...
