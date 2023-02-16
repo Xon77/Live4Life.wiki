@@ -26,7 +26,7 @@ Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'
 
 Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûrement à le faire...
 
-**Citations:**
+**Citations :**
 
 "Aimons la goutte qui fait déborder le vase. C'est grâce à elle que commence le changement." _Inconnu_
 
@@ -38,7 +38,7 @@ Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûre
 
 Comme pourrait l'enseigner une leçon du petit prince, "il n'y a pas de bonnes ou de mauvaises personnes, il y a des gens qui font ce qu'ils peuvent du mieux qu'ils peuvent, en fonction de ce dont ils disposent et de ce qu'ils ont reçu. Une personne ne peut pas donner ce qu'elle n'a pas, il est donc important de toujours cultiver l'amour."
 
-Comme je l'écris en conclusion de ma thèse de doctorat:
+Comme je l'écris en conclusion de ma thèse de doctorat :
 mon souhait n’est pas de rester seul dans cette aventure. En livrant ce programme en source libre, j’espère aussi faire vivre et perdurer l’outil de performance spatiale, en rencontrant de réels compagnons de travail et de combat dans SuperCollider et les logiciels audiovisuels en source libre, pour collaborer autour de nuits de concerts autour des thèmes du rythme, de la danse et de l’espace. Dans le cas contraire, il est aussi possible que je résigne à mes idéaux et rêves et utilise des logiciels commerciaux, comme la référence Live d’Ableton, mais dans l’idée de le hacker via d’autres programmes comme gibberwocky (Roberts et Wakefield, 2017), pour ne pas rester seul dans la création.
 
 Cette radicalité dans la recherche et création, en utilisant pratiquement exclusivement SuperCollider dans le cadre de l’improvisation sonore et en ne considérant plus le commerce et les outils du marché, m’a finalement relativement « exclu » de ce monde sonore professionnel, qui n’utilise généralement que Live d’Ableton et Max MSP, comme j’ai pu le constater à de nombreuses reprises lors de mes conférences et concerts. Bien que l’enseignement de SuperCollider soit utilisé dans le milieu académique, les positions pour son enseignement dans le monde académique sont relativement rares, étant donné que l’université est plus contrainte à adapter les gens au marché du travail et à leurs outils qu’à promouvoir les logiciels en source libre. Aussi, du fait de ses limitations (aussi bien de moi-même, qui ne suis pas assez diversifié ou trop exclusif, que du monde, qui n’est pas assez inclusif), il est bien possible que ma recherche-création ne continue qu’au sein du milieu amateur ou underground.
