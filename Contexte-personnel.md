@@ -72,7 +72,7 @@ Lequel a le plus triste grabat
 
 Lequel plus que l'autre gèle
 
-Lequel préfère les rats. » _La Rose et le Réséda_ de_Louis Aragon_
+Lequel préfère les rats. » _La Rose et le Réséda_ de _Louis Aragon_
 
 Comme je l'écris en conclusion de ma thèse de doctorat :
 mon souhait n’est pas de rester seul dans cette aventure. En livrant ce programme en source libre, j’espère aussi faire vivre et perdurer l’outil de performance spatiale, en rencontrant de réels compagnons de travail et de combat dans SuperCollider et les logiciels audiovisuels en source libre, pour collaborer autour de nuits de concerts autour des thèmes du rythme, de la danse et de l’espace. Dans le cas contraire, il est aussi possible que je résigne à mes idéaux et rêves et utilise des logiciels commerciaux, comme la référence Live d’Ableton, mais dans l’idée de le hacker via d’autres programmes comme gibberwocky (Roberts et Wakefield, 2017), pour ne pas rester seul dans la création.
