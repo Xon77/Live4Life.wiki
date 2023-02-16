@@ -4,9 +4,9 @@ Les raisons derrière mon anti-capitalisme sont en partie expliquées dans la [s
 
 Certains peuvent considérer élaborer une critique du capitalisme en mettant en scène des sons d'usine. Je considère qu'il faut agir à la source du problème, notamment en utilisant le moins possible les outils du marché (même si cela est de moins en moins réalisable dans une société submergée par la vision du marché et de l'argent).
 
-Je ne souhaite donc actuellement plus "interagir" avec les gens qui utilisent et font la promotion de logiciels commerciaux.
+Je ne souhaite donc actuellement plus « interagir » avec les gens qui utilisent et font la promotion de logiciels commerciaux.
 Ces entreprises ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
-La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la "promotion". Et, je n'ai plus envie d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soient de très bons outils, et que je sois contraint à les utiliser par la suite (voire plus bas). Ce formatage et manque de diversité en source libre est selon moi à combattre.
+La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la « promotion ». Et, je n'ai plus envie d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soient de très bons outils, et que je sois contraint à les utiliser par la suite (voire plus bas). Ce formatage et manque de diversité en source libre est selon moi à combattre.
 
 # Pourquoi ai je mis fin à mes relations avec l'Université de Montréal ?
 
@@ -28,15 +28,15 @@ Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûre
 
 **Citations :**
 
-"Aimons la goutte qui fait déborder le vase. C'est grâce à elle que commence le changement." _Inconnu_
+« Aimons la goutte qui fait déborder le vase. C'est grâce à elle que commence le changement. » _Inconnu_
 
-"La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais : Dieu merci!" _Albert Einstein_
+« La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais : Dieu merci! » _Albert Einstein_
 
-"Nous n'avons besoin de morale que faute d'amour." _André Comte Sponville_
+« Nous n'avons besoin de morale que faute d'amour. » _André Comte Sponville_
 
 # Début d'une critique sur mes principes militant pour l'open source et ses conséquences et contradictions
 
-Comme pourrait l'enseigner une leçon du petit prince, "il n'y a pas de bonnes ou de mauvaises personnes, il y a des gens qui font ce qu'ils peuvent du mieux qu'ils peuvent, en fonction de ce dont ils disposent et de ce qu'ils ont reçu. Une personne ne peut pas donner ce qu'elle n'a pas, il est donc important de toujours cultiver l'amour."
+Comme pourrait l'enseigner une leçon du petit prince, « il n'y a pas de bonnes ou de mauvaises personnes, il y a des gens qui font ce qu'ils peuvent du mieux qu'ils peuvent, en fonction de ce dont ils disposent et de ce qu'ils ont reçu. Une personne ne peut pas donner ce qu'elle n'a pas, il est donc important de toujours cultiver l'amour. »
 
 Comme je l'écris en conclusion de ma thèse de doctorat :
 mon souhait n’est pas de rester seul dans cette aventure. En livrant ce programme en source libre, j’espère aussi faire vivre et perdurer l’outil de performance spatiale, en rencontrant de réels compagnons de travail et de combat dans SuperCollider et les logiciels audiovisuels en source libre, pour collaborer autour de nuits de concerts autour des thèmes du rythme, de la danse et de l’espace. Dans le cas contraire, il est aussi possible que je résigne à mes idéaux et rêves et utilise des logiciels commerciaux, comme la référence Live d’Ableton, mais dans l’idée de le hacker via d’autres programmes comme gibberwocky (Roberts et Wakefield, 2017), pour ne pas rester seul dans la création.
@@ -46,13 +46,13 @@ Cette radicalité dans la recherche et création, en utilisant pratiquement excl
 Enfin, je finirai de la même manière que le fait Lewis (2018, p. 128) dans son article _Why do we want our computers to improvise ?_, en citant Arnold Davidson :
 « What we say about human / computer interaction is all too frequently dictated by an already determinate picture of the boundaries of the possible and the impossible. [...] When one is pushed to go beyond already established models of intelligibility and habitual practices of the self, when one searches for new forms of self and of social intelligibility, new modes of freedom, the improvisatory way of life assumes not only all of its ethico-political force, but also all of its very real risks of unintelligibility and self-collapse. »
 
-Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon "amour" éventuel, c'est de pouvoir dire au crépuscule de ma vie, à l'instar de Daniel Pennac, qui poursuit la saga de la famille Malausaine depuis 40 ans : "Je ne m'attendais pas à ce que cela dure, comme dure une vie". 
+Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon « amour » éventuel, c'est de pouvoir dire au crépuscule de ma vie, à l'instar de Daniel Pennac, qui poursuit la saga de la famille Malausaine depuis 40 ans : « Je ne m'attendais pas à ce que cela dure, comme dure une vie. » 
 
 # Questions infinies
 
-Issu du film _Val Kilmer - Une vie entre "Top Gun" et "The Doors"_, où Val Kilmer joue et reprend les propos de Mark Twain :
-"Comment guérit on un coeur brisé ? Quels sont les mots qui guérissent un coeur brisé ? 
-Je sais bien que ce n’est pas la plus importante question du monde monde, mais c’est le boulet et la chaîne autour de ma mémoire ce soir."
+Issu du film _Val Kilmer - Une vie entre « Top Gun » et « The Doors »_, où Val Kilmer joue et reprend les propos de Mark Twain :
+« Comment guérit on un coeur brisé ? Quels sont les mots qui guérissent un coeur brisé ? 
+Je sais bien que ce n’est pas la plus importante question du monde monde, mais c’est le boulet et la chaîne autour de ma mémoire ce soir. »
 
 Tentative de réponse momentanée : Si la personne est toujours en vie, un coeur pourrait parfois peut-être guérir que de cette même personne qui l'a brisé, si elle nous prend dans ses bras, en nous disant simplement la plus belle phrase des phrases : je t'aime.
 Si elle n'est plus en vie ou quoiqu'il en soit, la guérison ne peut venir que de la foi dans la vie et dans ce monde, en donnant le plus d'amour possible...
