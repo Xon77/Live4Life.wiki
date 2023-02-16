@@ -8,7 +8,7 @@ As James Yorke says in its chaos theory, we must be ready to change our plans at
 
 Fixed compositions do not interest me no longer, since it does not integrate the risk of Life...
 
-**Quotations:**
+**Quotations :**
 
 «Il faut porter en soi un chaos pour pouvoir mettre au monde une étoile dansante». _Nietzsche_
 
