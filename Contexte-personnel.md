@@ -28,7 +28,7 @@ Ma vision et philosophie sont à modérer évidemment et le temps et la vie (si 
 
 Comme l'évoque l'écrivain Andreï Makine, la phrase, formulée par Dostoïeski « La beauté sauvera le monde », « veut tout dire sans rien dire » : « Je pense que ce qui sauvera le monde, c'est peut-être la tentative complètement désespérée des derniers poètes et des derniers écrivains qui disent : « l'homme ce n'est pas un morceau de chair, l'homme ce n'est pas son statut social, l'homme ce n'est pas ces petites mondanités, l'homme ce n'est pas quelqu'un qui avec 30 millions de spectateurs regarde un match de foot pendant que les gens meurent en Ukraine. L'homme, c'est quelque chose d'autre. Et les poètes essaient de le dire. Et ça, cette vision sauvera le monde, je le crois. »
 
-** Autres Citations :**
+**Autres Citations :**
 
 « Aimons la goutte qui fait déborder le vase. C'est grâce à elle que commence le changement. » _Inconnu_
 
