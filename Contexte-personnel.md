@@ -24,7 +24,7 @@ J'ai connu la faculté de Montréal à un moment de transition :
 Autrefois, au début de mes études en 2015, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) avec Olivier Bélanger ou Patrick Saint Denis, les défenseurs et représentants de l'open source ont finalement disparu petit à petit au cours de mon parcours et ont été rattrapés par la vie (ce qui m'arrivera sûrement).
 Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'agit que de considérations esthétiques ou de marché.
 
-Ma vision et philosophie sont à modérer évidemment et le temps m'aidera sûrement à le faire...
+Ma vision et philosophie sont à modérer évidemment et le temps et la vie m'aideront sûrement peut-être à le faire...
 
 **Citations :**
 
