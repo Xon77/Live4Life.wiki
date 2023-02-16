@@ -50,6 +50,30 @@ Comme pourrait l'enseigner une leçon du petit prince, « il n'y a pas de bonnes
 
 Bien que Louis Aragon ne se soit jamais considéré comme un écrivain engagé (du moins non pas dans le sens de Jean Paul Sartre, mais davantage au sens du langage de la concierge), il dit : « Chaque matin, je me repose la question de mon choix politique et... je ré-adhère au PCF (Parti communiste français). [...] La littérature est un évènement et le roman doit être considéré comme tel. L'évènement n'est pas une chose préfabriquée. Cette littérature engagée dont on me parle m'a l'air d'une littérature préfabriquée. Je pense à certaines choses, elle me tiennent à coeur, j'en parle, je leur donne figure, elles passent dans les poèmes, dans les romans, c'est une autre affaire. Mais ça n'est pas parce que je sacrifie et je me sacrifie, et qu'au lieu de raconter les jolies sur les fleurs et les oiseaux, pour lesquelles j'étais peut-être fait, je décide de remplir mon devoir de citoyen en écrivant.»
 
+« Celui qui croyait au ciel
+
+Celui qui n'y croyait pas
+
+Du haut de la citadelle
+
+La sentinelle tira
+
+Par deux fois et l'un chancelle
+
+L'autre tombe Qui mourra
+
+Celui qui croyait au ciel
+
+Celui qui n'y croyait pas
+
+Ils sont en prison 
+
+Lequel a le plus triste grabat
+
+Lequel plus que l'autre gèle
+
+Lequel préfère les rats. » _La Rose et le Réséda_ de_Louis Aragon_
+
 Comme je l'écris en conclusion de ma thèse de doctorat :
 mon souhait n’est pas de rester seul dans cette aventure. En livrant ce programme en source libre, j’espère aussi faire vivre et perdurer l’outil de performance spatiale, en rencontrant de réels compagnons de travail et de combat dans SuperCollider et les logiciels audiovisuels en source libre, pour collaborer autour de nuits de concerts autour des thèmes du rythme, de la danse et de l’espace. Dans le cas contraire, il est aussi possible que je résigne à mes idéaux et rêves et utilise des logiciels commerciaux, comme la référence Live d’Ableton, mais dans l’idée de le hacker via d’autres programmes comme gibberwocky (Roberts et Wakefield, 2017), pour ne pas rester seul dans la création.
 
@@ -68,7 +92,7 @@ Qui formaient nef et se croisèrent et se défeuillent.
 
 J'inventerai pour toi la rose sous le porche 
 
-Des amants qui n'ont point d'autre lit que leurs bras. » _Louis Aragon_
+Des amants qui n'ont point d'autre lit que leurs bras. » _J'inventerai pour toi la rose_ de _Louis Aragon_
 
 # Questions infinies
 
