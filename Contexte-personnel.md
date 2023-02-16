@@ -30,7 +30,7 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 **Autres Citations :**
 
-« Aucune institution n’émancipe les gens... L'esprit critique, on se l'apprend soi-même, à travers ce que l'on voit, ce que l'on juge, ou expérimente. »
+« Aucune institution n’émancipe les gens... L'esprit critique, on se l'apprend soi-même, à travers ce que l'on voit, ce que l'on juge, ou expérimente. » _Jacques Rancière_
 
 « Aimons la goutte qui fait déborder le vase. C'est grâce à elle que commence le changement. » _Inconnu_
 
