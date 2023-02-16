@@ -60,7 +60,7 @@ Enfin, je finirai de la même manière que le fait Lewis (2018, p. 128) dans son
 
 Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon « amour » éventuel, c'est de pouvoir dire au crépuscule de ma vie, à l'instar de Daniel Pennac, qui poursuit dans ses livres la saga de la famille Malausaine depuis 40 ans : « Je ne m'attendais pas à ce que cela dure, comme dure une vie. » 
 
-J'aimerais (ou aurais aimé) pouvoir former un couple à l'instar de Louis Aragon et Elsa Triolet et inventer et déclarer mon amour : 
+J'aimerais (ou aurais aimé) pouvoir former un couple à l'instar de Louis Aragon et Elsa Triolet et inventer et déclarer mon amour ainsi : 
 
 « J'inventerai pour toi la rose des doigts adorants
 
@@ -68,7 +68,7 @@ Qui formaient nef et se croisèrent et se défeuillent.
 
 J'inventerai pour toi la rose sous le porche 
 
-Des amants qui n'ont point d'autre lit que leurs bras. »
+Des amants qui n'ont point d'autre lit que leurs bras. » _Louis Aragon_
 
 # Questions infinies
 
