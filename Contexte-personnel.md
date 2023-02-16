@@ -51,7 +51,7 @@ Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon 
 # Questions infinies
 
 Issu du film _Val Kilmer - Une vie entre « Top Gun » et « The Doors »_, où Val Kilmer joue et reprend les propos de Mark Twain :
-« Comment guérit on un coeur brisé ? Quels sont les mots qui guérissent un coeur brisé ? 
+« Comment guérit-on un coeur brisé ? Quels sont les mots qui guérissent un coeur brisé ? 
 Je sais bien que ce n’est pas la plus importante question du monde monde, mais c’est le boulet et la chaîne autour de ma mémoire ce soir. »
 
 Tentative de réponse momentanée : Si la personne est toujours en vie, un coeur pourrait parfois peut-être guérir que de cette même personne qui l'a brisé, si elle nous prend dans ses bras, en nous disant simplement la plus belle phrase des phrases : je t'aime.
