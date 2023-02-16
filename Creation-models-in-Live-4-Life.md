@@ -10,4 +10,5 @@ Fixed compositions do not interest me no longer, since it does not integrate the
 
 **Quotations:**
 
-« Il faut porter en soi un chaos pour pouvoir mettre au monde une étoile dansante ». _Nietzsche_
+«Il faut porter en soi un chaos pour pouvoir mettre au monde une étoile dansante». _Nietzsche_
+"You must have chaos within you to give birth to a dancing star." _Nietzsche_
