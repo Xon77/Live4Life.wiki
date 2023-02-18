@@ -84,7 +84,7 @@ Enfin, je finirai de la même manière que le fait Lewis (2018, p. 128) dans son
 
 La solitude qui m'a fait commencer ce projet sera peut-être aussi la cause de sa fin. Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon « amour » éventuel, c'est de pouvoir dire au crépuscule de ma vie, à l'instar de Daniel Pennac, qui poursuit dans ses livres la saga de la famille Malausaine depuis 40 ans : « Je ne m'attendais pas à ce que cela dure, comme dure une vie. » 
 
-J'aimerais (ou aurais aimé) pouvoir former un couple à l'instar de Louis Aragon et Elsa Triolet et inventer et déclarer mon amour ainsi : 
+J'aimerais (ou aurais aimé) pouvoir former un couple à l'instar de Louis Aragon et Elsa Triolet et inventer et déclarer mon amour de manière similaire à ce poème : 
 
 « J'inventerai pour toi la rose des doigts adorants
 
