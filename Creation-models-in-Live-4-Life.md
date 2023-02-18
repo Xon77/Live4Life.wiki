@@ -13,3 +13,7 @@ Fixed compositions do not interest me no longer, since it does not integrate the
 « Il faut porter en soi un chaos pour pouvoir mettre au monde une étoile dansante. » _Nietzsche_
 
 "You must have chaos within you to give birth to a dancing star." _Nietzsche_
+
+# How to rethink live sound editing
+
+Sound event and buffer folder manipulation
