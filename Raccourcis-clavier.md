@@ -58,7 +58,6 @@ F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres d
 * `alt + *$` : Changement vers la séquence suivante
 * `alt + M` : Changement aléatoire de séquence dans la liste de la piste de sélection des séquences (auparavant -> Changement aléatoire du Preset dans la liste de preset, éventuellement dans un type de preset - mais sur l'autre piste A ou B avec Xfade) (A transformer en alt + shift + M ou conserver alt + M si le suivant est M ?)
 (A faire XXX) `alt + M` : Changement aléatoire de séquence du même type de séquence que la séquence sélectionnée
-
 - 2 commandes à retirer pour le concert au cas ou ??? :
 * `control + alt + M` : Changement aléatoire du Preset dans la liste de presets, éventuellement dans un type de preset
 (A faire XXX) `control + alt + P` : Redéclenchement du preset prévu originellement dans la présélection des séquences de la piste du TracksPreset
