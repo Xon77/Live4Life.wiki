@@ -65,7 +65,7 @@ F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres d
 
 ## 2. ShortCuts de contrôle dans la séquence :
 
-### 2.a. Changement de Dossiers Sonores (spécifiques à la structure utilisée): 
+### 2.a. Changement de Dossiers Sonores (spécifique à la structure définie): 
 * `<>` : Changement aléatoire du dossier son vers le même type de dossier son que la séquence en cours
 * `W` : Changement aléatoire du dossier son 
 * `X` : Changement du dossier son -1
