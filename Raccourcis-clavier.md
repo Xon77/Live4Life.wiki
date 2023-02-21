@@ -14,8 +14,8 @@ Les 4 touches en haut à droite (comprenant le Backspace) :
 * `alt + 0à` : Focalisation sur le module de spatialisation
 
 Si le Tab est la séquence :
-* `_-` : Switch entre les vues OUT L / FX L &  OUT R / FX R
-* `°)` : Switch entre les vues RAT / STR / CEN &  RAT 2 / STR 2 / CEN 2
+* `_-` : Switch entre les modules OUT L / FX L &  OUT R / FX R
+* `°)` : Switch entre les modules RAT / STR / CEN &  RAT 2 / STR 2 / CEN 2
 * `alt + °)` : Activation du mode de transparence pour les modules RAT / STR / CEN & Switch vers la vue par défaut RAT / STR / CEN
 
 Si le Tab est le Global (Pas d'autres distinctions hormis P pour Preset) (A faire pour les switch d'affichage plus haut) :
