@@ -56,8 +56,8 @@ F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres d
 * `*$` : Changement vers la séquence +1 dans la liste de la piste de sélection des séquences
 * `alt + ^¨` : Changement vers la séquence précédente (précédemment appelée)
 * `alt + *$` : Changement vers la séquence suivante
-* `alt + M` : Changement aléatoire de séquence dans la liste de la piste de sélection des séquences (auparavant -> Changement aléatoire du Preset dans la liste de preset, éventuellement dans un type de preset - mais sur l'autre piste A ou B avec Xfade) (A transformer en alt + shift + M ou conserver alt + M si le suivant est M ?)
-(A faire XXX) `alt + M` : Changement aléatoire de séquence du même type de séquence que la séquence sélectionnée
+* `M` : Changement aléatoire de séquence du même type de famille de séquence que la séquence sélectionnée (définie pour chaque projet par ~tracksChooseSmallFamilyFunction)
+* `alt + M` : Changement aléatoire de séquence dans la liste de la piste de sélection des séquences (auparavant -> `shift + M` : Changement aléatoire du Preset dans la liste de preset, éventuellement dans un type de preset - mais sur l'autre piste A ou B avec Xfade)
 * `control + alt + M` : Changement aléatoire du Preset dans la liste de presets, éventuellement dans un type de preset (à retirer éventuellement en performance pour le concert)
 
 ## 2. ShortCuts de contrôle dans la séquence :
