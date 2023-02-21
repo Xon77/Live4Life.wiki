@@ -65,12 +65,11 @@ F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres d
 
 ## 2. ShortCuts de contrôle dans la séquence :
 
-### 2.a. Changement de Dossiers Sonores (spécifiques à la structure utilisée) :
+### 2.a. Changement de Dossiers Sonores (spécifiques à la structure utilisée): 
 * `<>` : Changement du dossier son vers le même type de dossier son que la séquence (auparavant changement du temps de temps de glissando)
 * `W` : Changement du dossier son -1
 * `X` : Changement du dossier son +1
 * `C` : Changement aléatoire du dossier son
-
 * `shift + <>` : Changement aléatoire du dossier son du type AR/AS (refraction/résonance)
 * `shift + W` : Changement aléatoire du dossier son du type IP/DR (percussif)
 * `shift + X` : Changement aléatoire du dossier son du type PN/IT (piano et instruments traditionnels)
@@ -79,7 +78,6 @@ F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres d
 ### 2.b. Changement Modules et retour à l’état initial de la séquence et du FX :
 * `%ù` : Changement aléatoire du module Buffer
 * `£`` : Changement aléatoire du module Rate
-
 * `P` : Redéclenchement du Preset pour le remettre dans son état initial si modifié
 * `alt + P` : Redéclenchement de l’état initial de tous les presets
 
@@ -90,7 +88,6 @@ F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres d
 * `shift + @#` -> ???
 * `alt + @#`  : Changement du mode aléatoire des bus de contrôle sur les vitesses de lecture (A changer)
 * `control + shift` : Changement  du signe (-/+) pour les vitesses de lecture 
-
 * `F4 / F5 / F6` : Changement du temps de glissando des bus de vitesses de lecture (0 / 10 / 30) (mais F4 ne fonctionne pas ? Pourquoi ? -> en en attendant pour l’instant -> F5 à 30 et F6 à 0)
 * `F7 / F8 / F9` : Choix du paramètre d’action des bus de contrôle (RAT / STR / CEN)
 
