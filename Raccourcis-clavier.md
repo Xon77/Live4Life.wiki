@@ -1,6 +1,8 @@
 # Raccourcis clavier et correspondance actuelles sur clavier Azerty du programme Live 4 Life :
 
--> A considérer l’ergonomie et les possibilités d'erreur avec les modulateurs (shift) ou la désactivation du Caps Lock ou la proximité des touches. Par exemple, M, qui a un impact important en modifiant une séquence aléatoirement, est susceptible d’être appelé malencontreusement lors du mode de jeu avec les vitesses de lecture
+L’ergonomie des raccourcis clavier seraient à reconsidérer. Il peut exister des possibilités d'erreur avec les modulateurs (shift) ou la désactivation du Caps Lock ou la proximité des touches. Par exemple, M, qui a un impact important en modifiant une séquence aléatoirement, est susceptible d’être appelé malencontreusement lors du mode de jeu avec les vitesses de lecture.
+
+Les raccourcis clavier supposent que le Caps Lock est activé.
 
 ## 0. ShortCuts graphiques (modification de la vue des onglets et des modules) :
 
