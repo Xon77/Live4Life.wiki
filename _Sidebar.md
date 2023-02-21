@@ -12,4 +12,5 @@
 * [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
 
 ### **Version française (à venir)**
+* [Configurations spatiales de haut-parleurs](https://github.com/Xon77/Live4Life/wiki/Configurations-spatiales-de-haut-parleurs)
 * [Raccourcis clavier](https://github.com/Xon77/Live4Life/wiki/Raccourcis-clavier)
