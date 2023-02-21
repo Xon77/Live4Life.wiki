@@ -80,7 +80,7 @@ Si l'onglet est le Global :
 * `Ctrl + G` : Activation ou non du mode Glissando
 * `Ctrl + L` : Activation ou non du mode Loop
 
-## 3. ShortCuts en fonction des modes de jeux choisis (Paramètres avec des bus de contrôle ou Montage) :
+## 3. ShortCuts sur les bus de contrôle des paramètres et gestion des effets :
 
 * `@#` -> Changement de config du clavier entre 2 Modes : Jeu sur les Paramètres (vitesses de lecture) / Montage
 (Le mode de Spatialisation n'est pas inclus dans les shortcuts)
@@ -94,21 +94,23 @@ Si l'onglet est le Global :
 * `Ctrl + D` : FX Server ALL
 * `Ctrl + F` : FX Swich entre Server 1 & 2
 
-### 3.a. Mode Vitesse de lecture (Paramètre par défaut, mais possibilité d’action sur le pitchshift et autres) :
+## 4. ShortCuts en fonction des modes de jeux choisis (en fonction du bouton en haut à gauche de la fenêtre principale: KeyR / KeyN / KeyS) :
+
+### 4.a. KeyR -> Mode Vitesse de lecture (Paramètre par défaut, mais possibilité d’action sur le pitchshift et autres) :
 * `De 1 à 8` : 8 (0.05 / 0.1 / 0.2 / 0.4 / 0.6 / 0.8 / 1 / 1.5)
 * `De A à O` : 9 (2 / 3 / 5 / 10 / 20 / 30 / 40 / 50 / 75)
 * `De Q à G` : 9 (100 / 200 / 500 / 1000 / 10000)
 * `H` : Changement de valeurs de la synthèse de modulation du paramètre
 * `J / K / L` : Changement du type de synthèse de modulation du paramètre
 
-### 3.b. Mode Montage :
+### 4.b. KeyN -> Mode Montage :
 * `De 1 à 8` : Changement de piste de 1 à 8 (et si l'on rappuie de A vers B)
 * `De A à I` : Déclenchement d'un évènement de la piste 1 à 8
 * `De Q à K` : Déclenchement de plusieurs évènement de la piste 1 à 8, selon le nb défini dans le slider
 * `O` : Changement de la vitesse de lecture à Rat 1 (0.2 par défaut)
 * `L` :  Changement de la vitesse de lecture à Rat 2 (5 par défaut)
 
-### 3.c. Mode Spatialisation :
+### 4.c. KeyS -> Mode Spatialisation :
 * `De 1 à 8` : Changement de piste de 1 à 8 (et si l'on rappuie de A vers B)
 * `De A à O` : Changement du type de trajectoire (14 catégorisés en sous-ensembles, mais 9 représentés) :
 * `A` : 2 Fix
