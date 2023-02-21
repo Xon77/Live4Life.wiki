@@ -6,7 +6,7 @@ Screen view representing different windows of the spatial tool:
 * 0: Control panel.
 * 1: Level indicators showing the volume of 16 loudspeakers.
 * 2: Sequence view with parameter modules of 200 values.
-* 3: 2D trajectory library editor built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library).
+* 3: 2D trajectory library editor built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library). The trajectory editor can be opened with `Traj` button, which is above the RTM module.
 
 ***
 
