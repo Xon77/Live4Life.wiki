@@ -24,7 +24,8 @@ Si l'onglet est le Global :
 
 ## 1. ShortCuts de contrôle des pistes :
 
-* `Enter` : Sélection par alternance des pistes qui jouent
+* `Enter` : Sélection par alternance des pistes si aucune piste ne joue. Sinon, alternance entre les pistes su premier serveur.
+`shift + Enter` : Sélection de la piste 1 si aucune piste ne joue. Sinon, alternance entre les pistes su deuxième serveur.
 * `alt + (1 à 8)` : Changement de pistes et de sélection entre A et B en rappelant
 
 ### 1.a. Volume :
