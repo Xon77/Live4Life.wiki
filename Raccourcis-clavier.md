@@ -87,7 +87,7 @@ Si l'onglet est le Global :
 * `shift + @#` -> ???
 * `alt + @#`  : Changement du mode aléatoire des bus de contrôle sur les vitesses de lecture (A changer)
 * `control + shift` : Changement  du signe (-/+) pour les vitesses de lecture 
-* `F4 / F5 / F6` : Changement du temps de glissando des bus de vitesses de lecture (0 / 10 / 30) (mais F4 ne fonctionne pas ? Pourquoi ? -> en en attendant pour l’instant -> F5 à 30 et F6 à 0)
+* `F4 / F5 / F6` : Changement du temps de glissando des bus de vitesses de lecture (10 / 30 / 0)
 * `F7 / F8 / F9` : Choix du paramètre d’action des bus de contrôle (RAT / STR / CEN)
 * `Ctrl + Q` : Trig ALL
 * `Ctrl + S` : Switch entre Track et Others
