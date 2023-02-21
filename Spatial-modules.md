@@ -1,10 +1,4 @@
-<h1 align="center"> Spatial modules </h1>
-
-<img width="1045" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214569109-88dca51b-3958-490f-961f-8387cdd2d8ef.png">
-
-***
-
-<h1 align="center"> 2D Trajectory editor </h1>
+<h1 align="center"> Sequence View and 2D Trajectory editor </h1>
 
 ![Global2](https://user-images.githubusercontent.com/1010040/214515936-b4507a05-d021-41b9-8721-bcb0beb6d744.jpg)
 
@@ -13,6 +7,12 @@ Screen view representing different windows of the spatial tool:
 * 1: Level indicators showing the volume of 16 loudspeakers.
 * 2: Sequence view with parameter modules of 200 values.
 * 3: 2D trajectory library editor built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library).
+
+***
+
+<h1 align="center"> Spatial modules </h1>
+
+<img width="1045" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214569109-88dca51b-3958-490f-961f-8387cdd2d8ef.png">
 
 ***
 
