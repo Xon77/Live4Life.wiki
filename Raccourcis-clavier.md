@@ -70,10 +70,10 @@ F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres d
 * `W` : Changement aléatoire du dossier son 
 * `X` : Changement du dossier son -1
 * `C` : Changement du dossier son +1
-* `shift + <>` : Changement aléatoire du dossier son du type AR/AS (refraction/résonance)
-* `shift + W` : Changement aléatoire du dossier son du type IP/DR (percussif)
-* `shift + X` : Changement aléatoire du dossier son du type PN/IT (piano et instruments traditionnels)
-* `shift + C` : Changement aléatoire du dossier son (pièces et enregistrements)
+* `shift + <>` : Si le preset de la séquence contient une ~bufSequence enregistrée, changement aléatoire dans la séquence de dossiers sons Doux.  Sinon, changement aléatoire du dossier son du type AR/AS (~folderStructureAValues à définir, par exemple : refraction/résonance).
+* `shift + W` : Si le preset de la séquence contient une ~bufSequence enregistrée, changement aléatoire dans la séquence de dossiers sons Violents. Sinon, changement aléatoire du dossier son du type IP/DR (~folderStructureDValues à définir, par exemple : percussif).
+* `shift + X` : Si le preset de la séquence contient une ~bufSequence enregistrée, changement +1 en série dans la séquence de dossiers sons Doux. Sinon, changement aléatoire du dossier son du type PN/IT (~folderStructureIValues à définir, par exemple : piano et instruments traditionnels).
+* `shift + C` : Si le preset de la séquence contient une ~bufSequence enregistrée, changement +1 en série dans la séquence de dossiers sons Violents. Sinon, changement aléatoire du dossier son (~folderStructurRAValues à définir, par exemple : pièces et enregistrements).
 
 ### 2.b. Changement Modules et retour à l’état initial de la séquence et du FX :
 * `%ù` : Changement aléatoire du module Buffer
