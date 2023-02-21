@@ -34,7 +34,7 @@ Si l'onglet est le Global :
 * `B` : Cut du son en 4 sec. (temps défini dans Cut 2) -> pour donner des respirations et accélérer le changement de texture sonore
 * `N` : Cut du son en 7 sec. (temps défini dans Cut 3)
 
-### 1.b. Lecture Séquence (si contrôleur Akai est connecté (?, & .:) agissent sur les FX) :
+### 1.b. Lecture Séquence (si contrôleur Akai APC Mini est connecté (?, & .:) agissent sur les FX) :
 * `Barre de lecture` : Play / Stop de la piste sélectionnée avec remise à 0 et avec quantisation (à changer en mode continu ?)
 * `?,` : Play / Stop de la piste sélectionnée avec remise à 0 sans quantisation (à étendre à toutes les pistes)
 * `.;` : Play / Stop de la piste sélectionnée en continu sans quantisation 
