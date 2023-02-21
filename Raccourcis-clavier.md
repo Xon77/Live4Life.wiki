@@ -72,10 +72,12 @@ Si l'onglet est le Global :
 * `shift + C` : Si le preset de la séquence contient une ~bufSequence enregistrée, changement +1 en série dans la séquence de dossiers sons Violents. Sinon, changement aléatoire du dossier son (~folderStructurRAValues à définir, par exemple : pièces et enregistrements).
 
 ### 2.b. Changement Modules et retour à l’état initial de la séquence et du FX :
-* `%ù` : Changement aléatoire de la séquence du module Buffer
-* `£`` : Changement aléatoire de la séquence du module Rate
 * `P` : Redéclenchement du Preset pour le remettre dans son état initial si modifié
 * `alt + P` : Redéclenchement de l’état initial de tous les presets de la piste
+* `%ù` : Changement aléatoire de la séquence du module Buffer
+* `£`` : Changement aléatoire de la séquence du module Rate
+* `Ctrl + G` : Activation ou non du mode Glissando
+* `Ctrl + L` : Activation ou non du mode Loop
 
 ## 3. ShortCuts en fonction des modes de jeux choisis (Paramètres avec des bus de contrôle ou Montage) :
 
@@ -86,6 +88,10 @@ Si l'onglet est le Global :
 * `control + shift` : Changement  du signe (-/+) pour les vitesses de lecture 
 * `F4 / F5 / F6` : Changement du temps de glissando des bus de vitesses de lecture (0 / 10 / 30) (mais F4 ne fonctionne pas ? Pourquoi ? -> en en attendant pour l’instant -> F5 à 30 et F6 à 0)
 * `F7 / F8 / F9` : Choix du paramètre d’action des bus de contrôle (RAT / STR / CEN)
+* `Ctrl + Q` : Trig ALL
+* `Ctrl + S` : Switch entre Track et Others
+* `Ctrl + D` : FX Server ALL
+* `Ctrl + F` : FX Swich entre Server 1 & 2
 
 ### 3.a. Mode Vitesse de lecture (Paramètre par défaut, mais possibilité d’action sur le pitchshift et autres) :
 * `De 1 à 8` : 8 (0.05 / 0.1 / 0.2 / 0.4 / 0.6 / 0.8 / 1 / 1.5)
