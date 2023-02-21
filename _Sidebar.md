@@ -3,6 +3,7 @@
 * [Photos](https://github.com/Xon77/Live4Life/wiki/Controller-evolution-and-expansion)
 * [Motivations and objectives (short)](https://github.com/Xon77/Live4Life/wiki/Motivations-and-objectives-(short))
 <!--   * [Context explanations](https://github.com/Xon77/Live4Life/wiki/Context-explanations) -->
+* [Spatial loudspeaker configurations]https://github.com/Xon77/Live4Life/wiki/Spatial-loudspeaker-configurations
 * [Parameter modules](https://github.com/Xon77/Live4Life/wiki/Parameter-modules)
   * [Rhythmic modules](https://github.com/Xon77/Live4Life/wiki/Rhythmic-modules) 
   * [Spatial modules](https://github.com/Xon77/Live4Life/wiki/Spatial-modules)
