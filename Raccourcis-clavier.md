@@ -13,12 +13,12 @@ Les 4 touches en haut à droite (comprenant le Backspace) :
 * `0à` : Switch entre différents modules dans l'onglet Sequence : BUF / ENV / SPA / MUL RAT ... (pourrait agir sur d'autres choses dans d'autres onglets)
 * `alt + 0à` : Focalisation sur le module de spatialisation
 
-Si le Tab est la séquence :
+Si l'onglet est la séquence :
 * `_-` : Switch entre les modules OUT L / FX L &  OUT R / FX R
 * `°)` : Switch entre les modules RAT / STR / CEN &  RAT 2 / STR 2 / CEN 2
 * `alt + °)` : Activation du mode de transparence pour les modules RAT / STR / CEN & Switch vers la vue par défaut RAT / STR / CEN
 
-Si le Tab est le Global (Pas d'autres distinctions hormis P pour Preset) (A faire pour les switch d'affichage plus haut) :
+Si l'onglet est le Global :
 * `_-` : Switch entre pistes A / B global
 * `°)` : Switch entre les pistes A / B qui jouent ou non
 
