@@ -48,8 +48,7 @@ Si l'onglet est le Global :
 * `alt + shift + :/` : Switch Série / Parallèle des FX
 * `alt + shift + +=` : Shuffle des FX
 * `alt + shift + %ù` : Random du module de la série d'envoi vers les FX
-
-F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres des FX (du plus rapide au plus long)
+* `F1 / F2 / F3` : différents temps de Xfade et d’interpolation des paramètres des FX (du plus rapide au plus long)
 
 ### 1.e. Changement Séquence :
 * `^¨` : Changement vers la séquence -1 dans la liste de la piste de sélection des séquences
