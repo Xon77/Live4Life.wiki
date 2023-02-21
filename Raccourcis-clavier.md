@@ -93,7 +93,7 @@ Si l'onglet est le Global :
 * `F4 / F5 / F6` : Changement du temps de glissando des bus de vitesses de lecture (10 / 30 / 0)
 * `F7 / F8 / F9` : Choix du paramètre d’action des bus de contrôle (RAT / STR / CEN)
 
-## 4. ShortCuts en fonction des modes de jeux choisis (en fonction du bouton en haut à gauche de la fenêtre principale: KeyR / KeyN / KeyS) :
+## 4. ShortCuts en fonction des modes de jeux choisis (en fonction du bouton en haut à gauche de la fenêtre principale : KeyR / KeyN / KeyS) :
 
 ### 4.a. KeyR -> Mode Vitesse de lecture (Paramètre par défaut, mais possibilité d’action sur le pitchshift et autres) :
 * `De 1 à 8` : 8 (0.05 / 0.1 / 0.2 / 0.4 / 0.6 / 0.8 / 1 / 1.5)
