@@ -82,10 +82,9 @@ Si l'onglet est le Global :
 
 ## 3. ShortCuts sur les bus de contrôle des paramètres et gestion des effets :
 
-* `@#` -> Changement de config du clavier entre 2 Modes : Jeu sur les Paramètres (vitesses de lecture) / Montage
-(Le mode de Spatialisation n'est pas inclus dans les shortcuts)
-* `shift + @#` -> ???
-* `alt + @#`  : Changement du mode aléatoire des bus de contrôle sur les vitesses de lecture (A changer)
+* `@#` -> Switch du temps de temps de Fade des bus de contrôle entre 0 et 30
+* `shift + @#` -> Défilement des temps de temps de Fade des bus de contrôle (entre 0, low, 0.01, 1, 2, 5, 10, 20, 30) 
+* `alt + @#`  : Changement du mode aléatoire des bus de contrôle sur les vitesses de lecture
 * `control + shift` : Changement  du signe (-/+) pour les vitesses de lecture 
 * `F4 / F5 / F6` : Changement du temps de glissando des bus de vitesses de lecture (10 / 30 / 0)
 * `F7 / F8 / F9` : Choix du paramètre d’action des bus de contrôle (RAT / STR / CEN)
