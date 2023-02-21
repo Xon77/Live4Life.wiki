@@ -7,9 +7,9 @@ Les raccourcis clavier supposent que le Caps Lock est activé.
 ## 0. ShortCuts graphiques (modification de la vue des onglets et des modules) :
 
 Les 4 touches en haut à droite (comprenant le Backspace) :
-* `<- (Backspace)` : Switch entre la Vue Seq & Global
-* `shift + <- (Backspace)` : Switch du scroll dans la Vue FX
-* `alt + <- (Backspace)` : Switch entre la Vue FX2 EQ & Spatialisation ambisonique (Valable même si le caps lock est désenclenché à la différence d’en dessous XXX)
+* `<- (Backspace)` : Switch entre l'onglet Seqence & Global
+* `shift + <- (Backspace)` : Switch du scroll dans les différents onglets FX
+* `alt + <- (Backspace)` : Switch entre la Vue FX2 EQ & Spatialisation ambisonique (valable même si le caps lock est désactivé à la différence des raccourcis ci-dessous)
 * `0à` : Switch de vue dans la Seq : BUF / ENV / SPA / MUL RAT ... (pourrait agir sur d'autres choses dans d'autres vues)
 * `alt + 0à` : Focalisation sur le module de spatialisation
 
