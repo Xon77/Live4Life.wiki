@@ -49,7 +49,7 @@ Si l'onglet est le Global :
 * `alt + shift + :/` : Switch Série / Parallèle des FX
 * `alt + shift + +=` : Shuffle des FX
 * `alt + shift + %ù` : Random du module de la série d'envoi vers les FX
-* `F1 / F2 / F3` : différents temps de Xfade et d’interpolation des paramètres des FX (du plus rapide au plus long)
+* `F1 / F2 / F3` : Différents temps de Xfade et d’interpolation des paramètres des FX (du plus rapide au plus long)
 * `Ctrl + Q` : Trig ALL
 * `Ctrl + S` : Switch entre Track et Others
 * `Ctrl + D` : FX Server ALL
