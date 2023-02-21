@@ -50,6 +50,10 @@ Si l'onglet est le Global :
 * `alt + shift + +=` : Shuffle des FX
 * `alt + shift + %ù` : Random du module de la série d'envoi vers les FX
 * `F1 / F2 / F3` : différents temps de Xfade et d’interpolation des paramètres des FX (du plus rapide au plus long)
+* `Ctrl + Q` : Trig ALL
+* `Ctrl + S` : Switch entre Track et Others
+* `Ctrl + D` : FX Server ALL
+* `Ctrl + F` : FX Swich entre Server 1 & 2
 
 ### 1.e. Changement Séquence :
 * `^¨` : Changement vers la séquence -1 dans la liste de la piste de sélection des séquences
@@ -80,7 +84,7 @@ Si l'onglet est le Global :
 * `Ctrl + G` : Activation ou non du mode Glissando
 * `Ctrl + L` : Activation ou non du mode Loop
 
-## 3. ShortCuts sur les bus de contrôle des paramètres et gestion des effets :
+## 3. ShortCuts sur les bus de contrôle des paramètres:
 
 * `@#` -> Switch du temps de temps de Fade des bus de contrôle entre 0 et 30
 * `shift + @#` -> Défilement des temps de temps de Fade des bus de contrôle (entre 0, low, 0.01, 1, 2, 5, 10, 20, 30) 
@@ -88,10 +92,6 @@ Si l'onglet est le Global :
 * `control + shift` : Changement  du signe (-/+) pour les vitesses de lecture 
 * `F4 / F5 / F6` : Changement du temps de glissando des bus de vitesses de lecture (10 / 30 / 0)
 * `F7 / F8 / F9` : Choix du paramètre d’action des bus de contrôle (RAT / STR / CEN)
-* `Ctrl + Q` : Trig ALL
-* `Ctrl + S` : Switch entre Track et Others
-* `Ctrl + D` : FX Server ALL
-* `Ctrl + F` : FX Swich entre Server 1 & 2
 
 ## 4. ShortCuts en fonction des modes de jeux choisis (en fonction du bouton en haut à gauche de la fenêtre principale: KeyR / KeyN / KeyS) :
 
