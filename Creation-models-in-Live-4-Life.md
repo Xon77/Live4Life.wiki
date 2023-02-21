@@ -14,7 +14,7 @@ Fixed compositions do not interest me no longer, since it does not integrate the
 
 "You must have chaos within you to give birth to a dancing star." _Nietzsche_
 
-# Creation models in practise 
+# Creation models in practice 
 
 # How to rethink live sound editing
 
