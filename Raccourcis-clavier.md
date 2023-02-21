@@ -10,7 +10,7 @@ Les 4 touches en haut à droite (comprenant le Backspace) :
 * `<- (Backspace)` : Switch entre l'onglet Seqence & Global
 * `shift + <- (Backspace)` : Switch du scroll dans les différents onglets FX
 * `alt + <- (Backspace)` : Switch entre la Vue FX2 EQ & Spatialisation ambisonique (valable même si le caps lock est désactivé à la différence des raccourcis ci-dessous)
-* `0à` : Switch de vue dans la Seq : BUF / ENV / SPA / MUL RAT ... (pourrait agir sur d'autres choses dans d'autres vues)
+* `0à` : Switch entre différents modules dans l'onglet Sequence : BUF / ENV / SPA / MUL RAT ... (pourrait agir sur d'autres choses dans d'autres onglets)
 * `alt + 0à` : Focalisation sur le module de spatialisation
 
 Si le Tab est la séquence :
