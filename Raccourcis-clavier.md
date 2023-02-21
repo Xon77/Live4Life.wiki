@@ -27,6 +27,7 @@ Si l'onglet est le Global :
 * `Enter` : Sélection par alternance des pistes si aucune piste ne joue. Sinon, alternance entre les pistes su premier serveur.
 * `shift + Enter` : Sélection de la piste 1 si aucune piste ne joue. Sinon, alternance entre les pistes su deuxième serveur.
 * `alt + (1 à 8)` : Sélection des pistes de 1 à 8 et sélection entre A et B si l'on est déjà sur la piste sélectionnée
+* `Ctrl + (1 à 6)` : Panic Presets à définir
 
 ### 1.a. Volume :
 * `V` : Cut du son en 0.1 sec. (temps défini dans Cut 1) (Mini Panic)
