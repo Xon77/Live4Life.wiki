@@ -76,10 +76,10 @@ F1 / F2 / F3 : différents temps de Xfade et d’interpolation des paramètres d
 * `shift + C` : Si le preset de la séquence contient une ~bufSequence enregistrée, changement +1 en série dans la séquence de dossiers sons Violents. Sinon, changement aléatoire du dossier son (~folderStructurRAValues à définir, par exemple : pièces et enregistrements).
 
 ### 2.b. Changement Modules et retour à l’état initial de la séquence et du FX :
-* `%ù` : Changement aléatoire du module Buffer
-* `£`` : Changement aléatoire du module Rate
+* `%ù` : Changement aléatoire de la séquence du module Buffer
+* `£`` : Changement aléatoire de la séquence du module Rate
 * `P` : Redéclenchement du Preset pour le remettre dans son état initial si modifié
-* `alt + P` : Redéclenchement de l’état initial de tous les presets
+* `alt + P` : Redéclenchement de l’état initial de tous les presets de la piste
 
 ## 3. ShortCuts en fonction des modes de jeux choisis (Paramètres avec des bus de contrôle ou Montage) :
 
