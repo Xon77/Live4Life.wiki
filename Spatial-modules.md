@@ -4,12 +4,6 @@
 
 ***
 
-<h1 align="center"> Spatial models and algorithms </h1>
-
-![SpaO](https://user-images.githubusercontent.com/1010040/214436354-913939b8-ad8e-48a2-90a5-9d9bccceb36c.jpg)
-
-***
-
 <h1 align="center"> 2D Trajectory editor </h1>
 
 ![Global2](https://user-images.githubusercontent.com/1010040/214515936-b4507a05-d021-41b9-8721-bcb0beb6d744.jpg)
@@ -19,6 +13,12 @@ Screen view representing different windows of the spatial tool:
 * 1: Level indicators showing the volume of 16 loudspeakers.
 * 2: Sequence view with parameter modules of 200 values.
 * 3: 2D trajectory library editor built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library).
+
+***
+
+<h1 align="center"> Spatial models and algorithms </h1>
+
+![SpaO](https://user-images.githubusercontent.com/1010040/214436354-913939b8-ad8e-48a2-90a5-9d9bccceb36c.jpg)
 
 ***
 
