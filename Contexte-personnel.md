@@ -46,6 +46,8 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 « Le principal ennemi de la vérité, ce n'est pas le mensonge, c'est la croyance. » _Friedrich Nietzsche_
 
+« Que vaut l'absoluité des principe, si c'est au détriment de la simple humanité, du bon sens, de la douceur, de la compassion ? » _André Comte Sponville_
+
 # Début d'une critique sur mes principes, croyances ou engagements fermés militant pour l'open source et ses conséquences et contradictions
 
 Comme pourrait l'enseigner une leçon du petit prince, « il n'y a pas de bonnes ou de mauvaises personnes, il y a des gens qui font ce qu'ils peuvent du mieux qu'ils peuvent, en fonction de ce dont ils disposent et de ce qu'ils ont reçu. Une personne ne peut pas donner ce qu'elle n'a pas, il est donc important de toujours cultiver l'amour. »
