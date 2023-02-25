@@ -40,13 +40,13 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 « Nous n'avons besoin de morale que faute d'amour. » _André Comte Sponville_
 
+« Que vaut l'absoluité des principe, si c'est au détriment de la simple humanité, du bon sens, de la douceur, de la compassion ? » _André Comte Sponville_
+
 « Il existe deux ensembles de principes. Les principes de pouvoir et de privilège et les principes de vérité et de justice. Si vous courez après le pouvoir et les privilèges, ce sera toujours au détriment de la vérité et de la justice. » _Noam Chomsky_
 
 « À notre époque, il n’est plus concevable de « ne pas s’occuper de politique ». Tous les problèmes sont des problèmes politiques, et la politique elle-même n’est qu’un amas de mensonges, de faux-fuyants, de sottise, de haine et de schizophrénie. » _George Orwell_
 
 « Le principal ennemi de la vérité, ce n'est pas le mensonge, c'est la croyance. » _Friedrich Nietzsche_
-
-« Que vaut l'absoluité des principe, si c'est au détriment de la simple humanité, du bon sens, de la douceur, de la compassion ? » _André Comte Sponville_
 
 # Début d'une critique sur mes principes, croyances ou engagements fermés militant pour l'open source et ses conséquences et contradictions
 
