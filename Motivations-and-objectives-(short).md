@@ -30,7 +30,7 @@ On the grave of Karl Marx, there is the following epitaph: **“The philosophers
 
 However, by persevering in this radical position, I have also excluded myself from the "world", because I no longer consider the profusion of electronic productions made with commercial software, even if I may like them, because they do not intrinsically transmit the idea of sharing and are not intended to put into questions dominant positions in society.
 
-Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the way.
+Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the same way.
 
 ## **A research on how to link and associate rhythm and space of sound events with dynamic, finite event-based spatialisation**
 
