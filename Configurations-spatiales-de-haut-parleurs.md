@@ -1,6 +1,6 @@
 # Algorithmes de spatialisation disponibles en fonction des configurations spatiales
 
-Certains algorithmes de spatialisation ne sont disponibles que pour certaines configurations spatiales
+Certains algorithmes de spatialisation ne sont disponibles que pour certaines configurations spatiales.
 
 # Pourquoi je privilégie dorénavant la quadriphonie ?
 
