@@ -38,6 +38,8 @@ In **continuous input-based spatialisation, you choose the position or trajector
 
 In **finite event-based spatialisation, you choose (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as Live 4 Life or Sound Particles). It tends to create more complex and confusing spatialisation.
 
+Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the way.
+
 ## **A way to mix different spatialisation concepts and paradigms**
 
 ### Mixing object-based and channel-based paradigms
