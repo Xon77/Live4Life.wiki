@@ -15,3 +15,4 @@
 * [Contexte personnel](https://github.com/Xon77/Live4Life/wiki/Contexte-personnel)
 * [Configurations spatiales de haut-parleurs](https://github.com/Xon77/Live4Life/wiki/Configurations-spatiales-de-haut-parleurs)
 * [Raccourcis clavier](https://github.com/Xon77/Live4Life/wiki/Raccourcis-clavier)
+[Modes de création dans Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Modes-de-création:-Pourquoi-l'improvisation%3F)
