@@ -6,7 +6,11 @@ Like the composer Francis Dhomont, my main concerns in music, art and life do no
 
 I could qualify my sound improvisations in the same way as Francis Dhomont does for his piece _Phœnix XXI_: “a music that is abstract in its realisation, but figurative in its intentionality”.
 
-I try to use free and open source code as much as possible, in order to not reproduce and encourage this commercial world.
+My improvisations thus question, via the tool and the way of creating, the most important themes in my life and offer my interpretation of society, as expressed by Luigi Nono, which is quoted by Joshua D. Parmenter (a long-time developer of SuperCollider) in every email on the SuperCollider mailing lists :
+
+“Every composer – at all times and in all cases – gives his own interpretation of how modern society is struc- tured: whether actively or passively, consciously or un- consciously, he makes choices in this regard. He may be conservative or he may subject himself to continual renewal; or he may strive for a revolutionary, historical or social palingenesis.”
+
+The project _Live 4 Life_, which is a form of resistance to this imposed world, was born from the desire to reconnect with life. It was created in response to the world and the en- vironment (societal, family and personal) in which I lived. I thus reflect in my improvisations this individualistic world and my disillusioned way of facing it, by **trying to use free code as much as possible, so as not to reproduce and encourage this commercial world**. Without my personal experiences or traumas in my family or in the professional world, having worked in multinational companies in the fields of banking, industry and communication, my intention of wanting to create this project in open source might never have seen the light of day.
 
 **Not wishing to adapt my ideas to a commercial product**, I chose in 2011 to develop my own spatialised sound performance tool on the open source SuperCollider platform, with the ultimate goal of going beyond the simple sharing of listening or looking. Indeed, the ultimate objective was to tend towards a liberalisation of modes of creations, focusing more on doing it together outside the market and the sharing of creative practices open to all, by giving all the code developed over the years, like many artists who distribute their codes in open source, such as Fredrik Olofsson or CHDH with egregore or vivarium projects.
 
