@@ -30,6 +30,8 @@ On the grave of Karl Marx, there is the following epitaph: **“The philosophers
 
 However, by persevering in this radical position, I have also excluded myself from the "world", because I no longer consider the profusion of electronic productions made with commercial software, even if I may like them, because they do not intrinsically transmit the idea of sharing and are not intended to put into questions dominant positions in society.
 
+Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the way.
+
 ## **A research on how to link and associate rhythm and space of sound events with dynamic, finite event-based spatialisation**
 
 Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporality (rhythm, density, duration and amplitude) of spatialised sound events.
@@ -37,8 +39,6 @@ Contrary to most tools with **input-based spatialisation** from a fixed number o
 In **continuous input-based spatialisation, you choose the position or trajectory of each continuous input** (like in most spatialisation plugins such as Ircam Spat). It tends to create more simple and clear spatialisation.
 
 In **finite event-based spatialisation, you choose (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as Live 4 Life or Sound Particles). It tends to create more complex and confusing spatialisation.
-
-Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the way.
 
 ## **A way to mix different spatialisation concepts and paradigms**
 
