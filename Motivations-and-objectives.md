@@ -20,7 +20,7 @@ The project _Live 4 Life_, which is a form of resistance to this imposed world, 
 
 According to Jacques T. Godbout, “**the work of art is a gift because the gift, [...] is what confirms to one another that we are not things**”. 
 * How then to express this gift in music, electronic performance or digital art ? 
-* Is showing or hearing an experience or a composition a sufficient form of expression or sharing ? 
+* **Is showing or hearing an experience or a composition a sufficient form of expression or sharing ? **
 * How to transmit more and create stronger links with others, by making the barrier that separates the researcher artist from the public fade and that the latter exchange their roles ?
 
 **My tool and technology practice aims to focus not just on what is created and entertainment, but on the how and how the work is done through code sharing and future training workshops or participative performance installations.**
