@@ -2,7 +2,7 @@
 
 Some spatialization algorithms are only available for certain spatial configurations.
 
-# Why do I now prefer quadraphony?
+# Why do I now prefer quadraphony ?
 
 As I noticed during my studies, particularly after my doctorate and even during my post-doctorate, access to large-scale spatial configurations (greater than octophony) and to spatialised concerts is difficult and relatively rare, especially in the context of spatial improvisation, which requires some prior rehearsal time in a concert situation. During my doctoral studies, the only times I had the opportunity to play with more than 8 speakers were during concerts in universities or during a concert in Akousma Festival at Usine C thanks to a system based on the [Dante](https://www.audinate.com) protocol. During the concerts at the JIM in 2019 or the ICMC conference in 2018, only 8 loudspeakers could be used during the spatialisation of performances, due to technical constraints related to live, while 16 loudspeakers were available.
 
