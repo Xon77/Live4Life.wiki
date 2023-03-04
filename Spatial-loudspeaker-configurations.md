@@ -1,3 +1,3 @@
-TO DO
+# Spatialization algorithms available depending on spatial configurations
 
 Access to this kind of spatial configuration in concert is relatively rare, especially in the context of spatial improvisation. The only times I've had the opportunity to play with more than 8 speakers have been at gigs at my own university through a system based on the Dante83 protocol. During the concerts at the JIM in 2019 or the ICMC conference in 2018, only 8 loudspeakers could be used during the spatialization of performances84.
