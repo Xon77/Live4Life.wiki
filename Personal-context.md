@@ -66,8 +66,8 @@ The one who didn't believe
 
 They are in jail. 
 
-Which one has the sadder couch?
+Which one has the sadder couch ?
 
-Which of the two is colder?
+Which of the two is colder ?
 
 Which one prefers rats ? [...]” _The Rose and the Mignonette_ by _Louis Aragon_
