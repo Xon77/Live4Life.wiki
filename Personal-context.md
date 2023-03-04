@@ -6,4 +6,4 @@ Some may consider crafting a critique of capitalism by staging factory sounds. I
 
 So I currently no longer wish to "interact" with people who use and promote commercial software. These companies have enough customers and I want to support more people who share in open source. The material that we teach and the choices of creation environment that we show to others in our creations (if they are interested in it) are a way of doing “promotion”. And, I no longer want to hear exclusively about Ableton Live or Max MSP (at least as little as possible), although they are very good tools, and I am forced to use them afterwards (see below). This formatting and lack of diversity to the detriment of open source is in my opinion to be combated.
 
-# Why did I stop all my relationships with Université de Montréal ?
+# Why did I stop all my relationships with the University of Montréal ?
