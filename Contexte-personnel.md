@@ -56,7 +56,7 @@ Bien que Louis Aragon ne se soit jamais considéré comme un écrivain engagé (
 
 « Celui qui croyait au ciel
 
-Celui qui n'y croyait pas
+Celui qui n'y croyait pas [...]
 
 Du haut de la citadelle
 
@@ -68,7 +68,7 @@ L'autre tombe Qui mourra
 
 Celui qui croyait au ciel
 
-Celui qui n'y croyait pas
+Celui qui n'y croyait pas [...]
 
 Ils sont en prison 
 
