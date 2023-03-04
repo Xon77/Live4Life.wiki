@@ -1,6 +1,6 @@
 # **A dream for Free and Open source living Art**
 
-## Focus on extra-musical themes in creations
+## Focus on extra-musical themes in creations : Capitalism, Free parties, Loneliness
 
 **Like the composer Francis Dhomont, my main concerns in music, art and life do not concern those of “pure music”, referring only to itself, but touch on extra-musical themes (capitalism, free parties, loneliness).** 
 
