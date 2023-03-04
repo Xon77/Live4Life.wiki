@@ -29,6 +29,8 @@ On the grave of Karl Marx, there is the following epitaph: **“The philosophers
 
 ## Social engagement of an artist
 
+Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance or its way of creating. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the same way.
+
 According to Jacques T. Godbout, “**the work of art is a gift because the gift, [...] is what confirms to one another that we are not things**”. 
 * How then to express this gift in music, electronic performance or digital art ? 
 * **Is showing or hearing an experience or a composition a sufficient form of expression or sharing ?**
@@ -37,5 +39,3 @@ According to Jacques T. Godbout, “**the work of art is a gift because the gift
 **My tool and technology practice aims to focus not just on what is created and entertainment, but on the how and how the work is done through code sharing and future training workshops or participative performance installations.**
 
 **However, by persevering in this radical position, I have also excluded myself from the “world“, because I no longer consider the profusion of electronic productions made with commercial software, even if I may like them, because they do not intrinsically transmit the idea of sharing and are not intended to put into questions dominant positions in society.**
-
-Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the same way.
