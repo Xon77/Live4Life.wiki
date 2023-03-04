@@ -23,7 +23,7 @@ According to Jacques T. Godbout, “**the work of art is a gift because the gift
 * Is showing or hearing an experience or a composition a sufficient form of expression or sharing ? 
 * How to transmit more and create stronger links with others, by making the barrier that separates the researcher artist from the public fade and that the latter exchange their roles ?
 
-My tool and technology practice aims to focus not just on what is created and entertainment, but on the how and how the work is done through code sharing and future training workshops or participative performance installations.
+**My tool and technology practice aims to focus not just on what is created and entertainment, but on the how and how the work is done through code sharing and future training workshops or participative performance installations.**
 
 On the grave of Karl Marx, there is the following epitaph: **“The philosophers have only interpreted the world in various ways. The point however is to change it”**.
 **The development, promotion and almost exclusive use of open source software represented my utopian way of changing my world, however small, like a little dust to stop the capitalist machine.**
