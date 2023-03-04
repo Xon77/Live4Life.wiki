@@ -10,7 +10,7 @@ What makes the difference with other spatialisation tools ?
 
 The **spatial performance tool** ***Live 4 Life*** aims to simplify the creation and control in real time of mass of spatialised sound objects on **various kinds of loudspeaker configurations (particularly stereo, quadriphonic or octophonic setups, as well as domes of 16, 24 or 32 loudspeakers...)** with several controllers (currently, you can control it with the GUI and the keyboard, and you can also add an [Akai APC Mini](https://www.akaipro.com/apc-mini), 2 tablets with [Lemur App](https://liine.net/en/products/lemur/), 2 [MIDI Fighter Twister](https://www.midifighter.com/#Twister) and a [Sensel Morph](https://morph.sensel.com)). 
 
-# **Links to concert excerpts**
+# **Some links to concert excerpts**
 
 * [1-minute concert excerpt at Journées d’Informatique Musicale in May 2019: _Free parties will survive_](https://youtu.be/gtzLdNBU2as)
 * [2'30 concert excerpt at Ultrasons Festival in January 2020: _Parmegiani meets SuperCollider_](https://youtu.be/PItu0WIPAFk)
