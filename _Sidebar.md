@@ -1,7 +1,7 @@
 ### **English version (in construction)**
 * [Home](https://github.com/Xon77/Live4Life/wiki)
 * [Photos](https://github.com/Xon77/Live4Life/wiki/Controller-evolution-and-expansion)
-* [Motivations behind _Live 4 Life_](https://github.com/Xon77/Live4Life/wiki/Motivations-behind-Live-4-Life)
+* [Motivations behind _Live 4 Life_ : A dream for Free and Open source living Art](https://github.com/Xon77/Live4Life/wiki/Motivations-behind-Live-4-Life-:-A-dream-for-Free-and-Open-source-living-Art)
   * [Personal context and questions](https://github.com/Xon77/Live4Life/wiki/Personal-context-and-questions)
 * [Objectives](https://github.com/Xon77/Live4Life/wiki/Objectives)
 * [Spatial loudspeaker configurations](https://github.com/Xon77/Live4Life/wiki/Spatial-loudspeaker-configurations)
