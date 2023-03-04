@@ -18,7 +18,7 @@ Contrary to most tools with **input-based spatialisation** from a fixed number o
 
 ## Mixing abstract and concrete spatialisation techniques
 
-As I wrote in [an article for International Computer Music Conference in 2018](https://www.researchgate.net/publication/327058300_Live_4_Life_-_A_spatial_performance_tool_focused_on_rhythm_and_parameter_loops), I categorise two main kinds of spatialisation from the point of view of the composer : **Abstract spatialisation** and Concrete spatialisation techniques.
+As I wrote in [an article for International Computer Music Conference in 2018](https://www.researchgate.net/publication/327058300_Live_4_Life_-_A_spatial_performance_tool_focused_on_rhythm_and_parameter_loops), I categorise two main kinds of spatialisation from the point of view of the composer : **Abstract** and **Concrete** spatialisation techniques.
 
 1. **Abstract spatialisation**, which **refers to a specific spatial trajectory or precise position applied to a sound**, is present in almost all spatialisation tools, maybe because it is direct and the most controllable and the easiest way to conceive abstractly a position in space. 
 
