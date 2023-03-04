@@ -21,3 +21,23 @@ I knew the Faculty of Music of Montreal at a time of transition: In the past, at
 As the writer Andreï Makine evokes, the sentence, formulated by Dostoyeski "Beauty will save the world", "means everything without saying anything": "I think that what will save the world is perhaps completely desperate attempt of the last poets and the last writers who say : man is not a piece of flesh, man is not his social status, man is not these little worldliness, the man is not someone who with 30 million spectators watches a football match while people are dying in Ukraine. The man is something else. And the poets try to say it. And that, that vision will save the world, I believe. »
 
 My vision, philosophy or belief are obviously to be moderated and time and life (if it gives me the time) will surely perhaps help me to do so...
+
+Other Quotes:
+
+“Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives.” Joseph Beuys
+
+"No institution emancipates people... Critical thinking, we learn it ourselves, through what we see, what we judge, or experience." Jacques Ranciere
+
+“Love the straw that breaks the camel’s back. It is thanks to her that the change begins.” Unknown
+
+“Moral value cannot be replaced by the value of intelligence and I would add : thank God!” Albert Einstein
+
+“We only need morality for lack of love.” André Comte Sponville
+
+"What is the absoluteness of principles worth if it is to the detriment of simple humanity, common sense, gentleness, compassion?" André Comte Sponville
+
+“There are two sets of principles. The principles of power and privilege and the principles of truth and justice. If you run after power and privilege, it will always be at the expense of truth and justice.” Noam Chomsky
+
+“In our time, it is no longer conceivable to “not deal with politics”. All problems are political problems, and politics itself is nothing but a collection of lies, red herrings, foolishness, hatred and schizophrenia.” george orwell
+
+“The main enemy of truth is not lying, it is belief.” Friedrich Nietzsche
