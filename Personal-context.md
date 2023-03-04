@@ -75,3 +75,17 @@ Which one prefers rats ? [...]” _The Rose and the Mignonette_ by _Louis Aragon
 As I wrote at the conclusion of [my doctoral thesis](https://www.researchgate.net/publication/360018268_L'improvisation_spatiale_generee_a_partir_de_motifs_polyrythmiques_et_de_sequences_de_parametres_en_boucle_via_l'outil_de_performance_Live_4_Life) : my wish is not to remain alone in this adventure. By delivering this program in open source, I also hope to make the spatial performance tool live and continue, by meeting real combat companions in SuperCollider and open source audiovisual software, to collaborate around concert nights around the themes of rhythm, dance and space. Otherwise, it's also possible that I resign to my ideals and dreams and use commercial software, like Ableton Live, but maybe with the idea of hacking it through other programs like [gibberwocky](https://github.com/gibber-cc/gibberwocky) (Roberts and Wakefield , 2017), so as not to remain alone in creation.
 
 This radicalism in research and creation, using SuperCollider almost exclusively in the context of sound improvisation and no longer considering trade and market tools, finally relatively “excluded“ me from this professional sound world, which generally only use Live from Ableton and Max MSP, as I have seen many times during my conferences and concerts. Although teaching SuperCollider is used in academia, positions for teaching it in the academic world are relatively rare, since the university is more constrained to adapt people to the job market and their tools than promote open source software. Also, because of its limitations (both from myself, which is not diversified or too exclusive enough, and from the world, which is not inclusive enough), it is quite possible that my research-creation will only continue within the amateur or underground milieu or disappear.
+
+Finally, I will end in the same way as Lewis (2018, p. 128) does in his article _Why do we want our computers to improvise ?_, quoting Arnold Davidson : “What we say about human / computer interaction is all too frequently dictated by an already determine picture of the boundaries of the possible and the impossible. [...] When one is pushed to go beyond already established models of intelligibility and habitual practices of the self, when one searches for new forms of self and of social intelligibility, new modes of freedom, the improvisatory way of life assumes not only all of its ethico-political force, but also all of its very real risks of unintelligibility and self-collapse.“
+
+The loneliness that made me start this project will perhaps also be the cause of its end. That said, what I wish for myself for the future, both for this project and for my eventual "love", is to be able to say at the twilight of my life, like Daniel Pennac, who continues in his books the saga of the Malausaine family for 40 years: “I didn't expect it to last, as a lifetime lasts.“
+
+I would like (or would have liked) to be able to form a couple like Louis Aragon and Elsa Triolet and invent and declare my love to her in a similar way to this poem :
+
+“I will invent for you the rose of adoring fingers
+
+Which formed nave and intersected and defoliated.
+
+I will invent for you the rose under the porch
+
+For lovers who have no other bed than their arms.“ _I will invent for you the rose_ by _Louis Aragon_
