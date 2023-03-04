@@ -22,22 +22,22 @@ As the writer Andreï Makine evokes, the sentence, formulated by Dostoyeski "Bea
 
 My vision, philosophy or belief are obviously to be moderated and time and life (if it gives me the time) will surely perhaps help me to do so...
 
-Other Quotes:
+**Other Quotes :**
 
-“Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives.” Joseph Beuys
+“Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives.” _Joseph Beuys_
 
-"No institution emancipates people... Critical thinking, we learn it ourselves, through what we see, what we judge, or experience." Jacques Ranciere
+"No institution emancipates people... Critical thinking, we learn it ourselves, through what we see, what we judge, or experience." _Jacques Ranciere_
 
-“Love the straw that breaks the camel’s back. It is thanks to her that the change begins.” Unknown
+“Love the straw that breaks the camel’s back. It is thanks to her that the change begins.” _Unknown_
 
-“Moral value cannot be replaced by the value of intelligence and I would add : thank God!” Albert Einstein
+“Moral value cannot be replaced by the value of intelligence and I would add : thank God!” _Albert Einstein_
 
-“We only need morality for lack of love.” André Comte Sponville
+“We only need morality for lack of love.” _André Comte Sponville_
 
-"What is the absoluteness of principles worth if it is to the detriment of simple humanity, common sense, gentleness, compassion?" André Comte Sponville
+"What is the absoluteness of principles worth if it is to the detriment of simple humanity, common sense, gentleness, compassion?" _André Comte Sponville_
 
-“There are two sets of principles. The principles of power and privilege and the principles of truth and justice. If you run after power and privilege, it will always be at the expense of truth and justice.” Noam Chomsky
+“There are two sets of principles. The principles of power and privilege and the principles of truth and justice. If you run after power and privilege, it will always be at the expense of truth and justice.” _Noam Chomsky_
 
-“In our time, it is no longer conceivable to “not deal with politics”. All problems are political problems, and politics itself is nothing but a collection of lies, red herrings, foolishness, hatred and schizophrenia.” george orwell
+“In our time, it is no longer conceivable to “not deal with politics”. All problems are political problems, and politics itself is nothing but a collection of lies, red herrings, foolishness, hatred and schizophrenia.” _George Orwell_
 
-“The main enemy of truth is not lying, it is belief.” Friedrich Nietzsche
+“The main enemy of truth is not lying, it is belief.” _Friedrich Nietzsche_
