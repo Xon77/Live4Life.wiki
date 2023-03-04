@@ -47,3 +47,27 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 As a lesson from the little prince might teach, ”there are no good or bad people, there are people who do what they can as best they can, according to what they have and what they have received. A person cannot give what he does not have, so it is important to always cultivate love.”
 
 Although Louis Aragon never considered himself a committed writer (at least not in the sense of Jean Paul Sartre, but more in the sense of the language of the concierge), he said: ”Every morning, I ask myself the question of my political choice and [...] I rejoin the PCF (French Communist Party). [...] Literature is an event and the novel must be considered as such. The event is not a prefabricated thing. This committed literature that people talk to me about seems like a prefabricated literature. I think of certain things, they are close to my heart, I talk about them, I give them a figure, they appear in poems, in novels, that's another matter. But it's not because I sacrifice and I sacrifice myself, and instead of telling pretty stories about flowers and birds, for which I was perhaps made, I decide to fulfill my duty as a citizen by writing.”
+
+“He who believed in heaven
+
+The one who didn't believe
+
+From the top of the citadel
+
+The sentry fired
+
+Twice and one falters
+
+The other falls Who will die
+
+He who believed in heaven
+
+The one who didn't believe
+
+They are in jail
+
+Who has the saddest bed
+
+Which one freezes more than the other
+
+Which one prefers rats ?” _The Rose and the Reseda_ by _Louis Aragon_ (automatic translation from French)
