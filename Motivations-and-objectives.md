@@ -6,7 +6,7 @@
 
 I could qualify my sound improvisations in the same way as Francis Dhomont does for his piece _Phœnix XXI_ : **“a music that is abstract in its realisation, but figurative in its intentionality”**.
 
-My improvisations thus question, via the tool and the way of creating, the most important themes in my life and offer my interpretation of society, as expressed by Luigi Nono, which is quoted by Joshua D. Parmenter (a long-time developer of SuperCollider) in every email on the SuperCollider mailing lists :
+**My improvisations thus question, via the tool and the way of creating, the most important themes in my life and offer my interpretation of society**, as expressed by Luigi Nono, which is quoted by Joshua D. Parmenter (a long-time developer of SuperCollider) in every email on the SuperCollider mailing lists :
 
 “Every composer – at all times and in all cases – gives his own interpretation of how modern society is structured: whether actively or passively, consciously or unconsciously, he makes choices in this regard. He may be conservative or he may subject himself to continual renewal; or he may strive for a revolutionary, historical or social palingenesis.”
 
