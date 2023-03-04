@@ -31,29 +31,3 @@ On the grave of Karl Marx, there is the following epitaph: **“The philosophers
 **However, by persevering in this radical position, I have also excluded myself from the “world“, because I no longer consider the profusion of electronic productions made with commercial software, even if I may like them, because they do not intrinsically transmit the idea of sharing and are not intended to put into questions dominant positions in society.**
 
 Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the same way.
-
-## **A research on how to link and associate rhythm and space of sound events with dynamic, finite event-based spatialisation**
-
-Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporality (rhythm, density, duration and amplitude) of spatialised sound events.
-
-1. In **continuous input-based spatialisation, you choose the position or trajectory of each continuous input** (like in most spatialisation plugins such as Ircam Spat). It tends to create more simple and clear spatialisation.
-
-2. In **finite event-based spatialisation, you choose (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as Live 4 Life or Sound Particles). It tends to create more complex and confusing spatialisation.
-
-## **A way to mix different spatialisation concepts and paradigms**
-
-### Mixing object-based and channel-based paradigms
-
-1. An **object-based paradigm (sound sent to a virtual 3D position)** involves that spatialisation can be easily reproduced to other different spatial configurations. The spatial algorithm tends to make forgive the presence of loudspeakers and be more CPU demanding, which has the effect of lowering the maximum number of spatialised events in real time.
-
-2. A **channel-based paradigm (sound or effect sent to a physical loudspeaker position)** involves that spatialisation cannot be reproduced in the exact same way on different loudspeaker configurations. The simple spatial algorithm tends to reinforce the presence of loudspeakers and have a low CPU usage, which has the effect of increasing the maximum number of spatialised events in real time.
-
-**Despite the tendency towards object-based paradigm for reasons of standardisation and reproduction in every space regardless of speaker setup, mixing channel- and object-based paradigms to be used on every sound event allows to take advantage of the strengths of channel approach. Sending a sound directly to a specific loudspeaker can have much more impact (and at least a different effect)** than sending it at the exact same coordinates of the loudspeaker through VBAP or ambisonics algorithm. However, it has also the effect that sequences integrating channel-based or a multichannel effect system are different according to the number of loudspeakers available and cannot be reproduced in the same way on different loudspeaker configurations.
-
-### Mixing abstract and concrete spatialisation techniques
-
-I categorise two main kinds of spatialisation from the point of view of the composer.
-
-1. **Abstract spatialisation**, which **refers to a specific spatial trajectory or precise position applied to a sound**, is present in almost all spatialisation tools, maybe because it is direct and the most controllable and the easiest way to conceive abstractly a position in space. 
-
-2. **Concrete spatialisation takes more into account the internal parameters of the sound**, either with correlation by linking a spectral parameter or intensity of the sound to a spatial dimension, or with micro/macro decorrelation – for example, on time, phase, playback speeds, transposition or distortion – which **tends to create a diffuse/contrasted space**.
