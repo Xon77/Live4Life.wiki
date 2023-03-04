@@ -14,6 +14,6 @@ Fixed compositions do not interest me no longer, since it does not integrate the
 
 # Creation models in practice 
 
-# How to rethink live sound editing
+# How to rethink live sound editing and improvisation
 
 Sound event and buffer folder manipulation
