@@ -48,17 +48,17 @@ As a lesson from the little prince might teach, ”there are no good or bad peop
 
 Although Louis Aragon never considered himself a committed writer (at least not in the sense of Jean Paul Sartre, but more in the sense of the language of the concierge), he said: ”Every morning, I ask myself the question of my political choice and [...] I rejoin the PCF (French Communist Party). [...] Literature is an event and the novel must be considered as such. The event is not a prefabricated thing. This committed literature that people talk to me about seems like a prefabricated literature. I think of certain things, they are close to my heart, I talk about them, I give them a figure, they appear in poems, in novels, that's another matter. But it's not because I sacrifice and I sacrifice myself, and instead of telling pretty stories about flowers and birds, for which I was perhaps made, I decide to fulfill my duty as a citizen by writing.”
 
-“He who believed in heaven
+“ [...] He who believed in heaven
 
-The one who didn't believe
+He who did not
 
 From the top of the citadel
 
-The sentry fired
+The sentry gave a shot
 
-Twice and one falters
+Twice and one staggered
 
-The other falls Who will die
+The other one falls who died
 
 He who believed in heaven
 
@@ -70,4 +70,4 @@ Who has the saddest bed
 
 Which one freezes more than the other
 
-Which one prefers rats ?” _The Rose and the Reseda_ by _Louis Aragon_ (automatic translation from French)
+Which one prefers rats ? [...] ” _The Rose and the Reseda_ by _Louis Aragon_ (automatic translation from French)
