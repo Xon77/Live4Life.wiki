@@ -12,7 +12,7 @@
 * [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
 
 ### **Version française (à venir)**
-* [Contexte personnel](https://github.com/Xon77/Live4Life/wiki/Contexte-personnel)
+* [Contexte et questions personnels](https://github.com/Xon77/Live4Life/wiki/Contexte-et-questions-personnels)
 * [Configurations spatiales de haut-parleurs](https://github.com/Xon77/Live4Life/wiki/Configurations-spatiales-de-haut-parleurs)
 * [Raccourcis clavier](https://github.com/Xon77/Live4Life/wiki/Raccourcis-clavier)
 * [Modes de création dans Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Modes-de-création:-Pourquoi-l'improvisation%3F)
