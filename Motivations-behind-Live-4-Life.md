@@ -38,4 +38,6 @@ According to Jacques T. Godbout, “**the work of art is a gift because the gift
 
 **My tool and technology practice aims to focus not just on what is created and entertainment, but on the how and how the work is done through code sharing and future training workshops or participative performance installations.**
 
+## Consequences : Loneliness
+
 **However, by persevering in this radical position, I have also excluded myself from the “world“, because I no longer consider the profusion of electronic productions made with commercial software, even if I may like them, because they do not intrinsically transmit the idea of sharing and are not intended to put into questions dominant positions in society.**
