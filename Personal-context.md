@@ -41,3 +41,5 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 “In our time, it is no longer conceivable to “not deal with politics”. All problems are political problems, and politics itself is nothing but a collection of lies, red herrings, foolishness, hatred and schizophrenia.” _George Orwell_
 
 “The main enemy of truth is not lying, it is belief.” _Friedrich Nietzsche_
+
+# Beginning of a critique on my closed principles, beliefs or commitments advocating for open source and its consequences and contradictions
