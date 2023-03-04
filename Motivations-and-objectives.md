@@ -4,7 +4,7 @@
 
 **Like the composer Francis Dhomont, my main concerns in music, art and life do not concern those of “pure music”, referring only to itself, but touch on extra-musical themes (capitalism, free parties, loneliness).** 
 
-I could qualify my sound improvisations in the same way as Francis Dhomont does for his piece _Phœnix XXI_: “a music that is abstract in its realisation, but figurative in its intentionality”.
+I could qualify my sound improvisations in the same way as Francis Dhomont does for his piece _Phœnix XXI_ : **“a music that is abstract in its realisation, but figurative in its intentionality”**.
 
 My improvisations thus question, via the tool and the way of creating, the most important themes in my life and offer my interpretation of society, as expressed by Luigi Nono, which is quoted by Joshua D. Parmenter (a long-time developer of SuperCollider) in every email on the SuperCollider mailing lists :
 
