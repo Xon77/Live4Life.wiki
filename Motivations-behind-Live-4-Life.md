@@ -18,6 +18,9 @@ The project _Live 4 Life_, which is a form of resistance to this imposed world, 
 
 ## Anti-capitalist vision : _Free parties will survive_
 
+On the grave of Karl Marx, there is the following epitaph: **“The philosophers have only interpreted the world in various ways. The point however is to change it”**.
+**The development, promotion and almost exclusive use of open source software represented my utopian way of changing my world, however small, like a little dust to stop the capitalist machine.**
+
 [The series of performances on capitalism _Free parties will survive_](https://www.youtube.com/playlist?list=PLfMKE2ddDHz5RLHj_hlBiAbe8XZ-wijtI), addresses the relationship to money, property and this desire to always want more. It represents my hatred for this inhuman system for me, by using and opposing it with hardcore sounds from the free parties of the 2000s, just as harsh, symbolising a certain desire for revolt, freedom, anarchy. **In my opinion, the capitalist system exacerbates and uses the failings of man such as selfishness. Unlike Adam Smith, who relies in particular on this character trait to lay down the main principles of economic liberalism, I can only believe in a system that promotes and encourages the values of equity and sharing.** In the same way as the composer [Raphaël Cendo](https://vimeo.com/240664490), I try to resist this capitalist system by taking little interest in the production of a (musical) object for an object or in the transmission of perception, but to the concrete way of realising a sharable object or transmitting an experience. However, I consider that the discourse has little scope without a voluntary act accompanying the thought. That is why my only way to deal with capitalism, was to offer improvisations from free and open source creation and production tools.
 
 **I also have my contradictions and my development limits**, in the sense that I also use commercial products, especially with controllers or the Mac computer. **However, I try to tend towards free, at least in terms of software.** Currently, I do not use Linux, because a lot of spatialisation systems I used were connected in ethernet with Dante, which does offer drivers only for Mac and Windows. The use of Linux would then have required the purchase of an expensive and bulky sound card. And, if I chose to use cheap and professional commercial physical controllers, it is so that anyone can make the tool their own, without having to build their own interfaces.
@@ -28,9 +31,6 @@ According to Jacques T. Godbout, “**the work of art is a gift because the gift
 * How to transmit more and create stronger links with others, by making the barrier that separates the researcher artist from the public fade and that the latter exchange their roles ?
 
 **My tool and technology practice aims to focus not just on what is created and entertainment, but on the how and how the work is done through code sharing and future training workshops or participative performance installations.**
-
-On the grave of Karl Marx, there is the following epitaph: **“The philosophers have only interpreted the world in various ways. The point however is to change it”**.
-**The development, promotion and almost exclusive use of open source software represented my utopian way of changing my world, however small, like a little dust to stop the capitalist machine.**
 
 **However, by persevering in this radical position, I have also excluded myself from the “world“, because I no longer consider the profusion of electronic productions made with commercial software, even if I may like them, because they do not intrinsically transmit the idea of sharing and are not intended to put into questions dominant positions in society.**
 
