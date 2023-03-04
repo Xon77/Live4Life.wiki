@@ -1,4 +1,4 @@
-# *A dream for Free and Open source living Art : _Free parties will survive_**
+# **A dream for Free and Open source living Art : _Free parties will survive_**
 
 ## Focus on extra-musical themes
 
