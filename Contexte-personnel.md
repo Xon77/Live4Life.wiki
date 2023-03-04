@@ -54,9 +54,9 @@ Comme pourrait l'enseigner une leçon du petit prince, « il n'y a pas de bonnes
 
 Bien que Louis Aragon ne se soit jamais considéré comme un écrivain engagé (du moins non pas dans le sens de Jean Paul Sartre, mais davantage au sens du langage de la concierge), il dit : « Chaque matin, je me repose la question de mon choix politique et [...] je ré-adhère au PCF (Parti Communiste Français). [...] La littérature est un évènement et le roman doit être considéré comme tel. L'évènement n'est pas une chose préfabriquée. Cette littérature engagée dont on me parle m'a l'air d'une littérature préfabriquée. Je pense à certaines choses, elle me tiennent à coeur, j'en parle, je leur donne figure, elles passent dans les poèmes, dans les romans, c'est une autre affaire. Mais ça n'est pas parce que je sacrifie et je me sacrifie, et qu'au lieu de raconter les jolies sur les fleurs et les oiseaux, pour lesquelles j'étais peut-être fait, je décide de remplir mon devoir de citoyen en écrivant. »
 
-« Celui qui croyait au ciel
+« [...] Celui qui croyait au ciel
 
-Celui qui n'y croyait pas [...]
+Celui qui n'y croyait pas
 
 Du haut de la citadelle
 
