@@ -64,10 +64,10 @@ He who believed in heaven
 
 The one who didn't believe
 
-They are in jail
+They are in jail. 
 
-Who has the saddest bed
+Which one has the sadder couch?
 
-Which one freezes more than the other
+Which of the two is colder?
 
-Which one prefers rats ? [...]” _The Rose and the Reseda_ by _Louis Aragon_ (automatic translation from French)
+Which one prefers rats ? [...]” _The Rose and the Mignonette_ by _Louis Aragon_
