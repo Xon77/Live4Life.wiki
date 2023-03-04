@@ -104,5 +104,5 @@ Issu du film _Val Kilmer - Une vie entre « Top Gun » et « The Doors »_, où 
 « Comment guérit-on un coeur brisé ? Quels sont les mots qui guérissent un coeur brisé ? 
 Je sais bien que ce n’est pas la plus importante question du monde, mais c’est le boulet et la chaîne autour de ma mémoire ce soir. »
 
-Tentative de réponse momentanée : Si la personne, pour laquelle un coeur est brisé, est toujours en vie, un coeur pourrait parfois peut-être guérir que de cette même personne qui l'a brisé, si elle nous prend dans ses bras, en nous disant simplement et sincèrement la plus belle des phrases : je t'aime.
+Tentative de réponse momentanée : Si la personne est toujours en vie, un coeur pourrait parfois peut-être guérir que de cette même personne qui l'a brisé, si elle nous prend dans ses bras, en nous disant simplement et sincèrement la plus belle des phrases : je t'aime.
 Si elle n'est plus en vie ou quoiqu'il en soit, d'autres mots ne sauraient le guérir selon moi, bien que certains considèrent qu'il y ait certaines visions de la nature qui peuvent le guérir de toutes les douleurs. Une guérison partielle ne pourrait venir que de la foi dans la vie et dans ce monde, bien qu'ils soient à la fois beaux et horribles, en donnant le plus d'amour possible...
