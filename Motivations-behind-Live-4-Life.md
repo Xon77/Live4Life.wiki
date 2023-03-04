@@ -10,7 +10,7 @@ I could qualify my sound improvisations in the same way as Francis Dhomont does 
 
 “**Every composer – at all times and in all cases – gives his own interpretation of how modern society is structured : whether actively or passively, consciously or unconsciously, he makes choices in this regard.** He may be conservative or he may subject himself to continual renewal; or he may strive for a revolutionary, historical or social palingenesis.”
 
-## Focus on DIY : Avoid the use of commercial products
+## Focus on DIY and free and open source code : Avoid the use of commercial products
 
 The project _Live 4 Life_, which is a form of resistance to this imposed world, was born from the desire to reconnect with life. It was created in response to the world and the environment (societal, family and personal) in which I lived. I thus reflect in my improvisations this individualistic world and my disillusioned way of facing it, by **trying to use free code as much as possible, so as not to reproduce and encourage this commercial world**. Without my personal experiences or traumas in my family or in the professional world, having worked in multinational companies in the fields of banking, industry and communication, my intention of wanting to create this project in open source might never have seen the light of day.
 
