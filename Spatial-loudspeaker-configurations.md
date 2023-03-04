@@ -1,6 +1,6 @@
-# Spatialization algorithms available depending on spatial configurations
+# Spatialisation algorithms available depending on spatial configurations
 
-Some spatialization algorithms are only available for certain spatial configurations.
+Some spatialisation algorithms are only available for certain spatial configurations.
 
 # Why do I now prefer quadraphony ?
 
