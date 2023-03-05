@@ -8,7 +8,7 @@ Contrary to most tools with **input-based spatialisation** from a fixed number o
 
 # **A way to mix different spatialisation concepts and paradigms**
 
-## Mixing object-based and channel-based paradigms
+## 2. Mixing object-based and channel-based paradigms
 
 1. An **object-based paradigm (sound sent to a virtual 3D position)** involves that spatialisation can be easily reproduced to other different spatial configurations. The spatial algorithm tends to make forgive the presence of loudspeakers and be more CPU demanding, which has the effect of lowering the maximum number of spatialised events in real time.
 
