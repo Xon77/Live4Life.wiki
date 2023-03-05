@@ -10,6 +10,10 @@ Contrary to most tools with **input-based spatialisation** from a fixed number o
 
 ## 1. Mixing slow textural and dynamic quick rhythmic spatialisation
 
+### Space composition
+
+The lack of direct, easily modifiable control of spatial parameters combined with symetrical and blurred space perception makes that space is generally not considered as a whole dimension in composition, particularly given that our auditory spatial perception is more a comparison mechanism than an analysis tool. In absence of simple and flexible tools to experience spatial perceptions and a common, detailed space vocabulary with different scales, composers generally work on global notions and registers of space and their contraries (front vs back, bottom vs top, near vs distant, static vs moving, precise locations vs enveloping sensation, inside vs outside). 
+
 ## 2. Mixing object-based and channel-based paradigms
 
 1. An **object-based paradigm (sound sent to a virtual 3D position)** involves that spatialisation can be easily reproduced to other different spatial configurations. The spatial algorithm tends to make forgive the presence of loudspeakers and be more CPU demanding, which has the effect of lowering the maximum number of spatialised events in real time.
