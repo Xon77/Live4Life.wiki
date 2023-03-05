@@ -43,5 +43,5 @@ It includes a wide range of spatialization techniques such as : micro-temporal [
 
 **”The fact that a sound element is placed or inscribed in one place rather than another does not confer any value upon it. For each sound, it is its relationship with the others, its movement towards or away from them which creates musical expression”** [28]. 
 
-
+# References
 
