@@ -20,9 +20,15 @@ Contrary to most tools with **input-based spatialisation** from a fixed number o
 
 As I wrote in [an article for International Computer Music Conference in 2018](https://www.researchgate.net/publication/327058300_Live_4_Life_-_A_spatial_performance_tool_focused_on_rhythm_and_parameter_loops), in the same way as Pierre Schaeffer contrasts the term **concrete music**, that implies direct manipulation on sound objects, with **abstract music**, that requires a score to be written and played by performers, **I categorise two main kinds of spatialisation from the point of view of the composer : Abstract and Concrete spatialisation techniques**. 
 
-1. In abstract **spatialisation techniques**, you think first **in terms of trajectories**, which determine indirecly phase, amplitude and spectral differences applied on a sound in each loudspeaker to perceive a specific direction.
+1. In abstract **spatialisation techniques**, you think first **in terms of trajectories or positions**, which determine indirecly phase, amplitude and spectral differences applied to a sound in each loudspeaker to perceive a specific direction.
 2. The starting point in **concrete spatialization** are the **temporal and spectral parameters of the sound material**, on which you act directly to broaden the sound field.
 
-1. **Abstract spatialisation**, which **refers to a specific spatial trajectory or precise position applied to a sound**, is present in almost all spatialisation tools, maybe because it is direct and the most controllable and the easiest way to conceive abstractly a position in space. 
+### Abstract spatialization
+
+Abstract spatialisation is external to sound, with the conceptual idea of spatial trajectories and pointillistic spatialisation within a geometrical design. With respect to this **top-down approach**, external spatial parameters are assigned and imposed on sound objects. **Abstract spatialisation**, which **refers to a specific spatial trajectory or precise position applied to a sound**, is present in almost all spatialisation tools, maybe because it is direct and the most controllable and the easiest way to conceive abstractly a position in space.  
+
+In terms of perception, whereas a few events or streams can make up clear and well defined trajectories (like in Turenas with Lissajous curves [3]), superposing a large amount of layers can create a rich polypohony of spatial movement or spatial textures (like in Stria with static 
+
+### Concrete spatialisation
 
 2. **Concrete spatialisation takes more into account the internal parameters of the sound**, either with correlation by linking a spectral parameter or intensity of the sound to a spatial dimension, or with micro/macro decorrelation – for example, on time, phase, playback speeds, transposition or distortion – which **tends to create a diffuse/contrasted space**.
