@@ -18,7 +18,7 @@ Contrary to most tools with **input-based spatialisation** from a fixed number o
 
 ## Mixing abstract and concrete spatialisation techniques
 
-As I wrote in [an article for International Computer Music Conference in 2018](https://www.researchgate.net/publication/327058300_Live_4_Life_-_A_spatial_performance_tool_focused_on_rhythm_and_parameter_loops), **I categorise two main kinds of spatialisation from the point of view of the composer : Abstract and Concrete spatialisation techniques**, in the same way as Pierre Schaeffer contrasts the term **concrete music**, that implies direct manipulation on sound objects, with **abstract music**, that requires a score to be written and played by performers. 
+As I wrote in [an article for International Computer Music Conference in 2018](https://www.researchgate.net/publication/327058300_Live_4_Life_-_A_spatial_performance_tool_focused_on_rhythm_and_parameter_loops), in the same way as Pierre Schaeffer contrasts the term **concrete music**, that implies direct manipulation on sound objects, with **abstract music**, that requires a score to be written and played by performers, **I categorise two main kinds of spatialisation from the point of view of the composer : Abstract and Concrete spatialisation techniques**. 
 
 Whereas, in abstract **spatialisation techniques**, you think first **in terms of trajectories**, which determine indirecly phase, amplitude and spectral differences applied on a sound in each loudspeaker to perceive a specific direction, the starting point in **concrete spatialization** are the **temporal and spectral parameters of the sound material**, on which you act directly to broaden the sound field.
 
