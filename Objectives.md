@@ -25,7 +25,7 @@ As I wrote in [an article for International Computer Music Conference in 2018](h
 
 ### Abstract spatialization
 
-**Abstract spatialisation is external to sound**, with the conceptual idea of spatial trajectories and pointillistic spatialisation within a geometrical design. With respect to this **top-down approach**, external spatial parameters are assigned and imposed on sound objects. **Abstract spatialisation**, which **refers to a specific spatial trajectory or precise position applied to a sound**, is present in almost all spatialisation tools, maybe because it is direct and the most controllable and the easiest way to conceive abstractly a position in space.  
+**Abstract spatialisation is external to sound**, with the conceptual idea of spatial trajectories and pointillistic spatialisation within a geometrical design. **With respect to this top-down approach, external spatial parameters are assigned and imposed on sound objects.** **Abstract spatialisation**, which **refers to a specific spatial trajectory or precise position applied to a sound**, is present in almost all spatialisation tools, maybe because it is direct and the most controllable and the easiest way to conceive abstractly a position in space.  
 
 In terms of perception, whereas a few events or streams can make up clear and well defined trajectories (like in Turenas with Lissajous curves [3]), superposing a large amount of layers can create a rich polypohony of spatial movement or spatial textures (like in Stria with static 
 
