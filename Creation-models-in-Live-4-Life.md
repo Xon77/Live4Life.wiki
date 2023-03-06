@@ -12,6 +12,8 @@ Fixed compositions do not interest me no longer, since it does not integrate the
 
 “You must have chaos within you to give birth to a dancing star.“ _Nietzsche_
 
+“People have often defended art on the grounds that life is chaos, and therefore we need art as an escape from life. I would like to have an art so confusing, complex and illogical that we return to life with great pleasure.“ _John Cage_
+
 # Creation models in practice 
 
 # How to rethink live sound editing and improvisation
