@@ -20,3 +20,6 @@ Except zones, which are selected on the spatial trajectory module, **different s
   * [_S Ambi_] -> First Order Ambisonic Panning (arguments : pointScale= 0.5, delayUElev= 0)
 
 4. **Trajectories drawn with the 2D trajectory library editor** built from the [WFSCollider editor](https://github.com/GameOfLife/WFSCollider-Class-Library) (common arguments : pointScale= 1, trajBuf, trajBufRatio= 1, trajBufLoop= 0) : 
+  * [_T Virtu_] -> 2D Panning based on delay and intensity (arguments : dbRollOff= (-6), speakerRadius= 0.3, orientation= 0.5)
+  * [_T Vdis_] -> VBAP Panning with distance perception (arguments : maxAmpRadius= 2, latencyComp= 0, delayUElev= 0, spread= 1)
+  * [_T Ambi_] -> First Order Ambisonic Panning (arguments : trajBuf, trajBufRatio= 1, trajBufLoop= 0, delayUElev= 0)
