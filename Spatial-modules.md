@@ -10,9 +10,12 @@ Screen view representing different windows of the spatial tool:
 
 ***
 
-<h1 align="center"> Spatial modules (position or trajectory, algorithms and arguments) </h1>
+<h1 align="center"> Spatial modules </h1>
 
 <img width="1045" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214569109-88dca51b-3958-490f-961f-8387cdd2d8ef.png">
+
+* Spatial module n° 12 on the left to define the position or trajectory of each sound event in the sequence
+* Spatial module n° 13 on the right to define spatial algorithms and arguments of the spatial trajectories of the sequence
 
 ***
 
