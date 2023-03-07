@@ -30,6 +30,16 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 
 <img width="300" alt="Capture d’écran, le 2023-03-07 à 02 45 23" src="https://user-images.githubusercontent.com/1010040/223357212-b2de2f6c-e35b-471a-b40f-c6e1ba64ca65.png">
 
-* [_2 Fix_] ->
-* [_2 Del_] ->
-* [_2 Mob_] ->
+* [_2 Fix_] -> Panning between 2 loudspeakers
+* [_2 Del_] -> Delay between 2 loudspeakers
+* [_2 Mob_] -> Linear trajectories or round trip path between 2 loudspeakers
+* [_C 1_] -> Circular trajectories with one rotation
+* [_C M Reg_] -> Circular trajectories with multiple regular rotations
+* [_C M Var_] -> Circular trajectories with multiple regularly accelerating or deccelerating rotations
+* [_C M_] -> gathers [_C M Reg_] and [_C M Var_]
+* [_C SD_] -> Circular trajectories whose speed is determined by spectral centoid
+* [_T SD_] -> 2D Trajectories depending on spectral centroid and intensity
+* [_Traj_] -> 2D trajectories drawn
+* [_2 ALL_] -> gathers all 2
+* [_C ALL_] -> gathers all C
+* [_2 C_] -> gathers all 2 and C
