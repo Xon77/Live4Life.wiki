@@ -5,9 +5,9 @@
 Except zones, which are selected on the spatial trajectory module, **at the top left of the module above, different spatialisation algorithms are available for each of the 4 main types of trajectories :** 
 
 **1. Position** (0 and 1) or **trajectory** (from 2 to 5) **between 2 loudspeakers** :
-  * **[_2 Eq Po_]** -> Equal-power panning
+  * **[_2 Eq Po_]** -> Equal-power panning. The algorithm is based on [Pan2.ar](http://doc.sccode.org/Classes/Pan2.html).
   * **[_2 Virtu_]** -> Panning based on delay and amplitude (arguments : pointScale [_VM Px_] = 1, dbRollOff = (-6), speakerRadius [_sp Rad_] = 0.3). All algorithms with _Virtu_ are based on [VirtualMics.ar and RoundPan.ar from the quark wslib](https://github.com/supercollider-quarks/wslib/blob/master/wslib-classes/Main%20Features/Spatial/RoundPan.sc).
-  * **[_2 Spect_]** -> Spectral panning (arguments : panSpectralCurve [_Sp2 C_] = 7)
+  * **[_2 Spect_]** -> Spectral panning (arguments : panSpectralCurve [_Sp2 C_] = 7). The algorithm is based on [PV_BrickWall(]https://depts.washington.edu/dxscdoc/Help/Classes/PV_BrickWall.html).
 
 **2. Circular trajectories** (from 6 to 15):
   * **[_C Eq Po_]** -> Equal-power panning (arguments : circWidth [_Cir W_] = 2)
