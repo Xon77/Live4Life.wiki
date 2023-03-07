@@ -2,7 +2,7 @@
 
 <h1 align="center">Composing sequences of parameters with the Sequence View</h1> 
 
-**The Sequence View determines patterns or algorithms for each parameter of the 4 main sections:**
+**The Sequence View determines patterns or algorithms for each parameter of the 4 main sections:
 * Time (4 modules)
 * Spectrum (11 modules)
 * Space (5 modules)
