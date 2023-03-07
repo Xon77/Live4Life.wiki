@@ -1,6 +1,6 @@
 <img width="600" align="center" alt="Spatialization algorithms and arguments" src="https://user-images.githubusercontent.com/1010040/223339638-1fa32492-042e-4196-b346-52fde61493f2.png"> ...
 
-# The spatialisation algorithms and arguments applied to each sound event
+# The spatialisation algorithms and arguments applied to each sound event in SPA module n°13
 
 Except zones, which are selected on the spatial trajectory module, **at the top left of the module above, different spatialisation algorithms are available for each of the 4 main types of trajectories :** 
 
@@ -26,7 +26,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
   * **[_T Vdis_]** -> VBAP Panning with distance perception (arguments : maxAmpRadius = 2, latencyComp = 0, delayUElev [according to Module DEL for elevation] = 0, spread [_VB W_] = 1)
   * **[_T Ambi_]** -> First Order Ambisonic Panning (arguments : trajBuf [according to trajectory defined in SPA module n°12], trajBufRatio = 1 [_Adap_, _Traj_, Slid], trajBufLoop = 0, delayUElev [according to Module DEL for elevation] = 0)
 
-# Selection of main trajectory types
+# Selection of main trajectory types in SPA module n°12
 
 **At the bottom left of the module above, there is a quick selection of main trajectory types and randomisation within models of trajectories for each type, to quickly experiment different spatial possibilities :** 
 
