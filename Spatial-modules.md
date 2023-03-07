@@ -5,8 +5,8 @@
 Screen view representing different windows of the spatial tool:
 * 0: Control panel.
 * 1: Level indicators showing the volume of 16 loudspeakers.
-* 2: Sequence view with parameter modules of 200 values.
-* 3: 2D trajectory library editor built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library). The trajectory editor can be opened with `Traj` button, which is above the RTM module.
+* 2: **Sequence view with parameter modules of 200 values or sound events**.
+* 3: **2D trajectory library editor built from the WFSCollider editor** (https://github.com/GameOfLife/WFSCollider-Class-Library). The trajectory editor can be opened with `Traj` button, which is above the RTM module.
 
 ***
 
@@ -14,8 +14,8 @@ Screen view representing different windows of the spatial tool:
 
 <img width="1045" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214569109-88dca51b-3958-490f-961f-8387cdd2d8ef.png">
 
-* Spatial module n° 12 on the left to define the position or trajectory of each sound event in the sequence
-* Spatial module n° 13 on the right to define spatial algorithms and arguments of the spatial trajectories of the sequence
+* **Spatial module n° 12 on the left, to define the position or trajectory of each sound event in the sequence**
+* **Spatial module n° 13 on the right, to define spatial algorithms and arguments of the spatial trajectories of the sequence**
 
 ***
 
