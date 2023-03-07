@@ -19,7 +19,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
   * [_S Vdis_] -> VBAP Panning with distance perception (x = spectral centroid / y = intensity) (arguments : pointScale= 1, spread= 1, x2Off= 180, dbRollOff= -6, maxAmpRadius= 2, latencyComp= 0, delayUElev= 0)
   * [_S Ambi_] -> First Order Ambisonic Panning (arguments : pointScale= 0.5, delayUElev= 0)
 
-4. **Trajectories drawn with the 2D trajectory library editor** built from the [WFSCollider editor](https://github.com/GameOfLife/WFSCollider-Class-Library) (common arguments : pointScale= 1, trajBuf, trajBufRatio= 1, trajBufLoop= 0) : 
+4. **Trajectories selected within a library edited in advance with the 2D trajectory library editor** based on the [WFSCollider editor](https://github.com/GameOfLife/WFSCollider-Class-Library). They can adapt automatically to the sound duration or take into account the edited trajectory time. Changes in playback rate or scale of the trajectory can be changed in realtime. When the sound is stereo for circular and 2D movements, trajectories are mirrored for the second channel, correlating movements for creating a larger image. (common arguments : pointScale= 1, trajBuf, trajBufRatio= 1, trajBufLoop= 0) : 
   * [_T Virtu_] -> 2D Panning based on delay and intensity (arguments : dbRollOff= (-6), speakerRadius= 0.3, orientation= 0.5)
   * [_T Vdis_] -> VBAP Panning with distance perception (arguments : maxAmpRadius= 2, latencyComp= 0, delayUElev= 0, spread= 1)
   * [_T Ambi_] -> First Order Ambisonic Panning (arguments : trajBuf, trajBufRatio= 1, trajBufLoop= 0, delayUElev= 0)
