@@ -4,16 +4,16 @@
 
 Except zones, which are selected on the spatial trajectory module, **different spatialisation algorithms are available for each of the 4 main types of trajectories :** 
 
-1. Position (0 and 1) or trajectory (from 2 to 5) between 2 loudspeakers :
-  * [2 Eq Po] Equal-power panning
-  * [2 Virtu] Panning based on delay and intensity (arguments : pointScale= 1, dbRollOff= (-6), speakerRadius= 0.3)
-  * [2 Spect] Spectral panning (arguments : panSpectralCurve= 8)
+1. **Position** (0 and 1) or **trajectory** (from 2 to 5) **between 2 loudspeakers** :
+  * [_2 Eq Po_] Equal-power panning
+  * [_2 Virtu_] Panning based on delay and intensity (arguments : pointScale= 1, dbRollOff= (-6), speakerRadius= 0.3)
+  * [_2 Spect_] Spectral panning (arguments : panSpectralCurve= 8)
 
-2. Circular trajectories (from 6 to 15) :
+2. **Circular trajectories** (from 6 to 15) :
   * Equal-power panning (arguments : circWidth= 2)
   * VBAP Panning (arguments : spread= 0.1)
  
-3. Trajectories depending on spectral centroid and intensity :
+3. **Trajectories depending on spectral centroid and intensity** :
   * panner 2D basé à la fois sur le délai et l’intensité
 (arguments : pointScale= 1, dbRollOff= (-6), speakerRadius= 0.3, orientation= 0.5)
   * panner 3D VBAP sur la surface (angle = centroïde spectral / élévation = intensité) (arguments : spread= 1, x2Off= 180)
@@ -21,4 +21,4 @@ Except zones, which are selected on the spatial trajectory module, **different s
 (arguments : pointScale= 1, spread= 1, x2Off= 180, dbRollOff= -6, maxAmpRadius= 2, latencyComp= 0, de- layUElev= 0)
   * panner 3D ambisonique de 1er ordre (arguments : pointScale= 0.5, delayUElev= 0)
 
-4. Trajectories drawn with the 2D trajectory library editor built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library) : 
+4. **Trajectories drawn with the 2D trajectory library editor** built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library) : 
