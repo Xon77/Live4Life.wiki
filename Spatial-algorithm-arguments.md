@@ -13,7 +13,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
   * [_C Eq Po_] -> Equal-power panning (arguments : circWidth= 2)
   * [_C Vbap_] -> VBAP Panning (arguments : spread= 0.1)
  
-3. **Trajectories depending on spectral centroid and intensity** (common arguments : spaLagTime= 1, freqMin= 20, freqMax= 6000, freqCurve= 2, dbMin= 0, dbMax= 50):
+3. **Trajectories depending on spectral centroid and intensity** (common arguments : spaLagTime= 1, freqMin= 20, freqMax= 6000, freqCurve= 2, dbMin= 0, dbMax= 50) :
   * [_S Virtu_] -> 2D Panning based on delay and intensity (arguments : pointScale= 1, dbRollOff= (-6), speakerRadius= 0.3, orientation= 0.5). Brightness determines placement in horizontal axis and intensity in the vertical axis. In normal mapping, low / high frequencies are respectively on the left / right and loud / low intensity is respectively in front / behind. These mappings may be reversed.
   * [_S Vbap_] -> VBAP Panning (angle = spectral centroid / elevation = intensity) (arguments : spread= 1, x2Off= 180)
   * [_S Vdis_] -> VBAP Panning with distance perception (x = spectral centroid / y = intensity) (arguments : pointScale= 1, spread= 1, x2Off= 180, dbRollOff= -6, maxAmpRadius= 2, latencyComp= 0, delayUElev= 0)
