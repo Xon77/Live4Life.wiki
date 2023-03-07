@@ -1,6 +1,6 @@
-# The spatialisation algorithms and arguments applied to each sound event
-
 <img width="600" align="center" alt="Spatialization algorithms and arguments" src="https://user-images.githubusercontent.com/1010040/223339638-1fa32492-042e-4196-b346-52fde61493f2.png"> ...
+
+# The spatialisation algorithms and arguments applied to each sound event
 
 Except zones, which are selected on the spatial trajectory module, **at the top left of the module above, different spatialisation algorithms are available for each of the 4 main types of trajectories :** 
 
