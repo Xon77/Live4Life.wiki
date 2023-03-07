@@ -5,3 +5,5 @@
 Except zones, which are selected on the spatial trajectory module, different spatialisation algorithms are available for each of the 4 main types of trajectories : 
 1. Position (0 and 1) or trajectory (from 2 to 5) between 2 loudspeakers,
 2. Circular trajectories (from 6 to 15)
+3. Trajectories depending on circular trajectories
+4. Trajectories drawn
