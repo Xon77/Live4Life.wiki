@@ -8,7 +8,7 @@
 * [Parameter modules](https://github.com/Xon77/Live4Life/wiki/Parameter-modules)
   * [Rhythmic modules](https://github.com/Xon77/Live4Life/wiki/Rhythmic-modules) 
   * [Spatial modules](https://github.com/Xon77/Live4Life/wiki/Spatial-modules)
-    * [Spatial details and arguments](https://github.com/Xon77/Live4Life/wiki/Spatial-details-and-arguments)
+    * [Spatial algorithm arguments](https://github.com/Xon77/Live4Life/wiki/Spatial-algorithm-arguments)
 * [Audiovisual extension](https://github.com/Xon77/Live4Life/wiki/Audiovisual-extension)
   * [Graphical representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)
 * [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
