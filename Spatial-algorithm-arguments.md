@@ -19,4 +19,4 @@ Except zones, which are selected on the spatial trajectory module, **different s
   * [_S Vdis_] -> VBAP Panning with distance perception (x = centroïde spectral / y = intensité) (arguments : pointScale= 1, spread= 1, x2Off= 180, dbRollOff= -6, maxAmpRadius= 2, latencyComp= 0, delayUElev= 0)
   * [_S Ambi_] -> First Order Ambisonic Panning (arguments : pointScale= 0.5, delayUElev= 0)
 
-4. **Trajectories drawn with the 2D trajectory library editor** built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library) : 
+4. **Trajectories drawn with the 2D trajectory library editor** built from the [WFSCollider editor](https://github.com/GameOfLife/WFSCollider-Class-Library) : 
