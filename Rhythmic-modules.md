@@ -1,3 +1,5 @@
+# Definition of the structure of the sequence of events
+
 # Time and density control
 
 The tool allows to write rhythmic notation of each sound event within a sequence very accurately :
