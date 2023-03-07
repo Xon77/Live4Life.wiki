@@ -1,16 +1,16 @@
-Sequences of parameters allow to create sequences of spatialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different effect parameters on each loudspeaker.
+**Sequences of parameters allow to create sequences of spatialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different effect parameters on each loudspeaker.**
 
 <h1 align="center">Composing sequences of parameters with the Sequence View</h1> 
 
-The Sequence View determines patterns or algorithms for each parameter of the 4 main sections:
-* Time (4 modules)
-* Spectrum (11 modules) 
-* Space (5 modules)
-* FX (2 modules)
+**The Sequence View determines patterns or algorithms for each parameter of the 4 main sections:**
+*** Time (4 modules)**
+*** Spectrum (11 modules) **
+*** Space (5 modules)**
+*** FX (2 modules)**
 
 <img width="540" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg"> <img width="340" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214525513-a746171d-f912-4b77-999f-aaa83bd83d56.jpg">
 
-Sequence view representing several parameter modules (summarised and detailed below) generating series of values for the arguments of the sound synthesis. In this case, each module plays back 24 parameter values, possibly with different loops or algorithms.
+**Sequence view representing several parameter modules** (summarised and detailed below) **generating series of values for the arguments of the sound synthesis. In this case, each module plays back 24 parameter values, possibly with different loops or algorithms.**
 
 ![SeqB](https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg)
 
