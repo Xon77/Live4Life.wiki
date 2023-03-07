@@ -23,3 +23,8 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
   * [_T Virtu_] -> 2D Panning based on delay and intensity (arguments : dbRollOff= (-6), speakerRadius= 0.3, orientation= 0.5)
   * [_T Vdis_] -> VBAP Panning with distance perception (arguments : maxAmpRadius= 2, latencyComp= 0, delayUElev= 0, spread= 1)
   * [_T Ambi_] -> First Order Ambisonic Panning (arguments : trajBuf, trajBufRatio= 1, trajBufLoop= 0, delayUElev= 0)
+
+At the bottom left of the module above, there is a quick selection and randomisation of several main trajectory types : 
+* [_2 Fix_] ->
+* [_2 Del_] ->
+* [_2 Mob_] ->
