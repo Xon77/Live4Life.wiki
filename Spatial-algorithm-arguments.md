@@ -40,6 +40,6 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 * [_C SD_] -> Circular trajectories whose speed is determined by spectral centoid
 * [_T SD_] -> 2D Trajectories depending on spectral centroid and intensity
 * [_Traj_] -> 2D trajectories drawn
-* [_2 ALL_] -> gathers all 2
-* [_C ALL_] -> gathers all C
-* [_2 C_] -> gathers all 2 and C
+* [_2 ALL_] -> gathers all 2 : [_2 Fix_], [_2 Del_], [_2 Mob_]
+* [_C ALL_] -> gathers all C : [_C 1_], [_C M Reg_], [_C M Var_], [_C M_]
+* [_2 C_] -> gathers all 2 and C : [_2 ALL_] and [_C ALL_]
