@@ -33,22 +33,22 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 **At the bottom left of the module above, there is a quick selection of main trajectory types and randomisation within models of trajectories for each type, to quickly experiment different spatial possibilities :** 
 
 **1. Pointillistic placement with 2 loudspeakers** (Modules OUT L & OUT R selects respectively the output channel or loudspeaker for links and right.) :
-* [_2 Fix_] (0 in SPA module n°12) -> Panning between 2 loudspeakers. Module PAN determines the pan position.
-* [_2 Del_] (1 in SPA module n°12)-> Delay between 2 loudspeakers. Module DEL determines the delay time of right channel, to get micro-temporal decorrelation.
+* **[_2 Fix_]** (0 in SPA module n°12) -> Panning between 2 loudspeakers. Module PAN determines the pan position.
+* **[_2 Del_]** (1 in SPA module n°12)-> Delay between 2 loudspeakers. Module DEL determines the delay time of right channel, to get micro-temporal decorrelation.
 
 **2. Trajectories with 2 loudspeakers** (In case of linear trajectories, modules OUT L & OUT R selects respectively the loudspeaker where the sound event begins and ends. In case of round trip paths, module OUT L selects the loudspeaker where the sound event begins and ends & module OUT R the transitional point in the middle of the sound event. Modules OUT L & OUT R may be reversed.) :
-* [_2 Mob_] (from 2 to 5 in SPA module n°12) -> Linear trajectories or round trip path between 2 loudspeakers.
+* **[_2 Mob_]** (from 2 to 5 in SPA module n°12) -> Linear trajectories or round trip path between 2 loudspeakers.
 
 **3. Circular trajectories** (Module OUT L selects the loudspeaker where the sound event begins. In case of regular multiple rotations (or rotations whose speed is determined by spectral centroid), module Pan determines (maximum) rotation speed between 0.1 and 66 hz. In case of accelerating or deccelerating multiple rotations, module OUT L determines the minimum rotation speed between 0 and 2 hz and PAN the maximal rotation speed between the the previous minimum rotation speed and 66 hz.) :
-* [_C 1_] (from 6 to 7 in SPA module n°12) -> Circular trajectories with one rotation.
-* [_C M Reg_] (from 8 to 9 in SPA module n°12) -> Circular trajectories with multiple regular rotations.
-* [_C M Var_] (from 10 to 13 in SPA module n°12) -> Circular trajectories with multiple regularly accelerating or deccelerating rotations.
-* [_C M_] (from 8 to 13 in SPA module n°12) -> gathers [_C M Reg_] and [_C M Var_].
-* [_C SD_] (from 14 to 15 in SPA module n°12) -> Circular trajectories whose speed is determined by spectral centroid.
+* **[_C 1_]** (from 6 to 7 in SPA module n°12) -> Circular trajectories with one rotation.
+* **[_C M Reg_]** (from 8 to 9 in SPA module n°12) -> Circular trajectories with multiple regular rotations.
+* **[_C M Var_]** (from 10 to 13 in SPA module n°12) -> Circular trajectories with multiple regularly accelerating or deccelerating rotations.
+* **[_C M_]** (from 8 to 13 in SPA module n°12) -> gathers [_C M Reg_] and [_C M Var_].
+* **[_C SD_]** (from 14 to 15 in SPA module n°12) -> Circular trajectories whose speed is determined by spectral centroid.
 
 **4. Trajectories** (Depending on the spatial algorithm, trajectories can be on the lower ring (VirtualMics), on the surface of a dome (VBAP), or in 3D with a simulation of the distance (VDis). In latest case, Module DEL determines the fixed elevation. In order to be able to easily obtain a variable elevation (without the addition of another envelope module), a trick implemented is that 0 and 1 in module DEL trigger upward or downward trajectories respectively, while values between 0 and 1 are fixed elevations at different levels.) :
-* [_T SD_] (from 16 to 17 in SPA module n°12) -> Trajectories depending on spectral centroid and intensity.
-* [_Traj_] (from 18 to X in SPA module n°12) -> Trajectories drawn in advance in the library.
-* [_2 ALL_] (from 0 to 5 in SPA module n°12) -> gathers all 2 : [_2 Fix_], [_2 Del_], [_2 Mob_].
-* [_C ALL_] (from 6 to 15 in SPA module n°12) -> gathers all C : [_C 1_], [_C M Reg_], [_C M Var_], [_C M_].
-* [_2 C_] (from 0 to 15 in SPA module n°12)-> gathers all 2 and C : [_2 ALL_] and [_C ALL_].
+* **[_T SD_]** (from 16 to 17 in SPA module n°12) -> Trajectories depending on spectral centroid and intensity.
+* **[_Traj_]** (from 18 to X in SPA module n°12) -> Trajectories drawn in advance in the library.
+* **[_2 ALL_]** (from 0 to 5 in SPA module n°12) -> gathers all 2 : [_2 Fix_], [_2 Del_], [_2 Mob_].
+* **[_C ALL_]** (from 6 to 15 in SPA module n°12) -> gathers all C : [_C 1_], [_C M Reg_], [_C M Var_], [_C M_].
+* **[_2 C_]** (from 0 to 15 in SPA module n°12)-> gathers all 2 and C : [_2 ALL_] and [_C ALL_].
