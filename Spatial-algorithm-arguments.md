@@ -12,6 +12,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 2. **Circular trajectories** (from 6 to 15):
   * **[_C Eq Po_]** -> Equal-power panning (arguments : circWidth [_Cir W_] = 2)
   * **[_C Vbap_]** -> VBAP Panning (arguments : spread [_VB W_] = 0.2)
+
 For circular trajectories (14 and 15) whose speed is determined by spectral centoid, the red range slider in the middle at the right of [_C SP_] determines the minimum and maximum speed.
  
 3. **Trajectories depending on spectral centroid and intensity** (common arguments : spaLagTime [_SD Lag_] = 1, freqMin [_SD Freq Min_] = 20, freqMax [_SD Freq Max_] = 6000, freqCurve [_SD F Cur_] = 0, dbMin [_SD dB Min_] = 0, dbMax [_SD dB Max_] = 50) :
