@@ -4,13 +4,13 @@
 
 Except zones, which are selected on the spatial trajectory module, different spatialisation algorithms are available for each of the 4 main types of trajectories : 
 
-1. Position (0 and 1) or trajectory (from 2 to 5) between 2 loudspeakers.
+1. Position (0 and 1) or trajectory (from 2 to 5) between 2 loudspeakers :
   * Equal-power panning
   * Panning based on delay and intensity (arguments : pointScale= 1, dbRollOff= (-6), speakerRadius= 0.3)
   * Spectral panning (arguments : panSpectralCurve= 8)
 
-2. Circular trajectories (from 6 to 15).
+2. Circular trajectories (from 6 to 15) :
+ 
+3. Trajectories depending on spectral centroid and intensity :
 
-3. Trajectories depending on spectral centroid and intensity.
-
-4. Trajectories drawn with the 2D trajectory library editor built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library).
+4. Trajectories drawn with the 2D trajectory library editor built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library) : 
