@@ -20,7 +20,7 @@ Sequence view representing several parameter modules (summarised and detailed be
 
 ***
 
-<h1 align="center">To meet a multi-channel effect environment with FX Views</h1> 
+<h1 align="center">Spatialised sound events meet a multi-channel effect environment with FX Views</h1> 
 
 **Spatialised sounds are then sent either to hardware outputs or to a layer of 5 multi-channel effects (distortions, filters, delays, pitch shifts, frequency shifts, reverberations, in series or in parallel) that have different kinds of (local) parameters according to the loudspeaker.** 
 
