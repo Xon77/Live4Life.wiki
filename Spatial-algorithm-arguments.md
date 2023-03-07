@@ -26,7 +26,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 
 # Selection of main trajectory types
 
-<img width="115" alt="Capture d’écran, le 2023-03-07 à 02 43 22" src="https://user-images.githubusercontent.com/1010040/223356911-e1df75a4-c211-4c6a-b2c0-428b201151e8.png">
+<img width="300" alt="Capture d’écran, le 2023-03-07 à 02 43 22" src="https://user-images.githubusercontent.com/1010040/223356911-e1df75a4-c211-4c6a-b2c0-428b201151e8.png">
 
 At the bottom left of the module above, there is a quick selection and randomisation of main trajectory types : 
 * [_2 Fix_] ->
