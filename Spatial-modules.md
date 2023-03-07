@@ -21,7 +21,7 @@ Screen view representing different windows of the spatial tool:
 
 <h1 align="center"> Spatial models and algorithms </h1>
 
-![SpaO](https://user-images.githubusercontent.com/1010040/214436354-913939b8-ad8e-48a2-90a5-9d9bccceb36c.jpg)
+<img width="1139" alt="Capture d’écran, le 2023-03-07 à 11 56 37" src="https://user-images.githubusercontent.com/1010040/223493552-252c0dfc-9a3e-441d-9045-69cf52127ab6.png">
 
 ***
 
