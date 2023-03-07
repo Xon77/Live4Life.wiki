@@ -10,7 +10,7 @@ The tool allows to write rhythmic notation of each sound event within a sequence
 ![ModuleRyhtme](https://user-images.githubusercontent.com/1010040/214558895-e615f5c4-7115-4f7e-bcf5-640e8ba9755a.jpg)
 
 Zoom on a part of the rhythm section within the Sequence view:
-* 0: Proportional rhythmic notation.
+* 0: Proportional rhythmic notation (method convertRhythm).
 * 1: Module that defines the onsets (time between events).
 * 2: Module that defines the probability to trigger an event.
 * 3: Multislider that defines the sequence of the onsets parameter, in this case, 8 values.
