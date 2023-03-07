@@ -13,7 +13,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
   * **[_C Eq Po_]** -> Equal-power panning (arguments : circWidth [_Cir W_] = 2)
   * **[_C Vbap_]** -> VBAP Panning (arguments : spread [_VB W_] = 0.2)
 
-For circular trajectories (14 and 15) whose speed is determined by spectral centoid, the red range slider in the middle at the right of [_C SP_] determines the minimum and maximum speed.
+(For circular trajectories (14 and 15) whose speed is determined by spectral centoid, the red range slider in the middle at the right of [_C SP_] determines the minimum and maximum speed.)
  
 3. **Trajectories depending on spectral centroid and intensity** (common arguments : spaLagTime [_SD Lag_] = 1, freqMin [_SD Freq Min_] = 20, freqMax [_SD Freq Max_] = 6000, freqCurve [_SD F Cur_] = 0, dbMin [_SD dB Min_] = 0, dbMax [_SD dB Max_] = 50) :
   * **[_S Virtu_]** -> 2D Panning based on delay and amplitude (arguments : pointScale [_VM Px_] = 1, dbRollOff = (-6), speakerRadius [_sp Rad_] = 0.3, orientation [_orient_] = 0.5). **Brightness (the spectral centroid) determines the position in horizontal axis and intensity the position in the vertical axis. In normal mapping, low / high frequencies are respectively on the left / right and loud / low intensity is respectively in front / behind. These mappings may be reversed.**
