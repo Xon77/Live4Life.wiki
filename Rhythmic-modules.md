@@ -1,5 +1,7 @@
 # Definition of the structure of the sequence of events
 
+<img width="400" alt="Capture d’écran, le 2023-03-07 à 12 19 09" src="https://user-images.githubusercontent.com/1010040/223501263-c8a91fdf-c401-4898-8eb0-64c9bc4fe703.png">
+
 # Time and density control
 
 The tool allows to write rhythmic notation of each sound event within a sequence very accurately :
