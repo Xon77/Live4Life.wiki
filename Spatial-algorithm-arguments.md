@@ -30,7 +30,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 
 <img width="300" alt="Capture d’écran, le 2023-03-07 à 02 45 23" src="https://user-images.githubusercontent.com/1010040/223357212-b2de2f6c-e35b-471a-b40f-c6e1ba64ca65.png">
 
-**At the bottom left of the module above, there is a quick selection of main trajectory types and randomisation within models of trajectories for each type, to quickly experiment different spatial possibilities :** 
+**At the bottom left of the module above, there is a quick selection of main trajectory types and randomisation within models of trajectories within each type or groups, to quickly experiment different spatial possibilities :** 
 
 **1. Pointillistic placement with 2 loudspeakers** (Modules OUT L & OUT R selects respectively the output channel or loudspeaker for links and right.) :
 * **[_2 Fix_]** (0 in SPA module n°12) -> Panning between 2 loudspeakers. Module PAN determines the pan position.
