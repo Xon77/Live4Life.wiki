@@ -3,10 +3,10 @@
 <h1 align="center">Composing sequences of parameters with the Sequence View</h1> 
 
 **The Sequence View determines patterns or algorithms for each parameter of the 4 main sections:**
-*** Time (4 modules)**
-*** Spectrum (11 modules) **
-*** Space (5 modules)**
-*** FX (2 modules)**
+* Time (4 modules)
+* Spectrum (11 modules)
+* Space (5 modules)
+* FX (2 modules)**
 
 <img width="540" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg"> <img width="340" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214525513-a746171d-f912-4b77-999f-aaa83bd83d56.jpg">
 
