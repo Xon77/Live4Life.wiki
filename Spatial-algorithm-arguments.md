@@ -6,7 +6,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 
 1. **Position** (0 and 1) or **trajectory** (from 2 to 5) **between 2 loudspeakers** :
   * [_2 Eq Po_] -> Equal-power panning
-  * [_2 Virtu_] -> Panning based on delay and intensity (arguments : pointScale[_VM Px_]= 1, dbRollOff= (-6), speakerRadius= 0.3)
+  * [_2 Virtu_] -> Panning based on delay and intensity (arguments : pointScale[_VM Px_]= 1, dbRollOff= (-6), [_sp Rad_]speakerRadius= 0.3)
   * [_2 Spect_] -> Spectral panning (arguments : panSpectralCurve= 8)
 
 2. **Circular trajectories** (from 6 to 15) :
