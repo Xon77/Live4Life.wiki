@@ -10,7 +10,15 @@ Except zones, which are selected on the spatial trajectory module, different spa
   * Spectral panning (arguments : panSpectralCurve= 8)
 
 2. Circular trajectories (from 6 to 15) :
+  * Equal-power panning (arguments : circWidth= 2)
+  * VBAP Panning (arguments : spread= 0.1)
  
 3. Trajectories depending on spectral centroid and intensity :
+  * panner 2D basé à la fois sur le délai et l’intensité
+(arguments : pointScale= 1, dbRollOff= (-6), speakerRadius= 0.3, orientation= 0.5)
+  * panner 3D VBAP sur la surface (angle = centroïde spectral / élévation = intensité) (arguments : spread= 1, x2Off= 180)
+  * panner 3D VBAP avec perception de distance (x = centroïde spectral / y = intensité)
+(arguments : pointScale= 1, spread= 1, x2Off= 180, dbRollOff= -6, maxAmpRadius= 2, latencyComp= 0, de- layUElev= 0)
+  * panner 3D ambisonique de 1er ordre (arguments : pointScale= 0.5, delayUElev= 0)
 
 4. Trajectories drawn with the 2D trajectory library editor built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library) : 
