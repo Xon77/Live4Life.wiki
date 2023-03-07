@@ -1,6 +1,6 @@
 # Time and density control
 
-The tool allows to write rhythmic notation of each sound event within a sequence very accurately:
+The tool allows to write rhythmic notation of each sound event within a sequence very accurately :
 * either in proportion through the method convertRhythm (see section 0),
 * or by randomising or **drawing onsets proportionally or in absolute values within a multislider** (see section 1). So, **time control is not represented with x-time axis, but with multisliders, where you can draw a list of onset values or durations**. 
 * or by applying the **Euclidean algorithm** on the probability parameter (see section 2) with equal onsets, which enables to distribute onset patterns with certain constraints as evenly as possible to generate traditional African rhythms.
