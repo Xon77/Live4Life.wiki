@@ -6,23 +6,23 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 
 1. **Position** (0 and 1) or **trajectory** (from 2 to 5) **between 2 loudspeakers** :
   * [_2 Eq Po_] -> Equal-power panning
-  * [_2 Virtu_] -> Panning based on delay and intensity (arguments : pointScale[_VM Px_]= 1, dbRollOff= (-6), [_sp Rad_]speakerRadius= 0.3)
-  * [_2 Spect_] -> Spectral panning (arguments : panSpectralCurve= 8)
+  * [_2 Virtu_] -> Panning based on delay and intensity (arguments : pointScale [_VM Px_] = 1, dbRollOff = (-6), speakerRadius [_sp Rad_] = 0.3)
+  * [_2 Spect_] -> Spectral panning (arguments : panSpectralCurve = 8)
 
 2. **Circular trajectories** (from 6 to 15) :
-  * [_C Eq Po_] -> Equal-power panning (arguments : circWidth= 2)
-  * [_C Vbap_] -> VBAP Panning (arguments : spread= 0.1)
+  * [_C Eq Po_] -> Equal-power panning (arguments : circWidth = 2)
+  * [_C Vbap_] -> VBAP Panning (arguments : spread = 0.1)
  
-3. **Trajectories depending on spectral centroid and intensity** (common arguments : spaLagTime= 1, freqMin= 20, freqMax= 6000, freqCurve= 2, dbMin= 0, dbMax= 50) :
-  * [_S Virtu_] -> 2D Panning based on delay and intensity (arguments : pointScale= 1, dbRollOff= (-6), speakerRadius= 0.3, orientation= 0.5). Brightness determines placement in horizontal axis and intensity in the vertical axis. In normal mapping, low / high frequencies are respectively on the left / right and loud / low intensity is respectively in front / behind. These mappings may be reversed.
-  * [_S Vbap_] -> VBAP Panning (angle = spectral centroid / elevation = intensity) (arguments : spread= 1, x2Off= 180)
-  * [_S Vdis_] -> VBAP Panning with distance perception (x = spectral centroid / y = intensity) (arguments : pointScale= 1, spread= 1, x2Off= 180, dbRollOff= -6, maxAmpRadius= 2, latencyComp= 0, delayUElev= 0)
-  * [_S Ambi_] -> First Order Ambisonic Panning (arguments : pointScale= 0.5, delayUElev= 0)
+3. **Trajectories depending on spectral centroid and intensity** (common arguments : spaLagTime = 1, freqMin = 20, freqMax = 6000, freqCurve = 2, dbMin = 0, dbMax = 50) :
+  * [_S Virtu_] -> 2D Panning based on delay and intensity (arguments : pointScale = 1, dbRollOff = (-6), speakerRadius = 0.3, orientation = 0.5). Brightness determines placement in horizontal axis and intensity in the vertical axis. In normal mapping, low / high frequencies are respectively on the left / right and loud / low intensity is respectively in front / behind. These mappings may be reversed.
+  * [_S Vbap_] -> VBAP Panning (angle = spectral centroid / elevation = intensity) (arguments : spread = 1, x2Off = 180)
+  * [_S Vdis_] -> VBAP Panning with distance perception (x = spectral centroid / y = intensity) (arguments : pointScale = 1, spread = 1, x2Off = 180, dbRollOff = -6, maxAmpRadius = 2, latencyComp = 0, delayUElev = 0)
+  * [_S Ambi_] -> First Order Ambisonic Panning (arguments : pointScale = 0.5, delayUElev = 0)
 
-4. **Trajectories selected within a library edited in advance with the 2D trajectory library editor** based on the [WFSCollider editor](https://github.com/GameOfLife/WFSCollider-Class-Library). They can adapt automatically to the sound duration or take into account the edited trajectory time. Changes in playback rate or scale of the trajectory can be changed in realtime. When the sound is stereo for circular and 2D movements, trajectories are mirrored for the second channel, correlating movements for creating a larger image. (common arguments : pointScale= 1, trajBuf, trajBufRatio= 1, trajBufLoop= 0) : 
-  * [_T Virtu_] -> 2D Panning based on delay and intensity (arguments : dbRollOff= (-6), speakerRadius= 0.3, orientation= 0.5)
-  * [_T Vdis_] -> VBAP Panning with distance perception (arguments : maxAmpRadius= 2, latencyComp= 0, delayUElev= 0, spread= 1)
-  * [_T Ambi_] -> First Order Ambisonic Panning (arguments : trajBuf, trajBufRatio= 1, trajBufLoop= 0, delayUElev= 0)
+4. **Trajectories selected within a library edited in advance with the 2D trajectory library editor** based on the [WFSCollider editor](https://github.com/GameOfLife/WFSCollider-Class-Library). They can adapt automatically to the sound duration or take into account the edited trajectory time. Changes in playback rate or scale of the trajectory can be changed in realtime. When the sound is stereo for circular and 2D movements, trajectories are mirrored for the second channel, correlating movements for creating a larger image. (common arguments : pointScale = 1, trajBuf, trajBufRatio = 1, trajBufLoop = 0) : 
+  * [_T Virtu_] -> 2D Panning based on delay and intensity (arguments : dbRollOff = (-6), speakerRadius = 0.3, orientation = 0.5)
+  * [_T Vdis_] -> VBAP Panning with distance perception (arguments : maxAmpRadius = 2, latencyComp = 0, delayUElev = 0, spread = 1)
+  * [_T Ambi_] -> First Order Ambisonic Panning (arguments : trajBuf, trajBufRatio = 1, trajBufLoop = 0, delayUElev = 0)
 
 # Selection of main trajectory types
 
