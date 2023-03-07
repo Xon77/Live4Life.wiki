@@ -5,9 +5,9 @@
 Except zones, which are selected on the spatial trajectory module, **different spatialisation algorithms are available for each of the 4 main types of trajectories :** 
 
 1. Position (0 and 1) or trajectory (from 2 to 5) between 2 loudspeakers :
-  * Equal-power panning
-  * Panning based on delay and intensity (arguments : pointScale= 1, dbRollOff= (-6), speakerRadius= 0.3)
-  * Spectral panning (arguments : panSpectralCurve= 8)
+  * [2 Eq Po] Equal-power panning
+  * [2 Virtu] Panning based on delay and intensity (arguments : pointScale= 1, dbRollOff= (-6), speakerRadius= 0.3)
+  * [2 Spect] Spectral panning (arguments : panSpectralCurve= 8)
 
 2. Circular trajectories (from 6 to 15) :
   * Equal-power panning (arguments : circWidth= 2)
