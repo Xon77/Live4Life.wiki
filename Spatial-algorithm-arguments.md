@@ -5,13 +5,13 @@
 Except zones, which are selected on the spatial trajectory module, **at the top left of the module above, different spatialisation algorithms are available for each of the 4 main types of trajectories :** 
 
 **1. Position** (0 and 1) or **trajectory** (from 2 to 5) **between 2 loudspeakers** :
-  * **[_2 Eq Po_]** -> Equal-power panning. The algorithm is based on [Pan2.ar](http://doc.sccode.org/Classes/Pan2.html).
+  * **[_2 Eq Po_]** -> Equal-power panning. If the buffer is mono, the algorithm is based on [Pan2.ar](http://doc.sccode.org/Classes/Pan2.html). If the buffer is stereo, the algorithm is based on [Balance2.ar](https://doc.sccode.org/Classes/Balance2.html).
   * **[_2 Virtu_]** -> Panning based on delay and amplitude (arguments : pointScale [_VM Px_] = 1, dbRollOff = (-6), speakerRadius [_sp Rad_] = 0.3). All algorithms with _Virtu_ are based on [VirtualMics.ar and RoundPan.ar from the quark wslib](https://github.com/supercollider-quarks/wslib/blob/master/wslib-classes/Main%20Features/Spatial/RoundPan.sc).
   * **[_2 Spect_]** -> Spectral panning (arguments : panSpectralCurve [_Sp2 C_] = 7). The algorithm is based on [PV_BrickWall](https://depts.washington.edu/dxscdoc/Help/Classes/PV_BrickWall.html).
 
 **2. Circular trajectories** (from 6 to 15):
-  * **[_C Eq Po_]** -> Equal-power panning (arguments : circWidth [_Cir W_] = 2)
-  * **[_C Vbap_]** -> VBAP Panning (arguments : spread [_VB W_] = 0.2)
+  * **[_C Eq Po_]** -> Equal-power panning (arguments : circWidth [_Cir W_] = 2). The algorithm is based on [PanAz.ar](https://depts.washington.edu/dxscdoc/Help/Classes/PanAz.html).
+  * **[_C Vbap_]** -> VBAP Panning (arguments : spread [_VB W_] = 0.2). The algorithm is based on [VBAP.ar](https://depts.washington.edu/dxscdoc/Help/Classes/VBAP.html).
 
 (For circular trajectories (14 and 15) whose speed is determined by spectral centoid, the red range slider in the middle at the right of [_C SP_] determines the minimum and maximum speed.)
  
@@ -19,7 +19,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
   * **[_S Virtu_]** -> 2D Panning based on delay and amplitude (arguments : pointScale [_VM Px_] = 1, dbRollOff = (-6), speakerRadius [_sp Rad_] = 0.3, orientation [_orient_] = 0.5). **Brightness (the spectral centroid) determines the position in horizontal axis and intensity the position in the vertical axis. In normal mapping, low / high frequencies are respectively on the left / right and loud / low intensity is respectively in front / behind. These mappings may be reversed.**
   * **[_S Vbap_]** -> VBAP Panning (angle = spectral centroid / elevation = intensity) (arguments : spread [_VB W_] = 0.2, x2Off [_VB O2_] = 180). **Brightness (the spectral centroid) determines the angle and the intensity the elevation.**
   * **[_S Vdis_]** -> VBAP Panning with distance perception (arguments : pointScale [_VB Px_] = 1, spread [_VB W_] = 1, x2Off [_VB O2_] = 180, dbRollOff = -6, maxAmpRadius = 2, latencyComp = 0, delayUElev [according to Module DEL for elevation] = 0). Brightness determines the position in horizontal axis and intensity the position in the vertical axis (same below for [_S Ambi_]).
-  * **[_S Ambi_]** -> First Order Ambisonic Panning (arguments : pointScale [_Amb Px_] = 0.5, delayUElev [according to Module DEL for elevation] = 0)
+  * **[_S Ambi_]** -> First Order Ambisonic Panning (arguments : pointScale [_Amb Px_] = 0.5, delayUElev [according to Module DEL for elevation] = 0). The FOA algorithm is based on [BFEncode2.ar](https://doc.sccode.org/Classes/BFEncode2.html) and [BFDecode1.ar](https://doc.sccode.org/Classes/BFDecode1.html).
 
 **4. Trajectories selected within a library edited in advance with the 2D trajectory library editor** based on the [WFSCollider editor](https://github.com/GameOfLife/WFSCollider-Class-Library). **Trajectories can adapt automatically to the sound duration** [_Adap_], **take into account the edited trajectory time** [_Traj_], **or a specific trajectory playback speed** [Slid], by defining [TrajRate]. Changes in playback rate or scale of the trajectory can be changed in realtime. **When the sound is stereo for circular and 2D movements, trajectories are mirrored for the second channel, correlating movements for creating a larger image.** (common arguments : pointScale [_VM Px_, _VB Px_ or _Amb Px_, depending on algorithm] = 1, trajBuf [according to trajectory defined in SPA module n°12], trajBufRatio = 1 [_Adap_, _Traj_, Slid], trajBufLoop = 0) : 
   * **[_T Virtu_]** -> 2D Panning based on delay and amplitude (arguments : dbRollOff = (-6), speakerRadius [_sp Rad_] = 0.3, orientation [_orient_] = 0.5)
