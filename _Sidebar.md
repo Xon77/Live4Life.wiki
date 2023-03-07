@@ -5,7 +5,7 @@
   * [Personal context and questions](https://github.com/Xon77/Live4Life/wiki/Personal-context-and-questions)
 * [Objectives](https://github.com/Xon77/Live4Life/wiki/Objectives)
 * [Spatial loudspeaker configurations](https://github.com/Xon77/Live4Life/wiki/Spatial-loudspeaker-configurations)
-* [Parameter modules](https://github.com/Xon77/Live4Life/wiki/GUI-:-Parameter-modules)
+* [GUI : Parameter modules](https://github.com/Xon77/Live4Life/wiki/GUI-:-Parameter-modules)
   * [Rhythmic modules](https://github.com/Xon77/Live4Life/wiki/Rhythmic-modules) 
   * [Spatial modules](https://github.com/Xon77/Live4Life/wiki/Spatial-modules)
     * [Spatial algorithm arguments](https://github.com/Xon77/Live4Life/wiki/Spatial-algorithm-arguments)
