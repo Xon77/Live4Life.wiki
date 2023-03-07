@@ -39,14 +39,14 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 **2. Trajectories with 2 loudspeakers** (In case of linear trajectories, modules OUT L & OUT R selects respectively the loudspeaker where the sound event begins and ends. In case of round trip paths, module OUT L selects the loudspeaker where the sound event begins and ends & module OUT R the transitional point in the middle of the sound event. Modules OUT L & OUT R may be reversed.) :
 * [_2 Mob_] (from 2 to 5 in SPA module n°12) -> Linear trajectories or round trip path between 2 loudspeakers.
 
-3. Circular trajectories (Module OUT L selects the loudspeaker where the sound event begins. In case of regular multiple rotations (or rotations whose speed is determined by spectral centroid), module Pan determines (maximum) rotation speed between 0.1 and 66 hz. In case of accelerating or deccelerating multiple rotations, module OUT L determines the minimum rotation speed between 0 and 2 hz and PAN the maximal rotation speed between the the previous minimum rotation speed and 66 hz.) :
+**3. Circular trajectories** (Module OUT L selects the loudspeaker where the sound event begins. In case of regular multiple rotations (or rotations whose speed is determined by spectral centroid), module Pan determines (maximum) rotation speed between 0.1 and 66 hz. In case of accelerating or deccelerating multiple rotations, module OUT L determines the minimum rotation speed between 0 and 2 hz and PAN the maximal rotation speed between the the previous minimum rotation speed and 66 hz.) :
 * [_C 1_] (from 6 to 7 in SPA module n°12) -> Circular trajectories with one rotation.
 * [_C M Reg_] (from 8 to 9 in SPA module n°12) -> Circular trajectories with multiple regular rotations.
 * [_C M Var_] (from 10 to 13 in SPA module n°12) -> Circular trajectories with multiple regularly accelerating or deccelerating rotations.
 * [_C M_] (from 8 to 13 in SPA module n°12) -> gathers [_C M Reg_] and [_C M Var_].
 * [_C SD_] (from 14 to 15 in SPA module n°12) -> Circular trajectories whose speed is determined by spectral centroid.
 
-2D trajectories (Depending on the spatial algorithm, Module DEL may determine the elevation) :
+**4. 2D trajectories** (Depending on the spatial algorithm, Module DEL may determine the elevation.) :
 * [_T SD_] (from 16 to 17 in SPA module n°12) -> 2D trajectories depending on spectral centroid and intensity.
 * [_Traj_] (from 18 to X in SPA module n°12) -> 2D trajectories drawn.
 * [_2 ALL_] (from 0 to 5 in SPA module n°12) -> gathers all 2 : [_2 Fix_], [_2 Del_], [_2 Mob_].
