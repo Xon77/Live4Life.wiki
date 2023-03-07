@@ -10,13 +10,13 @@ Screen view representing different windows of the spatial tool:
 
 ***
 
-<h1 align="center"> Spatial modules </h1>
+<h1 align="center"> Spatial modules (position or trajectory, algorithms and arguments) </h1>
 
 <img width="1045" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214569109-88dca51b-3958-490f-961f-8387cdd2d8ef.png">
 
 ***
 
-<h1 align="center"> Spatial models and algorithms (Position or trajectory, algorithms and arguments </h1>
+<h1 align="center"> Spatial models and algorithms </h1>
 
 ![SpaO](https://user-images.githubusercontent.com/1010040/214436354-913939b8-ad8e-48a2-90a5-9d9bccceb36c.jpg)
 
