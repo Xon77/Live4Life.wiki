@@ -2,7 +2,7 @@
 
 <img width="600" align="center" alt="Spatialization algorithms and arguments" src="https://user-images.githubusercontent.com/1010040/223339638-1fa32492-042e-4196-b346-52fde61493f2.png"> ...
 
-Except zones, which are selected on the spatial trajectory module, at the top left of the module above, **different spatialisation algorithms are available for each of the 4 main types of trajectories :** 
+Except zones, which are selected on the spatial trajectory module, **at the top left of the module above, different spatialisation algorithms are available for each of the 4 main types of trajectories :** 
 
 1. **Position** (0 and 1) or **trajectory** (from 2 to 5) **between 2 loudspeakers** :
   * [_2 Eq Po_] -> Equal-power panning
