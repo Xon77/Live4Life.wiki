@@ -47,8 +47,8 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 * [_C SD_] (from 14 to 15 in SPA module n°12) -> Circular trajectories whose speed is determined by spectral centroid.
 
 **4. Trajectories** (Depending on the spatial algorithm, trajectories can be on the lower ring (VirtualMics), on the surface of a dome (VBAP), or in 3D with a simulation of the distance (VDis). In latest case, Module DEL determines the fixed elevation. In order to be able to easily obtain a variable elevation (without the addition of another envelope module), a trick implemented is that 0 and 1 in module DEL trigger upward or downward trajectories respectively, while values between 0 and 1 are fixed elevations at different levels.) :
-* [_T SD_] (from 16 to 17 in SPA module n°12) -> 2D trajectories depending on spectral centroid and intensity.
-* [_Traj_] (from 18 to X in SPA module n°12) -> 2D trajectories drawn.
+* [_T SD_] (from 16 to 17 in SPA module n°12) -> Trajectories depending on spectral centroid and intensity.
+* [_Traj_] (from 18 to X in SPA module n°12) -> Trajectories drawn in advance in the library.
 * [_2 ALL_] (from 0 to 5 in SPA module n°12) -> gathers all 2 : [_2 Fix_], [_2 Del_], [_2 Mob_].
 * [_C ALL_] (from 6 to 15 in SPA module n°12) -> gathers all C : [_C 1_], [_C M Reg_], [_C M Var_], [_C M_].
 * [_2 C_] (from 0 to 15 in SPA module n°12)-> gathers all 2 and C : [_2 ALL_] and [_C ALL_].
