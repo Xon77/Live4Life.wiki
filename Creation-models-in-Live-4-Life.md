@@ -16,6 +16,11 @@ As James Yorke says in its chaos theory, we must be ready to change our plans at
 
 # Creation models in practice 
 
+Performance improvisation notes : 
+* Playing just one sequence one after another, since one sequence can be really dense
+* Playing with the association of two or more sequences to add complexity and confusion 
+* Playing with poly-rhythms and more chaotic rhythms
+
 # How to rethink live sound editing and improvisation
 
 **Sound event and buffer folder manipulation**
