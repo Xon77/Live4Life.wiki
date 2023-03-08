@@ -1,6 +1,6 @@
 # Spatial loudspeaker setups already implemented
 
-Spatial configurations are defined in variable ~numChannelsConfig within initialisation file loading the tool ([`_0_Init_Live4Life.scd`](/L4L_Project/_0_Init_Live4Life.scd)) with Nb of outputs and spatial distribution : 
+Spatial configurations are defined in variable ~numChannelsConfig within initialisation the file loading the tool ([`_0_Init_Live4Life.scd`](/L4L_Project/_0_Init_Live4Life.scd)) with the number of outputs and spatial distribution : 
 * 2-Performance : Stereo Mix and effects
 * 2-MultiChannelSequencer : To get 8 seperated stereo tracks e.g. towards a sequencer
 * **4 : Clockwise Quad**
