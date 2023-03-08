@@ -1,3 +1,5 @@
+# Spatial loudspeaker setups already implemented
+
 # Spatialisation algorithms available depending on spatial configurations
 
 Some spatialisation algorithms are only available for certain spatial configurations.
