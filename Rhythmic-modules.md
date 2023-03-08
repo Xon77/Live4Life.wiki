@@ -42,7 +42,9 @@ Addition of multiple sliders and popumenu to control Sc Grids and Euclidean vari
 - [**_16. Eu2R_**] (args: proBjor3, proBjor4) : Euclidean double avec Pwhite (entre les 2 valeurs comprises)
 - [**_17. Eu2S_**] (args: proBjor3, proBjor4) : Euclidean double avec Pseq (entre les 2 valeurs comprises)
 - [**_18. Eu2W_**] (args: proWeight, proBjor3, proBjor4) : Euclidean double avec Weight sur le 1er Pwrand
+
 **2. SC Grids variations :**
+
 - [**_19. Grids_**] (args: proWeight, proBjor3) : SC Grids with the probability to add notes (instead of silences) where the RangeView determines the range of the volume.
 - [**_20. Gri_D_**] (args: proWeight, proBjor3, proBjor4) : SC Grids taking into account the previous value and decreasing according to proBjor4 and the same probability as 19
 - [**_21. Gri_P_**] (args: proWeight, proBjor3, proBjor4) : SC Grids randomized by a % determined by proBjor3 and the same probability as 19 (use of proBias)
