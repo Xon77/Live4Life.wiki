@@ -1,4 +1,4 @@
-# Welcome to the _Live 4 Life_ wiki (in construction)!
+# Welcome to the _Live 4 Life_ wiki (in construction) !
 
 **This wiki is based on my research and gathers information and updates from my publications** (doctoral thesis or articles from conferences or journals you can find on [**ResearchGate**](https://www.researchgate.net/profile/Christophe-Lengele)). **It will include not only technical aspects of the spatial performance tool : [_Live 4 Live_](https://github.com/Xon77/Live4Life), but also personal aspects of this journey of my life, since this tool was conceived as a life project, which helped me to live or survive in this world.**
 
