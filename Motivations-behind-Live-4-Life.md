@@ -32,7 +32,7 @@ On the grave of Karl Marx, there is the following epitaph: **“The philosophers
 Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance or its way of creating. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the same way. I no longer seek the intelligence or the beauty of what artists do, but their goodness for the world.
 
 According to Jacques T. Godbout, “**the work of art is a gift because the gift, [...] is what confirms to one another that we are not things**”. 
-* How then to express this gift in music, electronic performance or digital art ? 
+* **How then to express this gift in music, electronic performance or digital art ?** 
 * **Is showing or hearing an experience or a composition a sufficient form of expression or sharing ?**
 * How to transmit more and create stronger links with others, by making the barrier that separates the researcher artist from the public fade and that the latter exchange their roles ?
 
