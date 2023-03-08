@@ -1,6 +1,6 @@
 # Spatial loudspeaker setups already implemented
 
-Spatial configurations are defined in variable ~numChannelsConfig within initialisation the file loading the tool ([`_0_Init_Live4Life.scd`](/L4L_Project/_0_Init_Live4Life.scd)) with the number of outputs and spatial distribution : 
+Spatial configurations are defined in variable ~numChannelsConfig within initialisation the file loading the tool ([`_0_Init_Live4Life.scd`](https://github.com/Xon77/Live4Life/L4L_Project/_0_Init_Live4Life.scd)) with the number of outputs and spatial distribution : 
 * 2-Performance : Stereo Mix and effects
 * 2-MultiChannelSequencer : To get 8 seperated stereo tracks e.g. towards a sequencer
 * **4 : Clockwise Quad**
@@ -22,7 +22,7 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 * 64-CentreClock : Test - Clockwise from Centre - not tested in real context
 * 96-CentreClock : Test - Clockwise from Centre - not tested in real context
 
-**If you want to add or change a spatial configuration, change ~numChannelsConfig within the files [`_1_Init_BuffersSynths_130.scd`](/L4L_Project/_1_Init_BuffersSynths_130.scd) and [`_2_Init_GUI_222.scd`](/L4L_Project/_2_Init_GUI_222.scd). You need to know the code and have a small training to do it quickly.**
+**If you want to add or change a spatial configuration, change ~numChannelsConfig within the files [`_1_Init_BuffersSynths_130.scd`](https://github.com/Xon77/Live4Life/L4L_Project/_1_Init_BuffersSynths_130.scd) and [`_2_Init_GUI_222.scd`](https://github.com/Xon77/Live4Life/L4L_Project/_2_Init_GUI_222.scd). You need to know the code and have a small training to do it quickly.**
 
 ***
 
