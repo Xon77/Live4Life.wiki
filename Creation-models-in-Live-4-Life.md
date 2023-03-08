@@ -1,4 +1,4 @@
-I could say about my tool the same as my former research director Robert Normandeau used to say about its spatialisation plugin SpatGRIS : “It is not a Swiss Army Knife, you cannot do everything with it.“
+I could say about my tool the same as my former research director Robert Normandeau used to say about its spatialisation plugin SpatGRIS : “This tool is not a Swiss Army Knife, you cannot do everything with it.“
 
 # Why improvisation ? : Improvising with chaos of life
 
