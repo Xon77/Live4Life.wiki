@@ -8,7 +8,7 @@ As James Yorke says in its chaos theory, we must be ready to change our plans at
 
 **Fixed compositions do not interest me no longer, since it does not integrate the risk of Life...**
 
-Recycling with the materials of other composers
+**Due to my loneliness, I symbolically ally myself with other composers, by re-exploiting and recycling their own compositions and sound materials, like a spatial DJ of modified electroacoustic samples. However, I do not belong to the electroacoustic community and not really considered by this community, since my creations are not new and come from past compositions.**
 
 **Quotations :**
 
