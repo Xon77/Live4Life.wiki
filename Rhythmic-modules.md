@@ -39,9 +39,9 @@ Addition of multiple sliders and popumenu to control Sc Grids and Euclidean vari
 
 - [**_14. EuWe_**] (args: proWeight [We], proBjor3 [H2]) : Euclidean algorithm with the probability to alternate with 1 depending on [We]. [H2] determines the duration of the Euclidean sequence.
 - [**_15. Eu2X_**] (args: proBjor3 [H2], proBjor4 [O2]) : Two Euclidean sequences alternating according to [Pxrand](https://depts.washington.edu/dxscdoc/Help/Classes/Pxrand.html). [H2] determines the hits and [O2] the offset of the second sequence.
-- [**_16. Eu2R_**] (args: proBjor3, proBjor4) : Euclidean double avec Pwhite (entre les 2 valeurs comprises)
-- [**_17. Eu2S_**] (args: proBjor3, proBjor4) : Euclidean double avec Pseq (entre les 2 valeurs comprises)
-- [**_18. Eu2W_**] (args: proWeight, proBjor3, proBjor4) : Euclidean double avec Weight sur le 1er Pwrand
+- [**_16. Eu2R_**] (args: proBjor3 [H2]) : Euclidean sequences, whose number of Hits are randomised according to [Pwhite](https://depts.washington.edu/dxscdoc/Help/Classes/Pwhite.html) between [Hit] and [H2]
+- [**_17. Eu2S_**] (args: proBjor3 [H2]) : A list of euclidean sequences with a number of hits between [Hit] and [H2] whose order is randomised according to [Pshuf](https://depts.washington.edu/dxscdoc/Help/Classes/Pshuf.html)
+- [**_18. Eu2W_**] (args: proWeight [We], proBjor3 [H2], proBjor4 [O2]) : Two euclidean sequences, where [We] determines the probability of the first euclidean sequence. H2] determines the hits and [O2] the offset of the second sequence. 
 
 **2. SC Grids variations** (visual feedback only when the slider playback is on MUL) :
 
