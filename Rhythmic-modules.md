@@ -1,6 +1,10 @@
 # Definition of the structure of the sequence of events
 
-**In the middle left of the sequence view, the window below allows to define the structure and rhythm of a sequence of events** (if you do not see it, click on the GEN(red)/RTM (blue) button at the top right of the view, to change the view between rhythmic and more general controls).
+**In the middle left of the sequence view, the window below allows to define the structure and rhythm of a sequence of events** (if you do not see it, click on the GEN(red)/RTM (blue) button at the top right of the view, to change the view between rhythmic and more general controls) : 
+
+1. **Choose within the popup menu the number of events and the variation between the events.** In the sequence below, the sequence has 16 events. Since the sum is exactly the same as the number of events, the onsets values are the same for all events. The more the sum is greater than the number of events, the more the onsets values between events will be different.
+2. Select the duration of the sequence (number of beats, according to the tempo of the control panel) with the slider in purple.
+3. Click on the _Init_ blue button to initialise according to the parameters above.
 
 <img width="600" alt="Capture d’écran, le 2023-03-07 à 12 19 09" src="https://user-images.githubusercontent.com/1010040/223501263-c8a91fdf-c401-4898-8eb0-64c9bc4fe703.png">
 
