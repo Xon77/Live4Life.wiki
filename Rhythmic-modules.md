@@ -43,9 +43,9 @@ Addition of multiple sliders and popumenu to control Sc Grids and Euclidean vari
 - [**_17. Eu2S_**] (args: proBjor3 [H2]) : A list of euclidean sequences with a number of hits between [Hit] and [H2] whose order is randomised according to [Pshuf](https://depts.washington.edu/dxscdoc/Help/Classes/Pshuf.html)
 - [**_18. Eu2W_**] (args: proWeight [We], proBjor3 [H2], proBjor4 [O2]) : Two euclidean sequences, where [We] determines the probability of the first euclidean sequence. H2] determines the hits and [O2] the offset of the second sequence. 
 
-**2. SC Grids variations** (visual feedback only when the slider playback is on MUL) :
+**2. SC Grids variations** (visual feedback only when the slider playback is on MUL. As in SC Grids algorithm, proBjor3 [Bi] determines the bias and the proDrumType must be chosen between Kick, hihat and snare.) :
 
-- [**_19. Grids_**] (args: proWeight [We], proBjor3 [H2]) : SC Grids with the probability to add notes (instead of silences) where the RangeView determines the range of the volume.
+- [**_19. Grids_**] (args: proWeight [We]) : SC Grids with the probability defined by [We] to add notes (instead of silences) where the vertical RangeView determines the range of the volume, which is randomised.
 - [**_20. Gri_D_**] (args: proWeight, proBjor3, proBjor4) : SC Grids taking into account the previous value and decreasing according to proBjor4 and the same probability as 19
 - [**_21. Gri_P_**] (args: proWeight, proBjor3, proBjor4) : SC Grids randomized by a % determined by proBjor3 and the same probability as 19 (use of proBias)
 - [**_22. Gri_R_**] (args: proWeight, proBjor3, proBjor4) : SC Grids randomized between 2 X and 2 Y and the same probability as 19 (no proBias since an additional slider would be necessary)
