@@ -48,7 +48,7 @@ Addition of multiple sliders and popumenu to control Sc Grids and Euclidean vari
 - [**_19. Grids_**] (args: proWeight [We]) : SC Grids with the probability defined by [We] to add notes (instead of silences) where the vertical RangeView determines the range of the volume, which is randomised.
 - [**_20. Gri_D_**] (args: proWeight, proBjor4 [Px]) : SC Grids taking into account the previous value and decreasing it according to the value of multiplication of [Px] and the same probability defined by [We] to add notes as in the previous algorithm 19. The best one to explore with the previous one.
 - [**_21. Gri_P_**] (args: proWeight [We], proBjor4 [Px]) : SC Grids randomised by a % determined by proBjor4 [Px] and the same probability defined by [We] to add notes as in the previous algorithm 19.
-- [**_22. Gri_R_**] (args: proWeight, proBjor3, proBjor4) : SC Grids randomized between [GX] and [GX2] and [GY] and [GY2] and the same probability defined by [We] to add notes as in the previous algorithm 19 (no proBias since an additional slider would be necessary).
+- [**_22. Gri_R_**] (args: proWeight [We], proBjor3 [GX2], proBjor4 [GY2]) : SC Grids randomized between [GX] and [GX2] and [GY] and [GY2] and the same probability defined by [We] to add notes as in the previous algorithm 19 (no proBias since an additional slider would be necessary, and a little bug in visualisation since [Bi] is replaced by [GX2]).
 - More SC Grids variations or hacked variations ... see https://goodtohear.co.uk/tools/grids-sequencer
 
 Also now possible to assign prepproU to other parameters like buffers and playback speeds
