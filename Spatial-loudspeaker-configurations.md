@@ -1,6 +1,32 @@
 # Spatial loudspeaker setups already implemented
 
+Spatial configuration in variable ~numChannelsConfig defined in initialisation file loading the tool ([`_0_Init_Live4Life.scd`](/L4L_Project/_0_Init_Live4Life.scd)) with Nb of outputs and spatial distribution : 
+* 2-Performance : Stereo Mix and effects
+* 2-MultiChannelSequencer : To get 8 seperated stereo tracks e.g. towards a sequencer
+* **4 : Clockwise Quad**
+* 5-Clock : Clockwise from Centre = 0
+* 5-Centre : Clockwise from Links (except Centre = 3)
+* 7 : Clockwise from Centre
+* 8-Centre : Clockwise from Centre
+* **8-PairClock : Clockwise from Links**
+* 8-PairPair : Pairwise Links / Right
+* 16-PairClock : Clockwise from Links
+* 16-Dome-8-6-2-Pair : Pairwise Links / Right
+* **16-Dome-8-6-2-Clock : Clockwise from Links (+ 2 Subs) - Dome Hexa Université de Montréal**
+* 16-Dome-8-6-2-Clock-CC : IDEM (+ 4 Subs)
+* 22-8+Dome-8-4-2-Pair : Hall Claude Champagne Université de Montréal with 8 additional speakers in the Hall
+* 16-UsineC-2Octo : 2 circles of 8 speakers + Subs
+* 24-UsineC-3Octo : 3 circles of 8 speakers + Subs
+* 32-Dome-12-10-8-2 : Clockwise from Links (+ 2 Subs) - Dome B-187 from Université de Montréal
+* **32-Dome-UQAM-11-11-9-1 : Clockwise from Links - - Dome Hexagram from UQAM**
+* 64-CentreClock : Test - Clockwise from Centre - not tested in real context
+* 96-CentreClock : Test - Clockwise from Centre - not tested in real context
+
+If you want to add or change a spatial configuration, change ~numChannelsConfig within the files [`_1_Init_BuffersSynths_130.scd`](/L4L_Project/_1_Init_BuffersSynths_130.scd) and [`_2_Init_GUI_222.scd`](/L4L_Project/_2_Init_GUI_222.scd). You need to know the code and have a small training to do it quickly.
+
 # Spatialisation algorithms available depending on spatial configurations
+
+
 
 Some spatialisation algorithms are only available for certain spatial configurations.
 
