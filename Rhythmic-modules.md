@@ -34,7 +34,9 @@ Zoom on a part of the rhythm section within the Sequence view:
 Addition of multiple sliders and popumenu to control Sc Grids and Euclidean variations : ~proBjorGridsX, ~proBjorGridsY, ~gridsDens, ~proBjor3, ~proGridsBias, ~proBjor4, ~proWeight, ~proDrumType
 
 **Addition of multiple algorithm variations (Euclidean & SC Grids) in the popup menu of the module PRO :**
+
 **1. Euclidean variations :**
+
 - [**_14. EuWe_**] (args: proWeight, proBjor3) : Euclidean Algorithm with the probability to alternate with 1 depending on proWeight - ~proBjor3 determines the duration of the Euclidean sequence.
 - [**_15. Eu2X_**] (args: proBjor3, proBjor4) : Euclidean double avec alternance Pxrand
 - [**_16. Eu2R_**] (args: proBjor3, proBjor4) : Euclidean double avec Pwhite (entre les 2 valeurs comprises)
