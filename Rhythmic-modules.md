@@ -31,21 +31,20 @@ Zoom on a part of the rhythm section within the Sequence view:
 
 # Recent additions to play with rhythm (To improve)
 
-Addition of multiple sliders and popumenu to control Sc Grids and Euclidean variations :
--> ~proBjorGridsX, ~proBjorGridsY, ~gridsDens, ~proBjor3, ~proGridsBias, ~proBjor4, ~proWeight, ~proDrumType
+Addition of multiple sliders and popumenu to control Sc Grids and Euclidean variations : ~proBjorGridsX, ~proBjorGridsY, ~gridsDens, ~proBjor3, ~proGridsBias, ~proBjor4, ~proWeight, ~proDrumType
 
 **Addition of multiple algorithm variations (Euclidean & SC Grids) in the popup menu of the module PRO :**
-1. Euclidean variations
-- [14. EuWe] (args: proWeight, proBjor3) : Euclidean Algorithm with the probability to alternate with 1 depending on proWeight - ~proBjor3 determines the duration of the Euclidean sequence.
-- [15. Eu2X] (args: proBjor3, proBjor4) : Euclidean double avec alternance Pxrand
-- [16. Eu2R] (args: proBjor3, proBjor4) : Euclidean double avec Pwhite (entre les 2 valeurs comprises)
-- [17. Eu2S] (args: proBjor3, proBjor4) : Euclidean double avec Pseq (entre les 2 valeurs comprises)
-- [18. Eu2W] (args: proWeight, proBjor3, proBjor4) : Euclidean double avec Weight sur le 1er Pwrand
-2. SC Grids variations
-- [19. Grids] (args: proWeight, proBjor3) : SC Grids with the probability to add notes (instead of silences) where the RangeView determines the range of the volume.
-- [20. Gri_D] (args: proWeight, proBjor3, proBjor4) : SC Grids taking into account the previous value and decreasing according to proBjor4 and the same probability as 19
-- [21. Gri_P] (args: proWeight, proBjor3, proBjor4) : SC Grids randomized by a % determined by proBjor3 and the same probability as 19 (use of proBias)
-- [22. Gri_R] (args: proWeight, proBjor3, proBjor4) : SC Grids randomized between 2 X and 2 Y and the same probability as 19 (no proBias since an additional slider would be necessary)
+**1. Euclidean variations :**
+- [**_14. EuWe_**] (args: proWeight, proBjor3) : Euclidean Algorithm with the probability to alternate with 1 depending on proWeight - ~proBjor3 determines the duration of the Euclidean sequence.
+- [**_15. Eu2X_**] (args: proBjor3, proBjor4) : Euclidean double avec alternance Pxrand
+- [**_16. Eu2R_**] (args: proBjor3, proBjor4) : Euclidean double avec Pwhite (entre les 2 valeurs comprises)
+- [**_17. Eu2S_**] (args: proBjor3, proBjor4) : Euclidean double avec Pseq (entre les 2 valeurs comprises)
+- [**_18. Eu2W_**] (args: proWeight, proBjor3, proBjor4) : Euclidean double avec Weight sur le 1er Pwrand
+**2. SC Grids variations :**
+- [**_19. Grids_**] (args: proWeight, proBjor3) : SC Grids with the probability to add notes (instead of silences) where the RangeView determines the range of the volume.
+- [**_20. Gri_D_**] (args: proWeight, proBjor3, proBjor4) : SC Grids taking into account the previous value and decreasing according to proBjor4 and the same probability as 19
+- [**_21. Gri_P_**] (args: proWeight, proBjor3, proBjor4) : SC Grids randomized by a % determined by proBjor3 and the same probability as 19 (use of proBias)
+- [**_22. Gri_R_**] (args: proWeight, proBjor3, proBjor4) : SC Grids randomized between 2 X and 2 Y and the same probability as 19 (no proBias since an additional slider would be necessary)
 - More SC Grids variations or hacked variations ... see https://goodtohear.co.uk/tools/grids-sequencer
 
 Also now possible to assign prepproU to other parameters like buffers and playback speeds
