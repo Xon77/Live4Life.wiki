@@ -8,6 +8,8 @@ As James Yorke says in its chaos theory, we must be ready to change our plans at
 
 **Fixed compositions do not interest me no longer, since it does not integrate the risk of Life...**
 
+Recycling with the materials of other composers
+
 **Quotations :**
 
 “You must have chaos within you to give birth to a dancing star.“ _Nietzsche_
