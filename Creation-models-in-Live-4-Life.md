@@ -23,6 +23,8 @@ As James Yorke says in its chaos theory, we must be ready to change our plans at
 * Playing with the association of two or more sequences to add complexity and confusion 
 * Playing with poly-rhythms and more chaotic rhythms
 
+This tool is not done to work on very precise and simple trajectories, but on spatial sensations and environments, which can be very chaotic and confusing.
+
 # How to rethink live sound editing and improvisation
 
 **Sound event and buffer folder manipulation**
