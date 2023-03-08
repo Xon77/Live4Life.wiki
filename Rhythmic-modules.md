@@ -1,6 +1,6 @@
 # Definition of the structure of the sequence of events
 
-**In the middle left of the sequence view, the window below allows to define the structure and rhythm of a sequence of events** (If you do not see it, click on the GEN(red)/RTM (blue) button to change the view between rhythmic and more general controls.).
+**In the middle left of the sequence view, the window below allows to define the structure and rhythm of a sequence of events** (if you do not see it, click on the GEN(red)/RTM (blue) button to change the view between rhythmic and more general controls).
 
 <img width="600" alt="Capture d’écran, le 2023-03-07 à 12 19 09" src="https://user-images.githubusercontent.com/1010040/223501263-c8a91fdf-c401-4898-8eb0-64c9bc4fe703.png">
 
