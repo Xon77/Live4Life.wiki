@@ -8,7 +8,7 @@ As James Yorke says in its chaos theory, we must be ready to change our plans at
 
 **Fixed compositions do not interest me no longer, since it does not integrate the risk of Life...**
 
-**Due to my loneliness, I symbolically ally myself with other composers (like Bernard Parmegiani and Francis Dhomont), by re-exploiting and recycling their own compositions and sound materials, like a spatial DJ of modified electroacoustic samples. However, I do not belong to the electroacoustic community and not really considered by this community, since my creations are not considered new and come from past compositions.**
+**Due to my loneliness, I symbolically ally myself with other composers (like Bernard Parmegiani and Francis Dhomont), by re-exploiting and recycling their own compositions and sound materials, like a spatial DJ of modified electroacoustic samples. However, I do not belong to the electroacoustic community and I am not really considered by this community, since my creations are not considered as new propositions and come from old, past compositions.**
 
 **Quotations :**
 
