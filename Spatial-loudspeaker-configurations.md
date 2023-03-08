@@ -26,10 +26,10 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 
 # Spatialisation algorithms available depending on spatial configurations
 
-Some spatialisation algorithms are only available for certain spatial configurations. For example :  
-* spatial algorithms based on** [VirtualMics.ar and RoundPan.ar from the quark wslib](https://github.com/supercollider-quarks/wslib/blob/master/wslib-classes/Main%20Features/Spatial/RoundPan.sc) are only available for a ring of loudspeakers.
+**Some spatialisation algorithms are only available for certain spatial configurations. For example :**  
+* spatial algorithms based on [VirtualMics.ar and RoundPan.ar from the quark wslib](https://github.com/supercollider-quarks/wslib/blob/master/wslib-classes/Main%20Features/Spatial/RoundPan.sc) are only available for a ring of loudspeakers.
 * Zones of loudspeakers is used when there are a large number of loudspeakers and been for now been implemented only for Dome Hexa at Université de Montréal.
-* In stereo, 2D trajectories are not available like in multi-speaker setup and trajectory types are only limited to three (static panning between links and right, one way or round-trip between links and right), as well as the panning algorithms (equal-power, delay-based and spectral).
+* **In stereo, 2D trajectories are not available like in multi-speaker setup and trajectory types are only limited to three (static panning between links and right, one way or round-trip between links and right), as well as the panning algorithms (equal-power, delay-based and spectral).**
 
 # Why do I now prefer quadraphony ?
 
