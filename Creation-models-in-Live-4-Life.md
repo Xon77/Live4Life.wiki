@@ -16,6 +16,11 @@ As James Yorke says in its chaos theory, we must be ready to change our plans at
 
 “People have often defended art on the grounds that life is chaos, and therefore we need art as an escape from life. I would like to have an art so confusing, complex and illogical that we return to life with great pleasure.“ _John Cage_
 
+How to make a movement alive, with or without technique ? How to preserve in the gesture, even though it has been studied and repeated for a long time, the same spontaneity as that of a cat ?
+For me it's a question of faith and a permanent belief in the surprise of the instant. _Merce Cunnigham_
+
+Personal question by analogy with Merce Cunnigham : How to make an instant really alive ?
+
 # Creation models in practice 
 
 **Performance improvisation notes :** 
