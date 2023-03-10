@@ -60,6 +60,8 @@ Si l'onglet est le Global :
 * `*$` : Changement vers la séquence +1 dans la liste de la piste de sélection des séquences
 * `alt + ^¨` : Changement vers la séquence précédente (précédemment appelée)
 * `alt + *$` : Changement vers la séquence suivante
+* `control + alt + ^¨` : Changement vers la séquence -1 dans la liste dans la liste de presets
+* `control + alt + *$` : Changement vers la séquence +1 dans la liste dans la liste de presets
 * `M` : Changement aléatoire de séquence du même type de famille de séquence que la séquence sélectionnée (définie pour chaque projet par ~tracksChooseSmallFamilyFunction)
 * `alt + M` : Changement aléatoire de séquence dans la liste de la piste de sélection des séquences (auparavant -> `shift + M` : Changement aléatoire du Preset dans la liste de preset, éventuellement dans un type de preset - mais sur l'autre piste A ou B avec Xfade)
 * `control + alt + M` : Changement aléatoire du Preset dans la liste de presets, éventuellement dans un type de preset (à retirer éventuellement en performance pour le concert)
