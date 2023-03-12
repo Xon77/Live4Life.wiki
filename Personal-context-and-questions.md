@@ -32,6 +32,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 “Moral value cannot be replaced by the value of intelligence and I would add : thank God!” _Albert Einstein_
 
+"I am not a man of reflection, I work on feelings and my feelings go out to the crippled, the tortured, the damned, the lost, not out of compassion but out of fraternity, because I am one of them, lost, lost , indecent, shabby, scared, cowardly, unjust, with brief flashes of kindness; badly affected and conscious of being so, this lucidity is of no help to me, instead of curing me it weighs me down. (I live in luxury because my pockets are full of dreams...)” _Charles Bukowski_
+
 “We only need morality for lack of love.” _André Comte Sponville_
 
 ”What is the absoluteness of principles worth if it is to the detriment of simple humanity, common sense, gentleness, compassion?" _André Comte Sponville_
