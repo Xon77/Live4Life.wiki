@@ -26,21 +26,6 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 
 ***
 
-# Spatialisation algorithms available depending on spatial configurations
-
-**Some spatialisation algorithms are only available for some spatial configurations. For example :**  
-* Spatial algorithms based on [VirtualMics.ar and RoundPan.ar from the quark wslib](https://github.com/supercollider-quarks/wslib/blob/master/wslib-classes/Main%20Features/Spatial/RoundPan.sc) are only available for the lower ring of loudspeakers.
-* Zones of loudspeakers is used when there are a large number of (at least 16) loudspeakers and have been implemented for now only for Dome Hexa at Université de Montréal.
-* **In stereo, 2D trajectories are not available like in multi-speaker setup and trajectory types are only limited to three (static panning between links and right, one way or round-trip between links and right), as well as the panning algorithms (equal-power, delay-based and spectral).**
-
-**Why spatial algorithms or strategies may need to be changed depending on spatial configurations and are not directly transferrable from one loudspeaker setup to another ?**
-
-As explained in the [section 2 of the previous page on objectives](https://github.com/Xon77/Live4Life/wiki/Objectives#2-mixing-object-based-and-channel-based-paradigms), sequences integrating channel-based or a multichannel effect system are different according to the number of loudspeakers available and cannot be reproduced in the same way on different loudspeaker configurations.
-
-To give another concrete example, circular trajectories with the algorithm [_C Eq Po_] or [_C VBAP_] have relatively the same spatial effect with a quadraphony. However, the difference between both algorithms can be really noticed when using spatial setups with a large number of loudspeakers, such as 32, since the algorithm [_C Eq Po_] will go through all the series of loudspeakers, which has the effect to accelerate the rotation depending on the number of loudspeakers.
-
-***
-
 # Why do I now prefer quadraphony ?
 
 **As I noticed during my studies, particularly after my doctorate and even during my post-doctorate, access to large-scale spatial configurations (greater than octophony) and to spatialised concerts is difficult and relatively rare, especially in the context of spatial improvisation, which requires some prior rehearsal time and sufficient preparation time in concert situation.** During my doctoral studies, the only times I had the opportunity to play with more than 8 speakers were during concerts in universities or during a concert in Akousma Festival at Usine C thanks to a system based on the [Dante](https://www.audinate.com) protocol. During the concerts at the JIM in 2019 or the ICMC conference in 2018, only 8 loudspeakers could be used during the spatialisation of performances, due to technical constraints related to live, while 16 loudspeakers were available.
