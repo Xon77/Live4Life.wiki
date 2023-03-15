@@ -4,6 +4,8 @@ L’ergonomie des raccourcis clavier serait à reconsidérer et à retravailler.
 
 Les raccourcis clavier supposent que le Caps Lock est activé.
 
+***
+
 ## 0. ShortCuts graphiques (modification de la vue des onglets et des modules) :
 
 Les 4 touches en haut à droite (comprenant le Backspace) :
@@ -21,6 +23,8 @@ Si l'onglet est la séquence :
 Si l'onglet est le Global :
 * `_-` : Switch entre pistes A / B global
 * `°)` : Switch entre les pistes A / B qui jouent ou non
+
+***
 
 ## 1. ShortCuts de contrôle des pistes :
 
@@ -66,6 +70,8 @@ Si l'onglet est le Global :
 * `alt + M` : Changement aléatoire de séquence dans la liste de la piste de sélection des séquences (auparavant -> `shift + M` : Changement aléatoire du Preset dans la liste de preset, éventuellement dans un type de preset - mais sur l'autre piste A ou B avec Xfade)
 * `control + alt + M` : Changement aléatoire du Preset dans la liste de presets, éventuellement dans un type de preset (à retirer éventuellement en performance pour le concert)
 
+***
+
 ## 2. ShortCuts de contrôle dans la séquence :
 
 ### 2.a. Changement de Dossiers Sonores (spécifique à la structure définie): 
@@ -86,6 +92,8 @@ Si l'onglet est le Global :
 * `Ctrl + G` : Activation ou non du mode Glissando
 * `Ctrl + L` : Activation ou non du mode Loop
 
+***
+
 ## 3. ShortCuts sur les bus de contrôle des paramètres:
 
 * `@#` -> Switch du temps de temps de Fade des bus de contrôle entre 0 et 30
@@ -94,6 +102,8 @@ Si l'onglet est le Global :
 * `control + shift` : Changement  du signe (-/+) pour les vitesses de lecture 
 * `F4 / F5 / F6` : Changement du temps de glissando des bus de vitesses de lecture (10 / 30 / 0)
 * `F7 / F8 / F9` : Choix du paramètre d’action des bus de contrôle (RAT / STR / CEN)
+
+***
 
 ## 4. ShortCuts en fonction des modes de jeux choisis (en fonction du bouton en haut à gauche de la fenêtre principale : KeyR / KeyN / KeyS) :
 
