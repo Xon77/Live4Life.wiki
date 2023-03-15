@@ -21,6 +21,8 @@ For me it's a question of faith and a permanent belief in the surprise of the in
 
 Personal question by analogy with Merce Cunnigham : How to make an instant really alive ?
 
+***
+
 # Creation models in practice 
 
 **Performance improvisation notes :** 
@@ -29,6 +31,8 @@ Personal question by analogy with Merce Cunnigham : How to make an instant reall
 * Playing with poly-rhythms and more chaotic rhythms
 
 **This tool is not done to work on very precise and simple trajectories, but on spatial sensations and environments, which can be very chaotic and confusing.**
+
+***
 
 # How to rethink live sound editing and improvisation
 
