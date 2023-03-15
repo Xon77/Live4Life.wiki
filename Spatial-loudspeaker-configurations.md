@@ -18,7 +18,7 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 * 16-UsineC-2Octo : 2 circles of 8 speakers + Subs
 * 24-UsineC-3Octo : 3 circles of 8 speakers + Subs
 * **32-Dome-12-10-8-2 : Clockwise from Links (+ 2 Subs) - Dome B-187 at Université de Montréal**
-* **32-Dome-UQAM-11-11-9-1 : Clockwise from Links - - Dome Hexagram at UQAM**
+* **32-Dome-UQAM-11-11-9-1 : Clockwise from Links - Dome Hexagram at UQAM**
 * 64-CentreClock : Test - Clockwise from Centre - not tested in real context
 * 96-CentreClock : Test - Clockwise from Centre - not tested in real context
 
