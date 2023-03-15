@@ -36,7 +36,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 
 **At the bottom left of the module above, there is a quick selection of main trajectory types and randomisation within models of trajectories within each type or groups, to quickly experiment different spatial possibilities :** 
 
-**1. Pointillistic placement with 2 loudspeakers** (Modules OUT L & OUT R selects respectively the output channel or loudspeaker for links and right.) :
+**1. Pointillistic placement with 2 loudspeakers** (Modules OUT L & OUT R select respectively the output channel or loudspeaker for links and right.) :
 * **[_2 Fix_]** (0 in SPA module n°12) -> Panning between 2 loudspeakers. Module PAN determines the pan position.
 * **[_2 Del_]** (1 in SPA module n°12)-> Delay between 2 loudspeakers. Module DEL determines the delay time of right channel, to get micro-temporal decorrelation.
 
