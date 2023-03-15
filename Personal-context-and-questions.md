@@ -6,6 +6,8 @@ Some may consider crafting a critique of capitalism by staging factory sounds. I
 
 So I currently no longer wish to “interact” with people who use and promote commercial software. These companies have enough customers and I want to support more people who share in open source. The material that we teach and the choices of creation environment that we show to others in our creations (if they are interested in it) are a way of doing “promotion”. And, I no longer want to hear exclusively about Ableton Live or Max MSP (at least as little as possible), although they are very good tools, and I am forced to use them afterwards (see below). This formatting and lack of diversity to the detriment of open source is in my opinion to be combated.
 
+***
+
 # Why did I stop all my relationships with the University of Montréal ?
 
 I would first like to thank my former research director, Robert Normandeau, who supported and helped me as best he could during my research at the University of Montréal.
@@ -43,6 +45,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 “In our time, it is no longer conceivable to “not deal with politics”. All problems are political problems, and politics itself is nothing but a collection of lies, red herrings, foolishness, hatred and schizophrenia.” _George Orwell_
 
 “The main enemy of truth is not lying, it is belief.” _Friedrich Nietzsche_
+
+***
 
 # Beginning of a critique on my closed principles, beliefs or commitments advocating for open source and its consequences and contradictions
 
@@ -91,6 +95,8 @@ Which formed nave and intersected and defoliated.
 I will invent for you the rose under the porch
 
 For lovers who have no other bed than their arms.“ _I will invent for you the rose_ by _Louis Aragon_
+
+***
 
 # Endless Questions
 
