@@ -2,6 +2,8 @@
 
 Certains algorithmes de spatialisation ne sont disponibles que pour certaines configurations spatiales.
 
+***
+
 # Pourquoi je privilégie dorénavant la quadriphonie ?
 
 Comme j'ai pu le remarquer durant mon parcours, particulièrement après mon doctorat et même durant mon postdoctorat, l’accès à des configuration spatiales d'envergure (supérieures à une octophonie) et à des concerts spatialisés est difficile d'accès et relativement rare, tout particulièrement dans le cadre de l'improvisation spatiale, qui demande un certain temps de répétition préalable en situation de concert. Lors de mes études doctorales, les seules fois où j’ai eu l’occasion de jouer avec plus de 8 haut-parleurs ont eu lieu lors de concerts dans les universités ou lors d'un concert durant le festival Akousma à l'Usine C grâce à un système basé sur le protocole [Dante](https://www.audinate.com). Lors des concerts aux JIM en 2019 ou de la conférence ICMC en 2018, seuls 8 haut-parleurs pouvaient être utilisés lors de la spatialisation de performances, du fait de contraintes techniques liées au live, alors que 16 haut-parleurs étaient disponibles.
