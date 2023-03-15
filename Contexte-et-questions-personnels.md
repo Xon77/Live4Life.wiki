@@ -8,6 +8,8 @@ Je ne souhaite donc actuellement plus « interagir » avec les gens qui utilisen
 Ces entreprises ont suffisamment de clients et je souhaite davantage soutenir des gens qui partagent dans l'open source.
 La matière que l'on enseigne et les choix d'environnement de création que l'on montre aux autres dans ses créations (s'ils s'y intéressent) sont une façon de faire de la « promotion ». Et, je n'ai plus envie d'entendre parler exclusivement de Ableton Live ou Max MSP (en tout cas le moins possible), bien que ce soient de très bons outils, et que je sois contraint à les utiliser par la suite (voire plus bas). Ce formatage et manque de diversité au détriment de l'open source est selon moi à combattre.
 
+***
+
 # Pourquoi ai je mis fin à mes relations avec l'Université de Montréal ?
 
 Je tiens tout d'abord à remercier mon ancien directeur de recherche, Robert Normandeau, qui m'a soutenu et aidé du mieux qu'il le pouvait durant ma recherche à l'Université de Montréal.
@@ -99,6 +101,8 @@ Qui formaient nef et se croisèrent et se défeuillent.
 J'inventerai pour toi la rose sous le porche 
 
 Des amants qui n'ont point d'autre lit que leurs bras. » _J'inventerai pour toi la rose_ de _Louis Aragon_
+
+***
 
 # Questions infinies
 
