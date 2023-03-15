@@ -28,6 +28,8 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
   * **[_T Vdis_]** -> VBAP Panning with distance perception (arguments : maxAmpRadius = 2, latencyComp = 0, delayUElev [according to Module DEL for elevation] = 0, spread [_VB W_] = 1)
   * **[_T Ambi_]** -> First Order Ambisonic Panning (arguments : trajBuf [according to trajectory defined in SPA module n°12], trajBufRatio = 1 [_Adap_, _Traj_, Slid], trajBufLoop = 0, delayUElev [according to Module DEL for elevation] = 0)
 
+***
+
 # Selection of main trajectory types in SPA module n°12
 
 <img width="300" alt="Capture d’écran, le 2023-03-07 à 02 45 23" src="https://user-images.githubusercontent.com/1010040/223357212-b2de2f6c-e35b-471a-b40f-c6e1ba64ca65.png">
