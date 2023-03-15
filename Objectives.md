@@ -4,7 +4,7 @@ Contrary to most tools with **input-based spatialisation** from a fixed number o
 
 1. In **continuous input-based spatialisation, you choose the position or trajectory of each continuous input** (like in most spatialisation plugins such as Ircam Spat). It tends to create more simple and clear spatialisation.
 
-2. In **finite event-based spatialisation, you choose (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as Live 4 Life or Sound Particles). **It tends to create more complex and confusing spatialisation.**
+2. In **finite event-based spatialisation, you choose (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as _Live 4 Life_ or Sound Particles). **It tends to create more complex and confusing spatialisation.**
 
 # **A way to mix different spatialisation concepts and paradigms**
 
