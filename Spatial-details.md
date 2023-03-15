@@ -55,6 +55,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 * **[_T SD_]** (from 16 to 17 in SPA module n°12) -> Trajectories depending on spectral centroid and intensity.
 * **[_Traj_]** (from 18 to X in SPA module n°12) -> Trajectories drawn in advance in the library.
 
+
 * **[_2 ALL_]** (from 0 to 5 in SPA module n°12) -> gathers all 2 : [_2 Fix_], [_2 Del_], [_2 Mob_].
 * **[_C ALL_]** (from 6 to 15 in SPA module n°12) -> gathers all C : [_C 1_], [_C M Reg_], [_C M Var_], [_C M_].
 * **[_2 C_]** (from 0 to 15 in SPA module n°12)-> gathers all 2 and C : [_2 ALL_] and [_C ALL_].
