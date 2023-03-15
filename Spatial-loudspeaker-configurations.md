@@ -35,7 +35,7 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 
 **Why spatial algorithms or strategies may need to be changed depending on spatial configurations and are not directly transferrable from one loudspeaker setup to another ?**
 
-
+As explained in the [section 2 of the objectives](https://github.com/Xon77/Live4Life/wiki/Objectives#2-mixing-object-based-and-channel-based-paradigms),
 
 ***
 
