@@ -68,7 +68,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 
 **Why spatial algorithms or strategies may need to be changed depending on spatial configurations and are not directly transferrable from one loudspeaker setup to another ?**
 
-As explained in the [section 2 of the page on objectives](https://github.com/Xon77/Live4Life/wiki/Objectives#2-mixing-object-based-and-channel-based-paradigms), sequences integrating channel-based approach or a multichannel effect system are different according to the number of loudspeakers available and cannot be reproduced in the same way on different loudspeaker configurations.
+As explained in the [section 2 of the page on objectives](https://github.com/Xon77/Live4Life/wiki/Objectives#2-mixing-object-based-and-channel-based-paradigms), sequences integrating a channel-based approach or a multichannel effect system are different according to the number of loudspeakers available and cannot be reproduced in the same way on different loudspeaker configurations.
 
 Also, by comparing a 4-loudspeaker setup with a 32-loudspeaker setup, I remark that I have the tendency to extend the duration of the sounds with the latter spatial setup, particularly when using a channel-based approach with a sound sent to a specific loudspeaker, since the spatial diffusion of loudspeakers is bigger and all the sounds are not stacked and squeezed in the same loudspeaker.
 
