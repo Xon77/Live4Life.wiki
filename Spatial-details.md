@@ -25,7 +25,7 @@ Except zones of loudspeakers, which are selected in the spatial trajectory modul
 
 **4. Trajectories selected within a library edited in advance with the 2D trajectory library editor** based on the [WFSCollider editor](https://github.com/GameOfLife/WFSCollider-Class-Library) (from 18 to X in SPA module n°12). **Trajectories can adapt automatically to the sound duration** [_Adap_], **take into account the edited trajectory time** [_Traj_], **or a specific trajectory playback speed** [_Slid_], by defining [_TrajRate_]. Changes in playback rate or scale of the trajectory can be changed in realtime (common arguments : pointScale [_VM Px_, _VB Px_ or _Amb Px_, depending on algorithm] = 1, trajBuf [according to trajectory defined in SPA module n°12], trajBufRatio = 1 [_Adap_, _Traj_, _Slid_], trajBufLoop = 0) : 
   * **[_T Virtu_]** -> 2D Panning based on delay and amplitude (arguments : dbRollOff = (-6), speakerRadius [_sp Rad_] = 0.3, orientation [_orient_] = 0.5)
-  * **[_T Vdis_]** -> VBAP Panning with distance perception (arguments : maxAmpRadius = 2, latencyComp = 0, delayUElev [according to Module DEL for elevation] = 0, spread [_VB W_] = 1). !warning **However, this algorithm, as well as [_S Vdis_] above, seem to have an issue in the sense that the path through the centre is not well rendered and there is a kind of quick jump in channel volume between one side and the other side of the centre.**
+  * **[_T Vdis_]** -> VBAP Panning with distance perception (arguments : maxAmpRadius = 2, latencyComp = 0, delayUElev [according to Module DEL for elevation] = 0, spread [_VB W_] = 1). :warning: **However, this algorithm, as well as [_S Vdis_] above, seem to have an issue in the sense that the path through the centre is not well rendered and there is a kind of quick jump in channel volume between one side and the other side of the centre.**
   * **[_T Ambi_]** -> First Order Ambisonic Panning (arguments : trajBuf [according to trajectory defined in SPA module n°12], trajBufRatio = 1 [_Adap_, _Traj_, _Slid_], trajBufLoop = 0, delayUElev [according to Module DEL for elevation] = 0)
 
 ***
@@ -38,7 +38,7 @@ Except zones of loudspeakers, which are selected in the spatial trajectory modul
 
 **1. Pointillistic placement with 2 loudspeakers** (Modules OUT L & OUT R select respectively the output channel or loudspeaker for links and right.) :
 * **[_2 Fix_]** (0 in SPA module n°12) -> Panning between 2 loudspeakers. Module PAN determines the pan position.
-* **[_2 Del_]** (1 in SPA module n°12)-> Delay between 2 loudspeakers. Module DEL determines the delay time of right channel, to get micro-temporal decorrelation.
+* **[_2 Del_]** (1 in SPA module n°12) -> Delay between 2 loudspeakers. Module DEL determines the delay time of right channel, to get micro-temporal decorrelation.
 
 **2. Trajectories with 2 loudspeakers** (In case of linear trajectories, modules OUT L & OUT R select respectively the loudspeaker where the sound event begins and ends. In case of round trip paths, module OUT L selects the loudspeaker where the sound event begins and ends & module OUT R the transitional point in the middle of the sound event. Modules OUT L & OUT R may be reversed.) :
 
