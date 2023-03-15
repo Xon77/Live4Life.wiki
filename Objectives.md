@@ -6,6 +6,8 @@ Contrary to most tools with **input-based spatialisation** from a fixed number o
 
 2. In **finite event-based spatialisation, you choose (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as _Live 4 Life_ or Sound Particles). **It tends to create more complex and confusing spatialisation.**
 
+***
+
 # **A way to mix different spatialisation concepts and paradigms**
 
 ## 1. Mixing slow textural and dynamic quick rhythmic spatialisation
@@ -20,6 +22,8 @@ The lack of direct, easily modifiable control of spatial parameters combined wit
 
 **Although spatial composition may involve to freeze or slow down other sound parameters, especially rhythmics, to put forward space perception, rhythmic spatialisation, focused on quick, dynamic and cyclic parameter sequences needs to be more investigated.** By combining or alternating it with spatial textures, we can reveal and create more complex polyrhythms that are easier to localize in space thanks to sharp attack transients [2]. 
 
+***
+
 ## 2. Mixing object-based and channel-based paradigms
 
 1. An **object-based paradigm (sound sent to a virtual 3D position)** involves that spatialisation can be easily reproduced to other different spatial configurations. The spatial algorithm tends to make forgive the presence of loudspeakers and be more CPU demanding, which has the effect of lowering the maximum number of spatialised events in real time.
@@ -27,6 +31,8 @@ The lack of direct, easily modifiable control of spatial parameters combined wit
 2. A **channel-based paradigm (sound or effect sent to a physical loudspeaker position)** involves that spatialisation cannot be reproduced in the exact same way on different loudspeaker configurations. The simple spatial algorithm tends to reinforce the presence of loudspeakers and have a low CPU usage, which has the effect of increasing the maximum number of spatialised events in real time.
 
 **Despite the tendency towards object-based paradigm for reasons of standardisation and reproduction in every space regardless of speaker setup, mixing channel- and object-based paradigms to be used on every sound event allows to take advantage of the strengths of channel approach. Sending a sound directly to a specific loudspeaker can have much more impact (and at least a different effect)** than sending it at the exact same coordinates of the loudspeaker through VBAP or ambisonics algorithm. However, it has also the effect that sequences integrating channel-based or a multichannel effect system are different according to the number of loudspeakers available and cannot be reproduced in the same way on different loudspeaker configurations.
+
+***
 
 ## 3. Mixing abstract and concrete spatialisation techniques
 
@@ -54,6 +60,8 @@ As I wrote in [an article for International Computer Music Conference in 2018](h
 **Some spatial techniques are at the border of this classification proposal and apply to both categories.** Whereas a few abstract techniques use sound analysis to determine spatial parameters, e.g when the playback rate of a trajectory is determined by the spectral centroid of a sound, some concrete strategies may use spatial figures to spatialise spectral particles. **It’s in the compositional interest not to seek spliting, but rather to exploit and gather the special features of each of those techniques** and set up a space of dynamic relationships that will reveal the different aspects and natures of several sounds, their development and links. Although the choregraphy of a single movement may deliver a metaphorical message, as Clozier said:
 
 **”The fact that a sound element is placed or inscribed in one place rather than another does not confer any value upon it. For each sound, it is its relationship with the others, its movement towards or away from them which creates musical expression”** [28]. 
+
+***
 
 # References
 
