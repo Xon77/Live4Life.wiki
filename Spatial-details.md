@@ -61,12 +61,12 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 
 # Spatialisation algorithms available depending on spatial configurations
 
-**Some spatialisation algorithms are only available for some spatial configurations. For example :**  
+**1. Some spatialisation algorithms are only available for some spatial configurations. For example :**  
 * Spatial algorithms based on [VirtualMics.ar and RoundPan.ar from the quark wslib](https://github.com/supercollider-quarks/wslib/blob/master/wslib-classes/Main%20Features/Spatial/RoundPan.sc) are only available for the lower ring of loudspeakers.
 * Zones of loudspeakers is used when there are a large number of (at least 16) loudspeakers and have been implemented for now only for Dome Hexa at Université de Montréal.
 * **In stereo, 2D trajectories are not available like in multi-speaker setup and trajectory types are only limited to three (static panning between links and right, one way or round-trip between links and right), as well as the panning algorithms (equal-power, delay-based and spectral).**
 
-**Why spatial algorithms or strategies may need to be changed depending on spatial configurations and are not directly transferrable from one loudspeaker setup to another ?**
+**2. Why spatial algorithms or strategies may need to be changed depending on spatial configurations and are not directly transferrable from one loudspeaker setup to another ?**
 
 As explained in the [section 2 of the page on objectives](https://github.com/Xon77/Live4Life/wiki/Objectives#2-mixing-object-based-and-channel-based-paradigms), sequences integrating a channel-based approach or a multichannel effect system are different according to the number of loudspeakers available and cannot be reproduced in the same way on different loudspeaker configurations.
 
