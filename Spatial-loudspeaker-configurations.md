@@ -24,6 +24,8 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 
 **If you want to add or change a spatial configuration, change ~numChannelsConfig within the files [`_1_Init_BuffersSynths_130.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_1_Init_BuffersSynths_130.scd) and [`_2_Init_GUI_222.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_2_Init_GUI_222.scd). You need to know the code and have a small training to do it quickly.**
 
+Loudspeaker attribution order
+
 ***
 
 # Why do I now prefer quadraphony ?
