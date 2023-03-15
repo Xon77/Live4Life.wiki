@@ -3,7 +3,7 @@
 Spatial configurations are defined in variable ~numChannelsConfig within initialisation the file loading the tool ([`_0_Init_Live4Life.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Live4Life.scd)) with the number of outputs and spatial distribution : 
 * 2-Performance : Stereo Mix and effects
 * 2-MultiChannelSequencer : To get 8 seperated stereo tracks e.g. towards a sequencer
-* **4 : Clockwise Quad**
+* **4 : Clockwise Quad from Front Links**
 * 5-Clock : Clockwise from Centre = 0
 * 5-Centre : Clockwise from Links (except Centre = 3)
 * 7 : Clockwise from Centre
