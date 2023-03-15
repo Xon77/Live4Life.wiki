@@ -41,8 +41,10 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
 * **[_2 Del_]** (1 in SPA module n°12)-> Delay between 2 loudspeakers. Module DEL determines the delay time of right channel, to get micro-temporal decorrelation.
 
 **2. Trajectories with 2 loudspeakers** 
-(* In case of linear trajectories, modules OUT L & OUT R selects respectively the loudspeaker where the sound event begins and ends. 
-* In case of round trip paths, module OUT L selects the loudspeaker where the sound event begins and ends & module OUT R the transitional point in the middle of the sound event. Modules OUT L & OUT R may be reversed.) :
+(
+* In case of linear trajectories, modules OUT L & OUT R selects respectively the loudspeaker where the sound event begins and ends. 
+* In case of round trip paths, module OUT L selects the loudspeaker where the sound event begins and ends & module OUT R the transitional point in the middle of the sound event. Modules OUT L & OUT R may be reversed.
+) :
 
 * **[_2 Mob_]** (from 2 to 5 in SPA module n°12) -> Linear trajectories or round trip path between 2 loudspeakers.
 
