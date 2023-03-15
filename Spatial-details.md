@@ -13,7 +13,7 @@ Except zones, which are selected on the spatial trajectory module, **at the top 
   * **[_C Eq Po_]** -> Equal-power panning (arguments : circWidth [_Cir W_] = 2). The algorithm is based on [PanAz.ar](https://depts.washington.edu/dxscdoc/Help/Classes/PanAz.html).
   * **[_C Vbap_]** -> VBAP Panning (arguments : spread [_VB W_] = 0.2). The algorithm is based on [VBAP.ar](https://depts.washington.edu/dxscdoc/Help/Classes/VBAP.html).
 
-(For circular trajectories (14 and 15 in SPA module n°12) whose speed is determined by spectral centoid, the red range slider in the middle at the right of [_C SP_] determines the minimum and maximum speed. And the algorithm is based on [PanAz.ar](https://depts.washington.edu/dxscdoc/Help/Classes/PanAz.html))
+(For circular trajectories (14 and 15 in SPA module n°12) whose speed is determined by spectral centoid, the red range slider in the middle at the right of [_C SP_] determines the minimum and maximum speed. And the algorithm is based on [PanAz.ar](https://depts.washington.edu/dxscdoc/Help/Classes/PanAz.html).)
 
 **When the sound is stereo for circular and 2D movements, trajectories are mirrored for the second channel, correlating movements for creating a larger image.**
  
