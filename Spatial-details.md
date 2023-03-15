@@ -2,7 +2,7 @@
 
 # The spatialisation algorithms and arguments applied to each sound event in SPA module n°13
 
-Except zones, which are selected on the spatial trajectory module, **at the top left of the module above, different spatialisation algorithms are available for each of the 4 main types of trajectories :** 
+Except zones of loudspeakers, which are selected in the spatial trajectory module (SPA module n°12), **different spatialisation algorithms are available for each of the 4 main types of trajectories, at the top left of the module above :** 
 
 **1. Position** (0 and 1) or **trajectory** (from 2 to 5 in SPA module n°12) **between 2 loudspeakers** :
   * **[_2 Eq Po_]** -> Equal-power panning. If the buffer is mono, the algorithm is based on [Pan2.ar](http://doc.sccode.org/Classes/Pan2.html). If the buffer is stereo, the algorithm is based on [Balance2.ar](https://doc.sccode.org/Classes/Balance2.html).
