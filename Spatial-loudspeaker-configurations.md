@@ -37,6 +37,8 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 
 As explained in the [section 2 of the previous page on objectives](https://github.com/Xon77/Live4Life/wiki/Objectives#2-mixing-object-based-and-channel-based-paradigms), sequences integrating channel-based or a multichannel effect system are different according to the number of loudspeakers available and cannot be reproduced in the same way on different loudspeaker configurations.
 
+To give another concrete example, circular trajectories with the algorithm [_C Eq Po_] or [_C VBAP_] have relatively the same spatial effect with a quadraphony. However, the difference between both algorithms can be really noticed when using spatial setups with a large number of loudspeakers, such as 32, since the algorithm [_C Eq Po_] will go through all the series of loudspeakers, which has the effect to accelerate the rotation depending on the number of loudspeakers.
+
 ***
 
 # Why do I now prefer quadraphony ?
