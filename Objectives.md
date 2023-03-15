@@ -18,7 +18,7 @@ The lack of direct, easily modifiable control of spatial parameters combined wit
 
 ”The simultaneous movements - in 8 layers - of the electronic music of Invasion - Explosion with Farewell demonstrate how - through Octophony - a new dimension of musical space-composition has opened. In order to be able to hear such movements - especially simultaneously - **the musical rhythm has to be drastically slowed down; the pitch changes must take place less often and only in smaller steps or with glissandi, so they can be followed**; the composition of dynamics serves the audibility of the individual layers - i.e. dependent on the timbres of the layers and the speed of their movements; the timbre composition primarily serves the elucidation of these movements” [1].
 
-**Although spatial composition may involve to freeze or slow down other sound parameters, especially rhythmics, to put forward space perception, rhythmic spatialization, focused on quick, dynamic and cyclic parameter sequences needs to be more investigated.** By combining or alternating it with spatial textures, we can reveal and create more complex polyrhythms that are easier to localize in space thanks to sharp attack transients [2]. 
+**Although spatial composition may involve to freeze or slow down other sound parameters, especially rhythmics, to put forward space perception, rhythmic spatialisation, focused on quick, dynamic and cyclic parameter sequences needs to be more investigated.** By combining or alternating it with spatial textures, we can reveal and create more complex polyrhythms that are easier to localize in space thanks to sharp attack transients [2]. 
 
 ## 2. Mixing object-based and channel-based paradigms
 
