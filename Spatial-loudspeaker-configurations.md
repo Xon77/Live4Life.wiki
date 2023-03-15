@@ -8,17 +8,17 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 * 5-Centre : Clockwise from Links (except Centre = 3)
 * 7 : Clockwise from Centre
 * 8-Centre : Clockwise from Centre
-* **8-PairClock : Clockwise from Links**
+* **8-PairClock : Clockwise from Front Links**
 * 8-PairPair : Pairwise Links / Right
 * 16-PairClock : Clockwise from Links
 * 16-Dome-8-6-2-Pair : Pairwise Links / Right
-* **16-Dome-8-6-2-Clock : Clockwise from Links (+ 2 Subs) - Dome Hexa at Université de Montréal**
+* **16-Dome-8-6-2-Clock : Clockwise from Front Links (+ 2 Subs) - Dome Hexa at Université de Montréal**
 * 16-Dome-8-6-2-Clock-CC : IDEM (+ 4 Subs)
 * 22-8+Dome-8-4-2-Pair : Hall Claude at Champagne Université de Montréal with 8 additional speakers in the Hall
 * 16-UsineC-2Octo : 2 circles of 8 speakers + Subs
 * 24-UsineC-3Octo : 3 circles of 8 speakers + Subs
-* **32-Dome-12-10-8-2 : Clockwise from Links (+ 2 Subs) - Dome B-187 at Université de Montréal**
-* **32-Dome-UQAM-11-11-9-1 : Clockwise from Links - Dome Hexagram at UQAM**
+* **32-Dome-12-10-8-2 : Clockwise from Front Links (+ 2 Subs) - Dome B-187 at Université de Montréal**
+* **32-Dome-UQAM-11-11-9-1 : Clockwise from Front Links - Dome Hexagram at UQAM**
 * 64-CentreClock : Test - Clockwise from Centre - not tested in real context
 * 96-CentreClock : Test - Clockwise from Centre - not tested in real context
 
