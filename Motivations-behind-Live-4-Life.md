@@ -18,7 +18,7 @@ The project _Live 4 Life_, which is a form of resistance to this imposed world, 
 
 **Not wishing to adapt my ideas to a commercial product, I chose in 2011 to develop my own spatialised sound performance tool on the open source SuperCollider platform, with the ultimate goal of going beyond the simple sharing of listening or looking**. Indeed, the ultimate objective was to tend towards a liberalisation of modes of creations, focusing more on doing it together **outside the market** and the sharing of creative practices open to all, **by giving all the code developed over the years, like many artists who distribute their codes in open source**, such as [Fredrik Olofsson](https://www.fredrikolofsson.com/code) or CHDH with [egregore](https://chdh.net/egregore_source.php) or [vivarium projects](https://sourceforge.net/projects/chdh-vivarium).
 
-**So, I have nothing more to say about people or artists who adapt to the commercial world or tools and don't create their own open source worlds to be able to share it and give an example against this commercial world.**
+**So, I have nothing more to say about people or artists who adapt to the commercial world or tools and don't create their own open source worlds to be able to share it and try to give a free, personal example against this commercial world.**
 
 ***
 
