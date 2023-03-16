@@ -20,7 +20,7 @@ The project _Live 4 Life_, which is a form of resistance to this imposed world, 
 
 **To be able to share towards the whole world, I also focus on code and its immateriality thanks to a generic computer.** If I had focused on specific tools and machines or specific material modular systems, I would not have been able to share it easily with others, since they would have a specific machine or brand.
 
-**So, I have nothing more to say about people or artists who adapt to the commercial world or tools and don't create their own open source worlds to be able to share it and try to give a free, personal example against this commercial world.** I only have full admiration towards people that can propose and offer me a new free vision of this world.
+**So, I have nothing more to say about people or artists who adapt to the commercial world or tools and don't create their own open source worlds to be able to share it and try to give a free, personal example against this commercial world. I only have full admiration towards people that can propose and offer me a new free vision of this world.**
 
 ***
 
