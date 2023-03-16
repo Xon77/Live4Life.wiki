@@ -2,7 +2,7 @@
 
 <h1>1. Composing sequences of parameters with the Sequence View</h1> 
 
-The Sequence tab constitutes the main view of the tool for composing patterns or series of values from 17 modules or parameters. In fact, there are 23 modules, if we consider those in brackets of table 2.II, which are visible by transparency and can be interchanged with the module behind, such as modules n°16 or 17.
+The Sequence tab constitutes the main view of the tool for composing patterns or series of values from 17 modules or parameters. In fact, there are 23 modules, if we consider those in brackets of table 2.II, which are visible by transparency and can be interchanged with the module behind, such as modules n°9, n°10, n°11 or n°16 and n°17.
 
 **The Sequence View determines patterns or algorithms for each parameter of the 4 main sections:**
 * **Time** (4 modules)
