@@ -11,7 +11,9 @@ The correspondence of the modules for each parameter is summarized and detailed 
 * **Time** (4 modules)
 * **Spectrum** (11 modules)
 * **Space** (5 modules)
-* **FX** (2 modules)
+* **FX sends** (2 modules)
+
+The modules can control either the same parameter for any sound event, such as rhythm, amplitude or duration, or different parameters depending on the type of synthesis (module n°4) or on the spatial trajectory and the rendering algorithm (modules n°12 and n°13). For example, modules n°16 can determine either the speaker channel if spatial module n°12 is selected to pan between two speakers, or the rotation speed if the motion chosen in module n°12 is circular.
 
 <img width="540" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214437305-17e8d2e9-5303-4f62-add6-393ba855f389.jpg"> <img width="340" alt="SpaModules" src="https://user-images.githubusercontent.com/1010040/214525513-a746171d-f912-4b77-999f-aaa83bd83d56.jpg">
 
