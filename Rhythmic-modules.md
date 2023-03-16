@@ -1,4 +1,4 @@
-# Definition of the structure of the sequence of events
+# 1. Definition of the structure of the sequence of events
 
 **In the middle left of the sequence view, the window below allows to define the structure and rhythm of a sequence of events** (if you do not see it, click on the GEN(red)/RTM (blue) button at the top right of the view, to change the view between rhythmic and more general controls) : 
 
@@ -10,7 +10,7 @@
 
 ***
 
-# Time and density control
+# 2. Time and density control
 
 **The tool allows to write rhythmic notation of each sound event within a sequence very accurately :**
 * **either in proportion through the method convertRhythm** (see section 0),
@@ -35,7 +35,7 @@ Zoom on a part of the rhythm section within the Sequence view:
 
 ***
 
-# Recent additions to play with rhythm (To improve)
+# 3. Recent additions to play with rhythm (To improve)
 
 Addition of multiple sliders and popumenu to control Sc Grids and Euclidean variations : ~proBjorGridsX, ~proBjorGridsY, ~gridsDens, ~proBjor3, ~proGridsBias, ~proBjor4, ~proWeight, ~proDrumType
 
