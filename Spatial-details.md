@@ -1,6 +1,6 @@
 <img width="600" align="center" alt="Spatialization algorithms and arguments" src="https://user-images.githubusercontent.com/1010040/223339638-1fa32492-042e-4196-b346-52fde61493f2.png"> ...
 
-# The spatialisation algorithms and arguments applied to each sound event in SPA module n°13
+# 1. The spatialisation algorithms and arguments applied to each sound event in SPA module n°13
 
 Except zones of loudspeakers, which are selected in the spatial trajectory module (SPA module n°12), **different spatialisation algorithms are available for each of the 4 main types of trajectories, at the top left of the module above :** 
 
@@ -30,7 +30,7 @@ Except zones of loudspeakers, which are selected in the spatial trajectory modul
 
 ***
 
-# Selection of main trajectory types in SPA module n°12
+# 2. Selection of main trajectory types in SPA module n°12
 
 <img width="300" alt="Capture d’écran, le 2023-03-07 à 02 45 23" src="https://user-images.githubusercontent.com/1010040/223357212-b2de2f6c-e35b-471a-b40f-c6e1ba64ca65.png">
 
@@ -62,7 +62,7 @@ Except zones of loudspeakers, which are selected in the spatial trajectory modul
 
 ***
 
-# Spatialisation algorithms available depending on spatial configurations
+# 3. Spatialisation algorithms available depending on spatial configurations
 
 **1. Some spatialisation algorithms are only available for some spatial configurations. For example :**  
 * Spatial algorithms based on [VirtualMics.ar and RoundPan.ar from the quark wslib](https://github.com/supercollider-quarks/wslib/blob/master/wslib-classes/Main%20Features/Spatial/RoundPan.sc) are only available for the lower ring of loudspeakers.
