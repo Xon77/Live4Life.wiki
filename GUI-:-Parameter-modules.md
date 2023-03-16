@@ -5,6 +5,7 @@
 **The Sequence tab constitutes the main view of the tool for composing patterns or series of values from** 17 modules or parameters. In fact, there are **23 modules**, if we consider those in brackets of detailed correspondance table below, which are visible by transparency and can be interchanged with the module behind, such as modules n°9, 10, 11 or 16 and 17.
 
 **Parameter sequences are like parameter envelopes or automation curves in a track or channel and for a specific number of events.**
+The correspondence of the modules for each parameter is summarized and detailed in tables below.
 
 **The Sequence View determines patterns or algorithms for each parameter of the 4 main sections:**
 * **Time** (4 modules)
