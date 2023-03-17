@@ -36,9 +36,9 @@ Similar to the control units of the patches from [ag.granular.suite](https://cyc
 **As Hagan (2008) points out, controlling sound spatialisation also requires setting up sound organisation methods, which will control micro-events algorithmically, in order to be able to focus on the macro-structure.** Thus, each sequence has parameter modules (not only for space, but for all other parameters) with different stochastic algorithms, more or less random (as can be seen in 8 of figure 2.4). This frees the composer from the constraint of having to modify a multitude of parameters simultaneously. **Each module controlling a specific parameter for each sound in the sequence can therefore not only loop a selection of data forwards, backwards or back and forth, but can also be controlled via several algorithms or pattern generators :**
 
 1. a random selection among the values of the sequence with or without successive repetition,
-2. a mixture of the order of the values of the sequence,
+2. a shuffle of the order of the values of the sequence,
 3. a random walk in the sequence of values,
-4. a random, exponential, Gaussian, Brownian or geometric Brownian generator between two values,
+4. a random, exponential, Gaussian, Brownian or geometric Brownian generator between the two values of the range slider ,
 5. specific algorithms with a feedback mechanism (i.e. whose previous state is the basis for calculating the next state), in particular the Lehmer congruent generator (LLCF: Lehmer's Linear Congruence Formula) (Battey, 2004), which can be expressed by the following formula: xt +1 = (xt a + b) modulo m,
 6. the use of the values of another parameter, to perceptually associate two parameters together.
 
