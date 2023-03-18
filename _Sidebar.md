@@ -11,6 +11,7 @@
     * [Spatial modules](https://github.com/Xon77/Live4Life/wiki/Spatial-modules)
       * [Spatial details](https://github.com/Xon77/Live4Life/wiki/Spatial-details)
   * [FX View](https://github.com/Xon77/Live4Life/wiki/FX-View)
+  * [Global View](https://github.com/Xon77/Live4Life/wiki/Global-View)
 * [Audiovisual extension](https://github.com/Xon77/Live4Life/wiki/Audiovisual-extension)
   * [Graphical representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)
 * [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
