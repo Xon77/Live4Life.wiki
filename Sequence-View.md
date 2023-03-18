@@ -1,8 +1,8 @@
 **Sequences of parameters allow to create sequences of spatialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different effect parameters on each loudspeaker.**
 
-<h1>1. Composing sequences of parameters with the Sequence View</h1> 
+<h1>Composing sequences of parameters with the Sequence View</h1> 
 
-## A. Module correspondence
+## 1. Module correspondence
 
 **The Sequence tab constitutes the main view of the tool for composing patterns or series of values from** 17 modules or parameters. In fact, there are **23 modules**, if we consider those in brackets of detailed correspondance table below, which are visible by transparency and can be interchanged with the module behind, such as modules n°9, 10, 11 or 16 and 17.
 
@@ -29,7 +29,7 @@ The correspondence of the modules for each parameter is summarized and detailed 
 
 ![ParO3](https://user-images.githubusercontent.com/1010040/214437395-1a049ef5-5872-4147-9912-1ad324c3d064.jpg)
 
-## B. Module details
+## 2. Module details
 
 Similar to the control units of the patches from [ag.granular.suite](https://cycling74.com/tools/ag-granular-suite), **each module allows writing a pattern for a parameter, drawing inside a multislider or selecting, scaling and multiplying a range of values, via different cursors or rangesliders.** Although the modules are partly inspired by the control units of ag.granular.suite, the concept is extended to all types of parameters, such as trigger times or onsets between events or types of spatialisation. This suite is available online on [Github](https://github.com/adrian-gierakowski/ag.granular.suite) in the form of Max / MSP patches, but is unfortunately no longer maintained due to its dependence on libraries such as FTM or Jamoma (latest supported version: Max 6.1)
 
