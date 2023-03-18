@@ -10,7 +10,7 @@
     * [Rhythmic modules](https://github.com/Xon77/Live4Life/wiki/Rhythmic-modules) 
     * [Spatial modules](https://github.com/Xon77/Live4Life/wiki/Spatial-modules)
       * [Spatial details](https://github.com/Xon77/Live4Life/wiki/Spatial-details)
-  * [FX View](https://github.com/Xon77/Live4Life/wiki/FX-View)
+  * [FX Views](https://github.com/Xon77/Live4Life/wiki/FX-Views)
   * [Global View](https://github.com/Xon77/Live4Life/wiki/Global-View)
 * [Audiovisual extension](https://github.com/Xon77/Live4Life/wiki/Audiovisual-extension)
   * [Graphical representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)
