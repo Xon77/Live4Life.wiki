@@ -1,5 +1,5 @@
 The _Live 4 Life_ spatial performance tool does not use the classic timeline concept to write events in time, being done horizontally along a time axis. However, it uses certain notions of traditional sequencers, in particular those of tracks, containing and triggering Sequences of events.  Here, the concept of a track does not have the same meaning as in traditional sequencers since multiple sound events within a  sequence can be layered at the same time. We can thus consider these tracks as containers of sequences, which themselves are containers of events.
 
 Several windows are available, mainly :  
-1. the **Sequence View** to edit sequences of sound events,
-2. the **Global View** to organise, select and play the sequences within tracks.
+**1. the Sequence View to edit sequences of sound events,
+2. the Global View** to organise, select and play the sequences within tracks.
