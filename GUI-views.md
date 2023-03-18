@@ -7,4 +7,4 @@ Several windows are available, mainly :
 
 The program has the following data structure :
 
-**Synthesis Parameters ⇒ Sound Events ⇒ Event Sequences ⇒ Tracks**.
+* **Synthesis Parameters ⇒ Sound Events ⇒ Event Sequences ⇒ Tracks**.
