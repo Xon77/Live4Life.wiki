@@ -3,3 +3,6 @@ The _Live 4 Life_ spatial performance tool does not use the classic timeline con
 Several windows are available, mainly :  
 1. the **Sequence View** to edit sequences of sound events,
 2. the **Global View** to organise, select and play the sequences within tracks.
+
+The program has the following data structure:
+**Synthesis Parameters ⇒ Sound Events ⇒ Event Sequences ⇒ Tracks**.
