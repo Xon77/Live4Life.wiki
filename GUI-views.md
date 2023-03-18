@@ -5,4 +5,5 @@ Several windows are available, mainly :
 2. the **Global View** to organise, select and play the sequences within tracks.
 
 The program has the following data structure:
+
 **Synthesis Parameters ⇒ Sound Events ⇒ Event Sequences ⇒ Tracks**.
