@@ -2,6 +2,8 @@
 
 **Sequences of parameters allow to create sequences of spatialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different effect parameters on each loudspeaker.**
 
+In the Sequence View, several modules organise series of values or the algorithms for each parameter of the selected synthesis.
+
 ## 1. Module correspondence
 
 **The Sequence tab constitutes the main view of the tool for composing patterns or series of values from** 17 modules or parameters. In fact, there are **23 modules**, if we consider those in brackets of detailed correspondance table below, which are visible by transparency and can be interchanged with the module behind, such as modules n°9, 10, 11 or 16 and 17.
