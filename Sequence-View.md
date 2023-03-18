@@ -31,6 +31,8 @@ The correspondence of the modules for each parameter is summarized and detailed 
 
 ![ParO3](https://user-images.githubusercontent.com/1010040/214437395-1a049ef5-5872-4147-9912-1ad324c3d064.jpg)
 
+***
+
 ## 2. Module details
 
 Similar to the control units of the patches from [ag.granular.suite](https://cycling74.com/tools/ag-granular-suite), **each module allows writing a pattern for a parameter, drawing inside a multislider or selecting, scaling and multiplying a range of values, via different cursors or rangesliders.** Although the modules are partly inspired by the control units of ag.granular.suite, the concept is extended to all types of parameters, such as trigger times or onsets between events or types of spatialisation. This suite is available online on [Github](https://github.com/adrian-gierakowski/ag.granular.suite) in the form of Max / MSP patches, but is unfortunately no longer maintained due to its dependence on libraries such as FTM or Jamoma (latest supported version: Max 6.1)
