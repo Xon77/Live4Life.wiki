@@ -1,8 +1,8 @@
 <h1>Composing sequences of parameters with the Sequence View</h1> 
 
-**Sequences of parameters allow to create sequences of spatialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different effect parameters on each loudspeaker.**
-
 **In the Sequence View, several modules organise series of values or the algorithms for each parameter of the selected synthesis. During the composition process, fixed or more or less random patterns can be saved as a sequence preset.**
+
+**Sequences of parameters allow to create sequences of spatialised sound events or choruses (copies or echoes of the same event with micro-delays or spectral/spatial variations) that can meet a multichannel effect system with different effect parameters on each loudspeaker.**
 
 ## 1. Module correspondence
 
