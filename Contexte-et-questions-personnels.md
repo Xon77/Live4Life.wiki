@@ -116,7 +116,8 @@ Tentative de réponse momentanée : Si la personne est toujours en vie, un coeur
 Si elle n'est plus en vie ou quoiqu'il en soit, d'autres mots ne sauraient le guérir selon moi, bien que certains considèrent qu'il y ait certaines visions de la nature qui peuvent le guérir de toutes les douleurs. Une guérison partielle ne pourrait venir que de la foi dans la vie et dans ce monde, bien qu'ils soient à la fois beaux et horribles, en donnant le plus d'amour possible... Je m'y efforce, mais n'ai pas encore vraiment réussi...
 
 2. **« Pourquoi as tu arrêter d’aimer la vie ? »**
-Réponse de l’acteur Michael Caine dans le film _« Mr Morgan's Last love »_
+
+Réponse de l’acteur Michael Caine dans le film _« Mr Morgan's Last love »_ : 
 **« On n’aime pas la vie elle-même. On aime des lieux, des animaux, des gens, des souvenirs, la littérature, la musique. Et parfois, on rencontre une personne qui a besoin de tout l’amour qu’on a à offrir. »**
 
 Tentative de réponse momentanée : Sans cette dernière partie, un véritable amour avec une personne, la vie n'a pas vraiment de sens pour moi. Et, plus le temps passe sans cette rencontre, plus on s'essouffle. Seules les personnes seules depuis des temps immémoriaux peuvent comprendre cela.
