@@ -110,4 +110,4 @@ Attempted momentary response : If the person is still alive, a heart could somet
 
 **Well, you don’t love life itself. You love places, animal, people, memories, food, literature, music. And sometimes, you meet someone who requires all the love you have to give.“**
 
-Attempted momentary response : Without this last part, a real love with a person, life has no real meaning to me. And, the more the time goes by without this meeting, the more you get out of breath. Only people who have been alone since time immemorial can understand that.
+Attempted momentary response : Without this last part, a real love with a person, life has no real meaning to me. And, the more the time goes by without this meeting, the more you get out of breath. Only people who have been alone since time immemorial without a real family can understand that.
