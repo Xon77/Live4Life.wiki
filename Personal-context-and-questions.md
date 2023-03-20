@@ -98,7 +98,7 @@ For lovers who have no other bed than their arms.“ _I will invent for you the 
 
 ***
 
-# Endless Questions
+# Endless questions
 
 1. From the film Val Kilmer - A life between "Top Gun" and "The Doors", where Val Kilmer plays and takes up the words of Mark Twain : **“How do you heal a broken heart ? What are the words that heal a broken heart ? I know it's not the most important question in the world, but it's the chain and chain around my memory tonight.“**
 
