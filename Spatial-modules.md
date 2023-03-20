@@ -37,6 +37,8 @@ Although there is a visualization of the loudspeaker levels for each of both ser
 
 ![Spa32](https://user-images.githubusercontent.com/1010040/214437847-ac4c74ea-afb4-4535-a407-a69d247d175c.jpg)
 
+Diagram of the different zones within the framework of a spatial configuration of 32 loudspeakers, based on a representation of room B-187 at UdeM, numbered from 0 to 31. The black and red represent respectively the left and right channel.
+
 ***
 
 # References
