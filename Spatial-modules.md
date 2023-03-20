@@ -23,6 +23,8 @@ The modules also include concrete spatialisation techniques, which make it possi
 
 Several types of (de-)correlations (micro-temporal, spectral and spatial) are available. For example, spatialised sounds with a 2D trajectory can be reflected on the horizontal axis, so as to correlate movement, with a slight variation in playback speed to slightly decorrelate the spectrum, which has the effect of creating a larger spatial picture. Or, the sounds in the sequence can be copied multiple times and varied with spatiotemporal differences and playback speed variations, to create spatialised choruses of the same sound with different algorithms and spatial parameters.
 
+Although there is a visualization of the loudspeaker levels for each of both servers (see 0 of the first figure), the trajectories being played are not displayed, not only for reasons of efficiency, but mainly for focusing on listening and changing parameters, because a visual trajectory can be misleading and is not a useful feedback on sound perception.
+
 ***
 
 <h1 align="center"> Spatial models and algorithms </h1>
