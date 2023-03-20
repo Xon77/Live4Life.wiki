@@ -118,7 +118,7 @@ Si elle n'est plus en vie ou quoiqu'il en soit, d'autres mots ne sauraient le gu
 
 2. Issu du film « _Mr Morgan's Last love_ », où l’acteur Michael Caine répond à une question :
 
-**« Pourquoi as tu arrêter d’aimer la vie ?**
+**« Pourquoi as tu arrêté d’aimer la vie ?**
 
 **On n’aime pas la vie elle-même. On aime des lieux, des animaux, des gens, des souvenirs, la littérature, la musique. Et parfois, on rencontre une personne qui a besoin de tout l’amour qu’on a à offrir. »**
 
