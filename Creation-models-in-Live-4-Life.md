@@ -6,7 +6,7 @@ I could say about my tool the same as my former research director Robert Normand
 
 As James Yorke says in its chaos theory, we must be ready to change our plans at any time: “In life, it is important to be flexible. I don't plan things anymore. I prefer to discover them.“
 
-**Fixed compositions do not interest me no longer, since it does not integrate the risk of Life...**
+**Fixed compositions do not interest me no longer, since they do not integrate or represent the risk and ephemeral character of Life...**
 
 **Due to my loneliness, I symbolically ally myself with other composers (like Bernard Parmegiani and Francis Dhomont), by re-exploiting and recycling their own compositions and sound materials, like a spatial DJ of modified electroacoustic samples. However, I do not belong to the electroacoustic community and I am not really considered by this community, since my creations are not considered as new propositions and come from old, past compositions.**
 
