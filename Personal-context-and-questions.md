@@ -104,8 +104,10 @@ For lovers who have no other bed than their arms.“ _I will invent for you the 
 
 Attempted momentary response : If the person is still alive, a heart could sometimes perhaps heal only from that same person who broke it, if they take us in their arms, telling us simply and sincerely the most beautiful of sentences : I love you. If she is no longer alive or whatever, other words cannot heal a heart him in my opinion, although some consider that there are certain visions of nature which can heal him of all pains. Partial healing could only come from faith in life and in this world, though they are both beautiful and horrible, giving as much love as possible... I try to do it but I have not really succeeded yet...
 
-2. **Why did you stop loving life?**
-Answer from the actor Michael Caine in the film From "Mr Morgan's Last love" :
-**“Well, you don’t love life itself. You love places, animal, people, memories, food, literature, music. And sometimes, you meet someone who requires all the love you have to give.“**
+2. From the film "Mr Morgan's Last love", where the actor Michael Caine answers a question :
+
+**“Why did you stop loving life ?**
+
+**Well, you don’t love life itself. You love places, animal, people, memories, food, literature, music. And sometimes, you meet someone who requires all the love you have to give.“**
 
 Attempted momentary response : Without this last part, a real love with a person, life has no real meaning to me. And, the more the time goes by without this meeting, the more you get out of breath. Only people who have been alone since time immemorial can understand that.
