@@ -17,7 +17,7 @@ Screen view representing different windows of the spatial tool:
 * **Spatial module n°12 on the left, to define the position or trajectory of each sound event in the sequence**
 * **Spatial module n°13 on the right, to define spatial algorithms and arguments of the spatial trajectories of the sequence**
 
-SPA spatialisation modules allow to choose for each sound event between all kinds of spatial algorithms (channel-based or object-based paradigms : concrete position of the speaker or abstract position in space).
+SPA spatialisation modules allow to choose for each sound event between all kinds of spatial algorithms (channel-based or object-based paradigms : concrete position of the speaker or abstract position in space). As Monica Bolles (2019) says, “**choosing between spatialization algorithms is like choosing between different microphones**. They each have their own sound and their use is highly dependent on the experience and tone you are trying to capture and portray”. A**ll spatialisation algorithms have their strengths and weaknesses in terms of coloration, localization accuracy or presence** – from the blurring of first-order Ambisonics to the highly localised VBAP, from presence when sending to a single speaker to the greater spread of amplitude or spectral panning between two or more loudspeakers.
 
 ***
 
