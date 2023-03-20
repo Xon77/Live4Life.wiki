@@ -117,4 +117,4 @@ Si elle n'est plus en vie ou quoiqu'il en soit, d'autres mots ne sauraient le gu
 
 2. **« Pourquoi as tu arrêter d’aimer la vie ? »**
 Réponse de l’acteur Michael Caine dans le film _« Mr Morgan's Last love »_
-On n’aime pas la vie elle-même. On aime des lieux, des animaux, des gens, des souvenirs, la littérature, la musique. Et parfois, on rencontre une personne qui a besoin de tout l’amour qu’on a à offrir.
+**On n’aime pas la vie elle-même. On aime des lieux, des animaux, des gens, des souvenirs, la littérature, la musique. Et parfois, on rencontre une personne qui a besoin de tout l’amour qu’on a à offrir.**
