@@ -116,7 +116,7 @@ Des amants qui n'ont point d'autre lit que leurs bras. » _J'inventerai pour toi
 Tentative de réponse momentanée : Si la personne est toujours en vie, un coeur pourrait parfois peut-être guérir que de cette même personne qui l'a brisé, si elle nous prend dans ses bras, en nous disant simplement et sincèrement la plus belle des phrases : je t'aime.
 Si elle n'est plus en vie ou quoiqu'il en soit, d'autres mots ne sauraient le guérir selon moi, bien que certains considèrent qu'il y ait certaines visions de la nature qui peuvent le guérir de toutes les douleurs. Une guérison partielle ne pourrait venir que de la foi dans la vie et dans ce monde, bien qu'ils soient à la fois beaux et horribles, en donnant le plus d'amour possible... Je m'y efforce, mais n'ai pas encore vraiment réussi...
 
-2. Issu du film  _« Mr Morgan's Last love »_, où l’acteur Michael Caine répond à une question :
+2. Issu du film « _Mr Morgan's Last love_ », où l’acteur Michael Caine répond à une question :
 
 **« Pourquoi as tu arrêter d’aimer la vie ?**
 
