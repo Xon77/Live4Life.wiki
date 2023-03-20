@@ -100,11 +100,11 @@ For lovers who have no other bed than their arms.“ _I will invent for you the 
 
 # Endless questions
 
-1. From the film Val Kilmer - A life between "Top Gun" and "The Doors", where Val Kilmer plays and takes up the words of Mark Twain : **“How do you heal a broken heart ? What are the words that heal a broken heart ? I know it's not the most important question in the world, but it's the chain and chain around my memory tonight.“**
+1. From the film _Val Kilmer - A life between "Top Gun" and "The Doors"_, where Val Kilmer plays and takes up the words of Mark Twain : **“How do you heal a broken heart ? What are the words that heal a broken heart ? I know it's not the most important question in the world, but it's the chain and chain around my memory tonight.“**
 
 Attempted momentary response : If the person is still alive, a heart could sometimes perhaps heal only from that same person who broke it, if they take us in their arms, telling us simply and sincerely the most beautiful of sentences : I love you. If she is no longer alive or whatever, other words cannot heal a heart him in my opinion, although some consider that there are certain visions of nature which can heal them of all pains. Partial healing could only come from faith in life and in this world, though they are both beautiful and horrible, giving as much love as possible... I try to do it but I have not really succeeded yet...
 
-2. From the film "Mr Morgan's Last love", where the actor Michael Caine answers a question :
+2. From the film "_Mr Morgan's Last love_", where the actor Michael Caine answers a question :
 
 **“Why did you stop loving life ?**
 
