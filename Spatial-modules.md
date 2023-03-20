@@ -17,6 +17,8 @@ Screen view representing different windows of the spatial tool:
 * **Spatial module n°12 on the left, to define the position or trajectory of each sound event in the sequence**
 * **Spatial module n°13 on the right, to define spatial algorithms and arguments of the spatial trajectories of the sequence**
 
+SPA spatialisation modules allow to choose for each sound event between all kinds of spatial algorithms (channel-based or object-based paradigms : concrete position of the speaker or abstract position in space).
+
 ***
 
 <h1 align="center"> Spatial models and algorithms </h1>
