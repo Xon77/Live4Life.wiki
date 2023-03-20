@@ -2,7 +2,7 @@ The _Live 4 Life_ spatial performance tool does not use the classic timeline con
 
 Several windows are available, mainly :  
 1. the **[Sequence View](https://github.com/Xon77/Live4Life/wiki/Sequence-View/_edit)** to edit sequences of sound events,
-2. the **Global View** to organise, select and play the sequences within tracks.
+2. the **[Global View](https://github.com/Xon77/Live4Life/wiki/Global-View)** to organise, select and play the sequences within tracks.
 
 
 The program has the following data structure :
