@@ -21,6 +21,8 @@ SPA spatialisation modules allow to choose for each sound event between all kind
 
 The modules also include concrete spatialisation techniques, which make it possible to enlarge the apparent space of the source or to generate movements, such as inter-channel micro-delays, which can be of the order of 13 or 31 ms as noted by Vaggione (2002, p. 20), and/or small pitch changes, dynamic filtering (Boesch, 1998, p. 222), or variations in playback speeds in any of the channels. Concrete spatial techniques acting on the internal space and the parameters of each sound event are also present in these modules for certain movements (see no. 14 to 17 of table 2.III), by linking the data of the sound analysis (e.g. spectral centroid or intensity) to a spatial dimension (e.g. azimuth, elevation, horizontal axis or rotational speed).
 
+Several types of (de-)correlations (micro-temporal, spectral and spatial) are available. For example, spatialised sounds with a 2D trajectory can be reflected on the horizontal axis, so as to correlate movement, with a slight variation in playback speed to slightly decorrelate the spectrum, which has the effect of creating a larger spatial picture. Or, the sounds in the sequence can be copied multiple times and varied with spatiotemporal differences and playback speed variations, to create spatialised choruses of the same sound with different algorithms and spatial parameters.
+
 ***
 
 <h1 align="center"> Spatial models and algorithms </h1>
