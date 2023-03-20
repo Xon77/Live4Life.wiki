@@ -40,3 +40,5 @@ Although there is a visualization of the loudspeaker levels for each of both ser
 ***
 
 # References
+
+Horacio Vaggione. Décorrélation microtemporelle, morphologies et figurations spatiales du son musical. Dans Anne Sédès, éditeur, Espaces sonores, pages 17–29. Paris, France : Éditions musicales transatlantiques, 2002. Résumé repéré à [http://jim.afim- asso.org/jim2002/articles/L27_Vaggione.pdf](http://jim.afim- asso.org/jim2002/articles/L27_Vaggione.pdf).
