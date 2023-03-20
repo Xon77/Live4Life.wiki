@@ -33,6 +33,12 @@ Although there is a visualization of the loudspeaker levels for each of both ser
 
 ***
 
+<h1 align="center"> Example of zone placement for 16-loudspeaker setup in Hexagram at Université de Montréal </h1>
+
+<img width="1213" alt="Capture d’écran, le 2023-03-20 à 11 03 04" src="https://user-images.githubusercontent.com/1010040/226381503-a6a370fd-bcda-4841-b31e-93d845b441bf.png">
+
+***
+
 <h1 align="center"> Example of zone placement for 32-loudspeaker setup in B-187 at Université de Montréal </h1>
 
 ![Spa32](https://user-images.githubusercontent.com/1010040/214437847-ac4c74ea-afb4-4535-a407-a69d247d175c.jpg)
