@@ -5,6 +5,7 @@
   * [Personal context and questions](https://github.com/Xon77/Live4Life/wiki/Personal-context-and-questions)
 * [Objectives](https://github.com/Xon77/Live4Life/wiki/Objectives)
 * [Spatial loudspeaker configurations](https://github.com/Xon77/Live4Life/wiki/Spatial-loudspeaker-configurations)
+* [Organising a database of sound files](https://github.com/Xon77/Live4Life/wiki/Organising-a-database-of-sound-files)
 * [GUI-views](https://github.com/Xon77/Live4Life/wiki/GUI-views)
   * [Sequence View](https://github.com/Xon77/Live4Life/wiki/Sequence-View)
     * [Rhythmic modules](https://github.com/Xon77/Live4Life/wiki/Rhythmic-modules) 
