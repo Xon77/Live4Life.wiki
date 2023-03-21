@@ -1,4 +1,4 @@
-As it is mentioned in the [setup of the readme](https://github.com/Xon77/Live4Life#setup), before loading the tool, you need to have organised **a collection of** (thousands of) **mono and stereo buffers of max. 2 GB, hierarchically organised by category in** (dozens of) **folders**.
+As it is mentioned in the [Setup of the Readme](https://github.com/Xon77/Live4Life#setup), before loading the tool, you need to have prepared **a collection of** (thousands of) **mono and stereo buffers of max. 2 GB, hierarchically organised by category in** (dozens of) **folders**.
 
 **To play easily with sound files, prepare one folder gathering a collection of subfolders** labelled e.g. like: _DL 1Kick, DM 2Snare, DH 3Hat, EL Earth, EM Water EH Fire, IL Bass, IM Gong, IH Piano_, etc., containing dozens of sound files. The first two letters allow to gather together the categories of folders for each of the letter, e.g. the first letter D for Drums, E for sounds of the elements, I for instruments, and the second letter L, M, or H for e.g. a specific color or register. 
 
