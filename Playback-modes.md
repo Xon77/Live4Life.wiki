@@ -7,5 +7,5 @@ To play a sequence of events, there are **two main playback modes** which can be
 Below, the purple button [_Blok/End_] (~readType) allows to switch between continuous playback of the sequence or reset to 0, ie. to the beginning of the sequence, when changing a sequence. And the yellow [_Up/Nup_] (~updatePresetSelection) will update the preset sequence if it has been changed (sequence marked in red) when you go back to the sequence by selecting it.
 
 When selecting or changing a sequence, the playback time of the new sequence can be either : 
-1. **immediate** (the green [_Cha_] button at the top bottom of each track in the global view).
+1. **immediate** (the green [_Cha_] button at the top bottom of each track in the global view), or
 2. **waits the end of the previous sequence before playing the next one** (the white [_NCh_] button at the top bottom of each track in the global view).
