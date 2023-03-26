@@ -12,6 +12,7 @@
     * [Synth modules](https://github.com/Xon77/Live4Life/wiki/Synth-modules)
     * [Spatial modules](https://github.com/Xon77/Live4Life/wiki/Spatial-modules)
       * [Spatial details](https://github.com/Xon77/Live4Life/wiki/Spatial-details)
+    * [Playback modes](https://github.com/Xon77/Live4Life/wiki/Playback-modes)
   * [FX Views](https://github.com/Xon77/Live4Life/wiki/FX-Views)
   * [Global View](https://github.com/Xon77/Live4Life/wiki/Global-View)
 * [Audiovisual extension](https://github.com/Xon77/Live4Life/wiki/Audiovisual-extension)
