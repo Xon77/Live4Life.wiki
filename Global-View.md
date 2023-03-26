@@ -7,6 +7,3 @@ In my performance practice, while the five tracks (one at the top right and the 
 
 In the final improvisation, multiple sequences with different parameter behaviors in different tracks can then be called up, played, looped, and modified in real time with different mappings according to multiple controllers. The improviser can therefore focus either at the macro level on the organization of sequences (Global View), the manipulation of global effects (FX Views), or at the micro level on the modulation of scales and the length of series of parameter values within a sequence (Sequence View).
 
-# Different modes of playback
-
-The purple button [_Blok/End_] (~readType) allows to switch between continuous playback of the sequence or reset to 0, ie. to the beginning of the sequence, when changing a sequence.
