@@ -1,3 +1,7 @@
 # Different modes of playback of a sequence of events
 
+To play a sequence of events, there are two main playback modes which can be controlled either via the GUI or the controller Akai APC Mini : 
+1. continuous stream via loop playback of a sequence,
+2. timed real-time editing via “one-to-one single or multiple” triggering of events in a predetermined order.
+
 The purple button [_Blok/End_] (~readType) allows to switch between continuous playback of the sequence or reset to 0, ie. to the beginning of the sequence, when changing a sequence.
