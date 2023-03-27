@@ -2,6 +2,9 @@
 
 ## 1. Inside a sequence of events
 
+1. The blue/red button [Sequence/Looping] in RTM module n°1
+1. The blue/red button [PROS/PRO1] in PRO module n°2
+
 ## 2. Between sequence of events
 
 **To play a sequence of events, there are two main playback modes** which can be controlled either via the GUI or the controller [Akai APC Mini](https://www.akaipro.com/apc-mini) : 
