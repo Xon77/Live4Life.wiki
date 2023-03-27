@@ -60,4 +60,8 @@ Similar to the control units of the patches from [ag.granular.suite](https://cyc
 
 **One of the techniques to add a slight generative variations to a looped sequence consists in adding a random sequence generator or with feedback** (thanks to the contextual menu at the bottom right of each module) **on a very small range of one or several parameters such as playback speeds, the position of the beginning of playback of a sample, or spatial dimensions.** Although it is more difficult to edit a sequence with a lot of events in detail than in a traditional sequencer, due to the amount of data and the interweaving between the different parameter modules, it is easy to quickly generate and control the global shape of various streams of many spatialized sounds, by globally multiplying (thanks to a slider to the right of each module) all the values of a parameter for all future sounds in the sequence.
 
+# Storing a preset sequence
 
+With the values of a sequence preset defined in the GUI, you can also store some specific notes or variables within a preset : 
+1. `~presetNotes[~tracksValue][~seqsValue] = "Put your note";` to add a note to the current preset you are storing to add it to the post window when you change to this sequence in order to know what kind of specific action you have to do with this preset sequence.
+2. `~bufSequence[~tracksValue][~seqsValue] = [ [ 9, 34 ], [6, 25 ] ];`to add some variations of buffer folders and change them quickly thanks to [specific keyboard shortcuts](https://github.com/Xon77/Live4Life/wiki/Raccourcis-clavier#2a-changement-de-dossiers-sonores-spécifique-à-la-structure-définie).
