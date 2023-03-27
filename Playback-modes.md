@@ -1,4 +1,4 @@
-# Different modes of playback
+# Different modes of playback : 
 
 ## 1. Inside a sequence of events
 
