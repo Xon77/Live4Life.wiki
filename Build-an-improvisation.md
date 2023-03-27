@@ -1,4 +1,4 @@
-**When you have built and stored a sufficient number of preset sequences, you can organise your preset sequences in tracks and build your improvisation session**, as we can in the [previous page](https://github.com/Xon77/Live4Life/wiki/Global-View). 
+**When you have built and stored a sufficient number of preset sequences, you can organise your preset sequences in tracks and build your improvisation session**, as you can in the [previous page](https://github.com/Xon77/Live4Life/wiki/Global-View). 
 
 In order to your improvisation session, in the file [_0_Init_Presets.scd](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Presets.scd), you can : 
 1. **[initialise some default values](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Presets.scd#L3-L39)**, 
