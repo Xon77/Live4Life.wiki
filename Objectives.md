@@ -101,7 +101,7 @@ As I wrote in [an article for International Computer Music Conference in 2018](h
 
 [18] M. C. Negrao, “ImmLib - A new library for immersive spatial composition”, in Proceedings of International Computer Music Conference, Athens, Greece, 2014.
 
-[19] R. Boesch, “Composition / diffusion en électroacoustique”, in Académie de Bourges, Actes III,Composition / Diffusion en Musique Electroacoustique, F. Barrière and G. Bennett, Eds. Bourges,France : Editions Mnémosyne, 1997, pp. 39–43.
+[19] R. Boesch, “Composition / diffusion en électroacoustique”, in Académie de Bourges, Actes III, Composition / Diffusion en Musique Electroacoustique, F. Barrière and G. Bennett, Eds. Bourges, France : Editions Mnémosyne, 1997, pp. 39–43.
 
 [20] G. Potard and I. Burnett, “Decorrelation techniques for the rendering of apparent sound source width in 3D audio displays”, in Proceedings of Conference on Digital Audio Effects, Naples, Italy, 2004.
 
