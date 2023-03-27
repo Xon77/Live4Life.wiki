@@ -39,12 +39,24 @@ Similar to the control units of the patches from [ag.granular.suite](https://cyc
 
 **As Hagan (2008) points out, controlling sound spatialisation also requires setting up sound organisation methods, which will control micro-events algorithmically, in order to be able to focus on the macro-structure.** Thus, each sequence has parameter modules (not only for space, but for all other parameters) with different stochastic algorithms, more or less random (as can be seen in 8 of figure 2.4). This frees the composer from the constraint of having to modify a multitude of parameters simultaneously. **Each module controlling a specific parameter for each sound in the sequence can therefore not only loop a selection of data forwards, backwards or back and forth, but can also be controlled via several algorithms or pattern generators thanks to a popup menu at the bottom right of each module :**
 
-1. a random selection among the values of the sequence with or without successive repetition,
-2. a shuffle of the order of the values of the sequence,
-3. a random walk in the sequence of values,
-4. a random, exponential, Gaussian, Brownian or geometric Brownian generator between the two values of the range slider ,
-5. specific algorithms with a feedback mechanism (i.e. whose previous state is the basis for calculating the next state), in particular the Lehmer congruent generator (LLCF: Lehmer's Linear Congruence Formula) (Battey, 2004), which can be expressed by the following formula: xt +1 = (xt a + b) modulo m,
-6. the use of the values of another parameter, to perceptually associate two parameters together.
+1. [Rand] : a random selection among the values of the sequence with possible successive repetition,
+2. [Xrand] : a random selection among the values of the sequence without successive repetition,
+3. [Shuff] : a shuffle of the order of the values of the sequence,
+4. [Walk] : a specific random walk in the sequence of values,
+5. [White] : a random generator between the two values of the range slider,
+6. [Expra] : a random generator between the two values of the range slider that follow an exponential distribution,
+7. [Lpran] : a random generator between the two values of the range slider that tend toward lo,
+8. [Meanr] : a random generator between the two values of the range slider that tend toward middle ((lo + hi) / 2),
+9. [Hpran] : a random generator between the two values of the range slider that tend toward hi,
+10. [Gauss] : a random generator between the two values of the range slider that follow a gaussian distribution,
+11. [Brown] : a random generator between the two values of the range slider that follow a brownian motion pattern,
+12. [Gbrow] : a random generator between the two values of the range slider that follow a geometric brownian motion pattern,
+13. [Cauch] : a random generator between the two values of the range slider that follow a cauchy distribution,
+14. [Leh_1] : a specific algorithm with a feedback mechanism (i.e. whose previous state is the basis for calculating the next state), in particular the Lehmer congruent generator (LLCF: Lehmer's Linear Congruence Formula) (Battey, 2004), which can be expressed by the following formula: xt + 1 = (xt a + b) modulo m. The parameters can be controlled via the sliders in BUF tab replacing the tab of module n°13 for spatial algorithms,
+15. [Leh1I] : same algorithm as above but inverted,
+16. [Leh_2] : same algorithm as n°14, but with different parameters,
+17. [Leh2I] : same algorithm as above but inverted,
+18. the use of the values of another parameter or its inverted value, to perceptually associate two parameters together...
 
 **One of the techniques to add a slight generative variations to a looped sequence consists in adding a random sequence generator or with feedback** (thanks to the contextual menu at the bottom right of each module) **on a very small range of one or several parameters such as playback speeds, the position of the beginning of playback of a sample, or spatial dimensions.** Although it is more difficult to edit a sequence with a lot of events in detail than in a traditional sequencer, due to the amount of data and the interweaving between the different parameter modules, it is easy to quickly generate and control the global shape of various streams of many spatialized sounds, by globally multiplying (thanks to a slider to the right of each module) all the values of a parameter for all future sounds in the sequence.
 
