@@ -56,7 +56,7 @@ Similar to the control units of the patches from [ag.granular.suite](https://cyc
 15. [Leh1I] : same algorithm as above but inverted,
 16. [Leh_2] : same algorithm as n°14, but with different parameters,
 17. [Leh2I] : same algorithm as above but inverted,
-18. the use of the values of another parameter or its inverted value, to perceptually associate two parameters together...
+18. [Rt, Rt_I, Pro, Pro_I...] the use of the values of another parameter or its inverted value, to perceptually associate two parameters together...
 
 **One of the techniques to add a slight generative variations to a looped sequence consists in adding a random sequence generator or with feedback** (thanks to the contextual menu at the bottom right of each module) **on a very small range of one or several parameters such as playback speeds, the position of the beginning of playback of a sample, or spatial dimensions.** Although it is more difficult to edit a sequence with a lot of events in detail than in a traditional sequencer, due to the amount of data and the interweaving between the different parameter modules, it is easy to quickly generate and control the global shape of various streams of many spatialized sounds, by globally multiplying (thanks to a slider to the right of each module) all the values of a parameter for all future sounds in the sequence.
 
