@@ -62,6 +62,6 @@ Similar to the control units of the patches from [ag.granular.suite](https://cyc
 
 # Storing a preset sequence
 
-With the values of a sequence preset defined in the GUI, you can also store some specific notes or variables within a preset : 
+With the values of a sequence preset defined in the GUI, **you can also store some specific notes or variables within a preset** : 
 1. `~presetNotes[~tracksValue][~seqsValue] = "Put your note";` to add a note to the current preset you are storing to add it to the post window when you change to this sequence in order to know what kind of specific action you have to do with this preset sequence.
 2. `~bufSequence[~tracksValue][~seqsValue] = [ [ 9, 34 ], [6, 25 ] ];`to add some variations of buffer folders and change them quickly thanks to [specific keyboard shortcuts](https://github.com/Xon77/Live4Life/wiki/Raccourcis-clavier#2a-changement-de-dossiers-sonores-spécifique-à-la-structure-définie).
