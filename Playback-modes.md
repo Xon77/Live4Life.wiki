@@ -3,7 +3,7 @@
 ## 1. Inside a sequence of events
 
 1. The blue/red button [Sequence/Looping] in RTM module n°1 allows to go back at the beginning of a sequence of parameters when the sequence of parameter module RTM is at its end or to have infinite looping of parameters when there is a selection of values.
-1. The blue/red button [PROS/PRO1] in PRO module n°2 triggers other parameter modules only there is an event.
+2. The blue/red button [PROS/PRO1] in PRO module n°2 triggers other parameter modules only there is an event.
 
 ## 2. Between sequence of events
 
