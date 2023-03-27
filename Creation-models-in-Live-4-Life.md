@@ -38,3 +38,5 @@ Personal question by analogy with Merce Cunnigham : How to make an instant reall
 # How to rethink live sound editing and improvisation
 
 **Sound event and buffer folder manipulation**
+
+# Playback speeds manipulation
