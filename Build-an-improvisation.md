@@ -1,1 +1,1 @@
-When you have built a sufficient number of preset sequences, you can organise preset sequences in tracks, as we can in the previous page.
+When you have built a sufficient number of preset sequences, you can organise preset sequences in tracks, as we can in the [previous page](https://github.com/Xon77/Live4Life/wiki/Global-View).
