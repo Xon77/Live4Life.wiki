@@ -1,5 +1,7 @@
 # **A research on how to link and associate rhythm and space of sound events with dynamic, finite event-based spatialisation**
 
+## 1. input-based spatialisation & (vs) layer- and event-based spatialisation
+
 Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporality (rhythm, density, duration and amplitude) of spatialised sound events (as you can see with a [graphical representation of a sequence](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)).
 
 1. In **continuous input-based spatialisation, you choose the position or trajectory of each continuous input** (like in most spatialisation plugins such as Ircam Spat). **It tends to create more simple and clear spatialisation.**
@@ -10,7 +12,7 @@ Contrary to most tools with **input-based spatialisation** from a fixed number o
 
 # **A way to mix different spatialisation concepts and paradigms**
 
-## 1. Mixing slow textural and dynamic quick rhythmic spatialisation
+## 1. Mixing slow textural & (vs) dynamic quick rhythmic spatialisation
 
 ### Space composition
 
@@ -24,7 +26,7 @@ The lack of direct, easily modifiable control of spatial parameters combined wit
 
 ***
 
-## 2. Mixing object-based and channel-based paradigms
+## 2. Mixing object-based & (vs) channel-based paradigms
 
 1. An **object-based paradigm (sound sent to a virtual 3D position)** involves that spatialisation can be easily reproduced to other different spatial configurations. The spatial algorithm **tends to make forgive the presence of loudspeakers and be more CPU demanding**, which has the effect of lowering the maximum number of spatialised events in real time.
 
@@ -34,7 +36,7 @@ The lack of direct, easily modifiable control of spatial parameters combined wit
 
 ***
 
-## 3. Mixing abstract and concrete spatialisation techniques
+## 3. Mixing abstract & (vs) concrete spatialisation techniques
 
 As I wrote in [an article for International Computer Music Conference in 2018](https://www.researchgate.net/publication/327058300_Live_4_Life_-_A_spatial_performance_tool_focused_on_rhythm_and_parameter_loops), in the same way as Pierre Schaeffer contrasts the term **concrete music**, that implies direct manipulation on sound objects, with **abstract music**, that requires a score to be written and played by performers, **I categorise two main kinds of spatialisation from the point of view of the composer : Abstract and Concrete spatialisation techniques**. 
 
