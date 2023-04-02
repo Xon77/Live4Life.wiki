@@ -2,7 +2,7 @@
 
 ![Global2](https://user-images.githubusercontent.com/1010040/214515936-b4507a05-d021-41b9-8721-bcb0beb6d744.jpg)
 
-Screen view representing different windows of the spatial tool:
+Screen view representing different windows of the spatial tool :
 * 0 : Control panel.
 * 1 : Level indicators showing the volume of 16 loudspeakers.
 * 2 : **Sequence view with parameter modules of 200 values or sound events**.
