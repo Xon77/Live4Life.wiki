@@ -7,6 +7,7 @@
 * [Spatial loudspeaker configurations](https://github.com/Xon77/Live4Life/wiki/Spatial-loudspeaker-configurations)
 * [Organising a database of sound files](https://github.com/Xon77/Live4Life/wiki/Organising-a-database-of-sound-files)
 * [GUI-views](https://github.com/Xon77/Live4Life/wiki/GUI-views)
+  * [Control Panel](https://github.com/Xon77/Live4Life/wiki/Control-Panel)
   * [Sequence View](https://github.com/Xon77/Live4Life/wiki/Sequence-View)
     * [Rhythmic modules](https://github.com/Xon77/Live4Life/wiki/Rhythmic-modules)
     * [Synth modules](https://github.com/Xon77/Live4Life/wiki/Synth-modules)
