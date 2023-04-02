@@ -4,8 +4,9 @@ The program has the following **data structure** :
 * **Synthesis Parameters** ⇒ **Sound Events** ⇒ **Sequences** of events ⇒ **Tracks** of sequences.
 
 Several windows are available, mainly :
-1. the **[Control panel](https://github.com/Xon77/Live4Life/wiki/Control-Panel) on the left to play/stop tracks and global actions on tracks,
-2.  the main window including different tabs : 
+1. the **[Control panel](https://github.com/Xon77/Live4Life/wiki/Control-Panel)** on the left to play/stop tracks and global actions on tracks,
+2. the main window including different tabs : 
+
    1. the **[Sequence View](https://github.com/Xon77/Live4Life/wiki/Sequence-View)** to edit sequences of sound events,
    2. th e **[Global View](https://github.com/Xon77/Live4Life/wiki/Global-View)** to organise, select and play the sequences within tracks.
 
