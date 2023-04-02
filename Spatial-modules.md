@@ -1,4 +1,4 @@
-<h1 align="center"> Screen view with the Sequence View and 2D Trajectory editor </h1>
+<h1 align="center"> Screen view with the Sequence view and 2D Trajectory editor </h1>
 
 ![Global2](https://user-images.githubusercontent.com/1010040/214515936-b4507a05-d021-41b9-8721-bcb0beb6d744.jpg)
 
