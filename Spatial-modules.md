@@ -3,10 +3,10 @@
 ![Global2](https://user-images.githubusercontent.com/1010040/214515936-b4507a05-d021-41b9-8721-bcb0beb6d744.jpg)
 
 Screen view representing different windows of the spatial tool :
-* 0 : [Control panel](https://github.com/Xon77/Live4Life/wiki/Control-Panel).
+* 0 : **[Control panel](https://github.com/Xon77/Live4Life/wiki/Control-Panel)**.
 * 1 : Level indicators showing the volume of 16 loudspeakers for the first server above and second server below.
-* 2 : **Sequence view with parameter modules of 200 values or sound events**.
-* 3 : **2D trajectory library editor built from the WFSCollider editor** (https://github.com/GameOfLife/WFSCollider-Class-Library). The trajectory editor can be opened with `Traj` button, which is above the RTM module.
+* 2 : **[Sequence view](https://github.com/Xon77/Live4Life/wiki/Sequence-View)** with parameter modules of 200 values or sound events.
+* 3 : **2D trajectory library editor** built from the WFSCollider editor (https://github.com/GameOfLife/WFSCollider-Class-Library). The trajectory editor can be opened with `Traj` button, which is above the RTM module.
 
 ***
 
