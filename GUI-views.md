@@ -11,5 +11,5 @@ The program has the following **data structure** :
 
    1. the **[Sequence View](https://github.com/Xon77/Live4Life/wiki/Sequence-View)** to edit sequences of sound events,
    2. the **[Global View](https://github.com/Xon77/Live4Life/wiki/Global-View)** to organise, select and play the sequences within tracks,
-   3. [FX Views](https://github.com/Xon77/Live4Life/wiki/FX-Views).
+   3. **[FX Views](https://github.com/Xon77/Live4Life/wiki/FX-Views)**.
 
