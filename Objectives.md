@@ -73,7 +73,7 @@ As I wrote in [an article for International Computer Music Conference in 2018](h
 
 [3] J. Chowning, “Turenas : the realization of a dream”, in Proceedings of Journées d’Informatique Musicale,Saint-Etienne, France, 2011.
 
-[4] M. Meneghini, “An analysis of the compositional tech-niques in John Chowning’s Stria”, Computer Music Journal, vol. 31, no. 3, pp. 26–37, 2007.
+[4] M. Meneghini, “An analysis of the compositional techniques in John Chowning’s Stria”, Computer Music Journal, vol. 31, no. 3, pp. 26–37, 2007.
 
 [5] A. S. Bregman, Auditory Scene Analysis : The Perceptual Organisation of Sound. Cambridge, Massachusetts: MIT Press, 1994.
 
@@ -83,7 +83,7 @@ As I wrote in [an article for International Computer Music Conference in 2018](h
 
 [8] E. Lyon, “Image-based spatialization”, in Proceedings of International Computer Music Conference, Ljubljana, Slovenia, 2012.
 
-[9] A. Boiteau, “Intégration de l’espace dans les processus compositionnels d’Emanuel Nunes: le cas de Lichtung I”, Master’s thesis, IRCAM - Paris, 1997.
+[9] A. Boiteau, “Intégration de l’espace dans les processus compositionnels d’Emanuel Nunes : le cas de Lichtung I”, Master’s thesis, IRCAM - Paris, 1997.
 
 [10] B. Truax, “Composition et diffusion : espace du son dans l’espace”, in Académie de Bourges, Actes III, Composition / Diffusion en Musique Electroacoustique. Editions Mnémosyne, 1997, pp. 177–181.
 
