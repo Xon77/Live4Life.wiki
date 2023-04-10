@@ -19,7 +19,7 @@ As James Yorke says in its chaos theory, we must be ready to change our plans at
 “How to make a movement alive, with or without technique ? How to preserve in the gesture, even though it has been studied and repeated for a long time, the same spontaneity as that of a cat ?
 For me it's a question of faith and a permanent belief in the surprise of the instant.“ _Merce Cunnigham_
 
-Personal question by analogy with Merce Cunnigham : How to make an instant really alive ?
+Personal question by analogy with Merce Cunnigham : How to make an instant of life/art really alive ?
 
 ***
 
