@@ -32,7 +32,7 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 ***
 
-#Citations diverses sur l'art, l'amour, les principes et l'engagement...:
+# Citations diverses sur l'art, l'amour, les principes et l'engagement...:
 
 « Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives. » _Joseph Beuys_
 
