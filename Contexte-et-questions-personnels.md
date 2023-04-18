@@ -30,7 +30,9 @@ Comme l'évoque l'écrivain Andreï Makine, la phrase, formulée par Dostoïeski
 
 Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et la vie (si elle m'en donne le temps) m'aideront sûrement peut-être à le faire...
 
-**Autres Citations :**
+***
+
+#Citations diverses sur l'art, l'amour, les principes et l'engagement...:
 
 « Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives. » _Joseph Beuys_
 
