@@ -50,7 +50,7 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 « Je ne suis pas un homme de réflexion, je fonctionne aux sentiments et mes sentiments vont aux estropiés, aux torturés, aux damnés, aux égarés, non par compassion mais par fraternité, parce que je suis l'un des leurs, perdu, paumé, indécent, minable, apeuré, lâche, injuste, avec de brefs éclairs de gentillesse; salement atteint et conscient de l'être, cette lucidité ne m'est aucun recours, au lieu de me guérir elle me plombe. (je vis dans le luxe parce que mes poches sont pleines de rêves...) » _Charles Bukowski_
 
-« Que vaut l'absoluité des principe, si c'est au détriment de la simple humanité, du bon sens, de la douceur, de la compassion ? » _André Comte Sponville_
+« Que vaut l'absoluité des principes, si c'est au détriment de la simple humanité, du bon sens, de la douceur, de la compassion ? » _André Comte Sponville_
 
 « Il existe deux ensembles de principes. Les principes de pouvoir et de privilège et les principes de vérité et de justice. Si vous courez après le pouvoir et les privilèges, ce sera toujours au détriment de la vérité et de la justice. » _Noam Chomsky_
 
