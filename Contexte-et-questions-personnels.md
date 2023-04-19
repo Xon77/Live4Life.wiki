@@ -10,7 +10,7 @@ La matière que l'on enseigne et les choix d'environnement de création que l'on
 
 ***
 
-# Pourquoi ai je mis fin à mes relations avec l'Université de Montréal ?
+# Pourquoi ai je coupé les contacts avec certaines personnes de l'Université de Montréal ?
 
 Je tiens tout d'abord à remercier mon ancien directeur de recherche, Robert Normandeau, qui m'a soutenu et aidé du mieux qu'il le pouvait durant ma recherche à l'Université de Montréal.
 
@@ -26,7 +26,7 @@ J'ai connu la faculté de musique de Montréal à un moment de transition :
 Autrefois, au début de mes études en 2015, faisant la promotion des logiciels open source (Cecilia, PD, Pyo) avec Olivier Bélanger ou Patrick Saint Denis, les défenseurs et représentants de l'open source ont finalement disparu petit à petit au cours de mon parcours et ont été rattrapés par la vie (ce qui m'arrivera sûrement malheureusement aussi).
 Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'agit que de considérations esthétiques ou d'adaptation au marché.
 
-Bien que j'ai coupé mes relations avec l'université de Montréal (en tout cas avec certains profresseurs), ceci ne va pas m'empêcher d'y retourner à l'occasion pour voir certaines conférences intéressantes. Mais, tout comme la SAT, j'essaie d'éviter ces lieux autant que possible.
+Bien que j'ai coupé mes relations avec l'université de Montréal (en tout cas avec certains profresseurs), ceci ne va pas m'empêcher d'y retourner à l'occasion pour voir certaines conférences intéressantes. Mais, tout comme la SAT, j'essaie d'éviter ces lieux autant que possible, car je n'ai aucun besoin de m'entourer de gens qui m'endurcissent. Je n'ai besoin que des gens qui m'attendrissent.
 
 Comme l'évoque l'écrivain Andreï Makine, la phrase, formulée par Dostoïeski « La beauté sauvera le monde », « veut tout dire sans rien dire » : « Je pense que ce qui sauvera le monde, c'est peut-être la tentative complètement désespérée des derniers poètes et des derniers écrivains qui disent : l'homme ce n'est pas un morceau de chair, l'homme ce n'est pas son statut social, l'homme ce n'est pas ces petites mondanités, l'homme ce n'est pas quelqu'un qui avec 30 millions de spectateurs regarde un match de foot pendant que les gens meurent en Ukraine. L'homme, c'est quelque chose d'autre. Et les poètes essaient de le dire. Et ça, cette vision sauvera le monde, je le crois. »
 
