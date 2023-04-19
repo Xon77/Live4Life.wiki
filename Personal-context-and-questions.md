@@ -8,7 +8,7 @@ So I currently no longer wish to “interact” with people who use and promote 
 
 ***
 
-# Why did I stop all my relationships with the University of Montréal ?
+# Why did I cut off the contacts with some people at the University of Montréal ?
 
 I would first like to thank my former research director, Robert Normandeau, who supported and helped me as best he could during my research at the University of Montréal.
 
