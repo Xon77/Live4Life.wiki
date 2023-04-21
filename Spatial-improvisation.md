@@ -28,3 +28,5 @@ Personal question by analogy with Merce Cunnigham : How to make an instant of li
 ***
 
 # The relationship between the performer, the tool and the work
+
+Sometimes I have the remark or the insinuation that we see more the demonstration of a tool than the creation of a real work.
