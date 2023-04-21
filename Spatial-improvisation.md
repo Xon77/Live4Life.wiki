@@ -29,4 +29,8 @@ Personal question by analogy with Merce Cunnigham : How to make an instant of li
 
 # The relationship between the performer, the tool and the work
 
-Sometimes I have the remark or the insinuation that we see more the demonstration of a tool than the creation of a real work.
+Sometimes I have the remark or the insinuation that we see more the demonstration of a tool than the creation of a real work. In a way, they consider that the tool is just a means to create the final objective, the final composition.
+
+This remark is typical of a composer, who thinks above all about the final work and has no regard for mere tools, using any to achieve his goal. But for an improviser, the relationship to the tool, especially when he has been developing it personally for years and playing with it, is just as important as the final work, which is constantly evolving for the improviser.
+
+**For me, the work, the creator and the tool have become inseparable.**
