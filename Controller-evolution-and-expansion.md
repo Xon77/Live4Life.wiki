@@ -10,7 +10,8 @@ This remark is typical of an “acousmatic composer“ of fixed works, who think
 The tool is my partner to play and perform.**
 
 As I said in 2018 during the ICMC conference in Daegu, South Korea : 
-**Live 4 Life** is not only a tool, but also an approach that implies to limit myself to one tool, trying to encourage DIY.
+
+“**Live 4 Life** is not only a tool, but also an approach that implies to limit myself to one tool, trying to encourage DIY.“
 
 ***
 
