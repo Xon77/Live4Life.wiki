@@ -25,4 +25,6 @@ For me it's a question of faith and a permanent belief in the surprise of the in
 
 Personal question by analogy with Merce Cunnigham : How to make an instant of life/art really alive ?
 
+***
+
 # The relationship between the performer, the tool and the work
