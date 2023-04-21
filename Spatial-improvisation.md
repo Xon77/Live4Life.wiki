@@ -10,7 +10,9 @@ As James Yorke says in its chaos theory, we must be ready to change our plans at
 
 **Due to my loneliness, I symbolically ally myself with other composers (like Bernard Parmegiani and Francis Dhomont), by re-exploiting and recycling their own compositions and sound materials, like a spatial DJ of modified electroacoustic samples. However, I do not belong to the electroacoustic community, who "sanctify" fixed, finished compositions above everything,  and I am not really considered by this community, since my co-creations / re-interpretations / improvisations are not considered as new interesting propositions by the acousmatic community, partly since they come from old, past compositions by other composers. I prefer working and learning from traditions or from the past.**
 
-**Quotations :**
+***
+
+# Quotations :
 
 “You must have chaos within you to give birth to a dancing star.“ _Nietzsche_
 
