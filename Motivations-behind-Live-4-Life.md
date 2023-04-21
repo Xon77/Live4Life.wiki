@@ -10,6 +10,8 @@ I could qualify my sound improvisations in the same way as Francis Dhomont does 
 
 “**Every composer – at all times and in all cases – gives his own interpretation of how modern society is structured : whether actively or passively, consciously or unconsciously, he makes choices in this regard.** He may be conservative or he may subject himself to continual renewal; or he may strive for a revolutionary, historical or social palingenesis.”
 
+Due to the layer- and event-based spatialisation structure of the tool (see objectives)
+
 ***
 
 ## Focus on DIY, free, immaterial and open source code : Avoid the use of commercial products as much as possible (Share open source or die !)
