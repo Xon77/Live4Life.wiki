@@ -1,1 +1,5 @@
 De manière similaire au poète allemand Friedrich Hölderlin, je me permet de multiplier les ébauches et retravaille des création réalisées depuis longtemps. En opppostion aux compositions du monde acousmatique, j'accepte la forme inachevée. Je ne me sens plus obligé de terminer une création définitivement et ne le souhaite plus, comme la vie est une forme inachevée. Je peux ainsi laisser des fragments tels quels, tout simplement parce qu’il y a qqch de fragmenté, brisé dans ma perception, à l'instar de Friedrich Hölderlin.
+
+...
+
+Cette remarque est typique d'un compositeur d'oeuvre fixes, qui pense avant tout à l'oeuvre finale et n'a aucune considération pour les simples outils, en utilisant n'importe lequel pour arriver à son objectif. Mais pour un improvisateur, la relation à l'outil, surtout quand il le developpe personnellement depuis des années et joue avec celui-ci, est tout aussi importante que l'oeuvre finale, qui est en constante évolution for the improviser.
