@@ -1,6 +1,6 @@
 # Why improvisation ? : Improvising with chaos of life
 
-**The spatial performance tool _Live 4 Life_ is intended to represent in a way Life (and its chaos, in which we strive to struggle and build something).** Unlike Oscar Wilde, where, according to him, life imitates art, my tool and creations are based on the opposite relationship, where art imitates life. 
+**The spatial performance tool _Live 4 Life_ is intended to represent in a way Life (and its chaos, in which we strive to struggle and build something).** Unlike Oscar Wilde, where, according to him, life imitates art, my tool and creations are based on the opposite relationship, where art imitates (chaos of) life. 
 
 Each improvisation with a different spatial setup is different and cannot be reproduced (partly due to channel-based spatialisations).
 
