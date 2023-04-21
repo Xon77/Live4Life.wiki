@@ -2,4 +2,4 @@ De manière similaire au poète allemand Friedrich Hölderlin, je me permet de m
 
 ...
 
-Cette remarque est typique d'un compositeur d'oeuvre fixes, qui pense avant tout à l'oeuvre finale et n'a aucune considération pour les simples outils, en utilisant n'importe lequel pour arriver à son objectif. Mais pour un improvisateur, la relation à l'outil, surtout quand il le developpe personnellement depuis des années et joue avec celui-ci, est tout aussi importante que l'oeuvre finale, qui est en constante évolution for the improviser.
+Cette remarque est typique d'un compositeur d'œuvre fixes, qui pense avant tout à l'œuvre finale et n'a aucune considération pour les simples outils, en utilisant n'importe lequel pour arriver à son objectif. Mais pour un improvisateur, la relation à l'outil, surtout quand il le developpe personnellement depuis des années et joue avec celui-ci, est tout aussi importante que l'œuvre finale, qui est en constante évolution for the improviser.
