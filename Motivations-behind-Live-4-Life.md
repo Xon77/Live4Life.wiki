@@ -10,7 +10,7 @@ I could qualify my sound improvisations in the same way as Francis Dhomont does 
 
 “**Every composer – at all times and in all cases – gives his own interpretation of how modern society is structured : whether actively or passively, consciously or unconsciously, he makes choices in this regard.** He may be conservative or he may subject himself to continual renewal; or he may strive for a revolutionary, historical or social palingenesis.”
 
-Due to the layer- and event-based spatialisation structure of the tool (see objectives)
+Due to the layer- and event-based spatialisation structure of the tool (see [objectives](https://github.com/Xon77/Live4Life/wiki/Objectives)), the tool allows to easily create a disjointed, unrelated, individualistic space, in the same way I have experienced this modern society based on business and individualism.
 
 ***
 
