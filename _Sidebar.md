@@ -1,6 +1,6 @@
 ### **English version (in construction)**
 * [Home](https://github.com/Xon77/Live4Life/wiki)
-* [Photos and relationship with the tool](https://github.com/Xon77/Live4Life/wiki/Controller-evolution-and-expansion)
+* [Relationship and photos with the tool](https://github.com/Xon77/Live4Life/wiki/Controller-evolution-and-expansion)
 * [Motivations behind _Live 4 Life_](https://github.com/Xon77/Live4Life/wiki/Motivations-behind-Live-4-Life)
   * [Personal context and questions](https://github.com/Xon77/Live4Life/wiki/Personal-context-and-questions)
   * [Spatial improvisation](https://github.com/Xon77/Live4Life/wiki/Spatial-improvisation)
