@@ -17,7 +17,7 @@ As I said in 2018 during the ICMC conference in Daegu, South Korea, to present m
 
 “I do not want to use tools from the market (even if it is stupid and limiting approach), where I have to adapt myself to a tool. That's why I decided to build **my own application tailored to my needs and dreams to realise spatial improvisations**. **I hope this tool will follow me all my life**, even though I am a little bit tired of this project, since I'm working with it for several years.“
 
-“This relationship with this tool is a little bit **like the relationship with a human partner, a lover. You try to stick to a person all your life. Sometimes, you love it, sometimes you hate it. But you never abandon. You try to stick to it, take the time in order to dig and explore more with one thing.** As with humans, I do not want to do zapping and try all the tools available.“ It is an “old-style“ approach, that most new generations might never understand in my time.
+“This relationship with this tool is a little bit **like the relationship with a human partner, a lover. You try to stick to a person all your life. Sometimes, you love it, sometimes you hate it. But you never abandon. You try to stick to it, take the time in order to dig and explore more with one thing.** As with humans, I do not want to do zapping and try all the tools available.“ It is an “old-style“ approach, that most new generations might never understand in my living time.
 
 “It is really an experimental and utopian project, trying to **bring the computer closer to a human partner, with which you plan events, and try to realise and create incredible moments. You improvise, experiment, play.**“
 
