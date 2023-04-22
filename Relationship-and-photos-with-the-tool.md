@@ -11,7 +11,7 @@ The tool is my partner to play and perform and has “sadly“ become as one of 
 
 ***
 
-As I said in 2018 during the ICMC conference in Daegu, South Korea, to present my first article in English : 
+As I said in 2018 during the ICMC conference in Daegu, South Korea, to present my first article in english : 
 
 “**Live 4 Life** is not only a tool, but also **an approach that implies to limit myself to one open source tool**, trying to encourage DIY, that can be shared with everyone“ (a kind of ecological approach in terms of tools).
 
