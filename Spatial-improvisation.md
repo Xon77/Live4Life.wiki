@@ -12,6 +12,8 @@ Similar to the German poet **Friedrich Hölderlin**, I allow myself to multiply 
 
 **Due to my loneliness, I symbolically ally myself with other composers (like Bernard Parmegiani and Francis Dhomont), by re-exploiting and recycling their own compositions and sound materials, like a spatial DJ of modified electroacoustic samples. However, I do not belong to the electroacoustic community, who "sanctify" fixed, finished compositions above everything,  and I am not really considered by this community, since my co-creations / re-interpretations / improvisations are not considered as new interesting propositions by the acousmatic community, partly since they come from old, past compositions by other composers. I prefer working and learning from traditions or from the past.**
 
+As any novel can be a biography of its author, like the Charterhouse of Parma for Stendahl, by taking up Bernard Parmegiani and Francis Dhomont, I show the secrets, feelings and perceptions of my soul and my life. As the painter Basil Hallward says, any portrait painted with feeling is a portrait of the artist, not of the sitter or model.
+
 ***
 
 # Quotations :
