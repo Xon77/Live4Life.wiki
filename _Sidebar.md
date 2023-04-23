@@ -4,7 +4,7 @@
 * [Motivations behind _Live 4 Life_](https://github.com/Xon77/Live4Life/wiki/Motivations-behind-Live-4-Life)
   * [Personal context and questions](https://github.com/Xon77/Live4Life/wiki/Personal-context-and-questions)
   * [Spatial improvisation](https://github.com/Xon77/Live4Life/wiki/Spatial-improvisation)
-* [Spatial objectives](https://github.com/Xon77/Live4Life/wiki/Objectives)
+* [Spatial objectives](https://github.com/Xon77/Live4Life/wiki/Spatial-objectives)
 * [Spatial loudspeaker configurations](https://github.com/Xon77/Live4Life/wiki/Spatial-loudspeaker-configurations)
 * [Organising a database of sound files](https://github.com/Xon77/Live4Life/wiki/Organising-a-database-of-sound-files)
 * [GUI-views](https://github.com/Xon77/Live4Life/wiki/GUI-views)
