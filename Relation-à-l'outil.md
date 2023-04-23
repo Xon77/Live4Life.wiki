@@ -7,6 +7,8 @@ L'art brut peut être considéré comme le lieu par excellence de la perdition, 
 
 A la différence de l'art brut, ce projet s'en éloigne dans le sens où il a aussi comme objectif de communiquer avec le monde, de me rapprocher des autres via le jeu de la séduction et d'essayer de me faire un peu aimé des autres. Il s'en éloigne aussi dans son discours et sa transmission: bien qu'il ait été initié de façon autodidacte   grâce à l'aide de communauté en ligne, je suis plus ou moins proche de l'influence néfaste de la culture académique, dans lequel j'ai baigné. Il est aussi à la fois en dehors du pouvoir corrupteur du marché, bien qu'il soit contraint de baigner à l'intérieur. Enfin, il n'est pas brut dans le sens, où je reprends et retravaille mes créations avec le temps, qui sont souvent issues d'autres artistes ou penseurs.
 
+À l'instar de l'artiste Aloïse Corbaz, une des artistes préférées de Dubuffet en art brut, qui représente souvent des couples s'embrassant, qui évoque presque un seul visage, comme une fusion, mon énergie créatrice part souvent de cette même représentation idéale, idéalisée ou fantasmée.
+
 A l'instar de l'artiste Jill Gallieni, par la création, je fais le point avec la vie et mon rapport aux autres et ce projet constitue finalement des prières: "ce n'est pas que mon petit monde, ça commence par une prière pour moi, pour les personnes que j'aime beaucoup après, mais cela s'étend à une prière pour le monde."
 
 A l'instar de Julius Bockelt, qui dessine les vibrations des nuages éphémères et du cosmos de manière  magnifique, je dessine des vibrations sonores dans l'espace.
