@@ -34,8 +34,8 @@ Art brut can be considered as the place par excellence of perdition, where one g
 
 Unlike art brut, this project moves away from it in the sense that it also aims to communicate with the world, to bring me closer to others through the game of seduction and to try to make myself a little loved by others. He also moves away from it in his speech and his transmission: although he was initiated in a self-taught way thanks to the help of online community, I am more or less close to the harmful influence of the academic culture, in which I bathed. It is also both outside the corrupting power of the market, although it is forced to bathe within it. Finally, it is not raw in the sense that I take up and rework my creations over time, which often come from other artists or thinkers.
 
-Like the artist **Jill Gallieni**, through creation, I take stock of life and my relationship with others and this project ultimately constitutes prayers: "it's not just my little world, **it starts with a prayer for me, for the people I love very much afterwards, but it extends to a prayer for the world**."
+Like the artist **Aloïse Corbaz**, one of Dubuffet's favorite artists in art brut, who often represents **couples kissing, who almost evokes a single face, like a fusion**, my creative energy often starts from this same representation. ideal, idealized or fantasised.
 
-Like the artist **Aloïse Corbaz**, one of Dubuffet's favorite artists in art brut, who often represents **couples kissing, who almost evokes a single face, like a fusion**, my creative energy often starts from this same representation. ideal, idealized or fantasized.
+Like the artist **Jill Gallieni**, through creation, I take stock of life and my relationship with others and this project ultimately constitutes prayers: "it's not just my little world, **it starts with a prayer for me, for the people I love very much afterwards, but it extends to a prayer for the world**."
 
 Like **Julius Bockelt**, who draws the vibrations of ephemeral clouds and the cosmos in a magnificent way, **I try to draw sound vibrations in space**.
