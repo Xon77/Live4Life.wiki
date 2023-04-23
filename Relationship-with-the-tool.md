@@ -38,4 +38,4 @@ Like the artist **Aloïse Corbaz**, one of Dubuffet's favorite artists in art br
 
 Like the artist **Jill Gallieni**, through creation, I take stock of life and my relationship with others and this project ultimately constitutes prayers: "it's not just my little world, **it starts with a prayer for me, for the people I love very much afterwards, but it extends to a prayer for the world**."
 
-Like **Julius Bockelt**, who draws the vibrations of ephemeral clouds and the cosmos in a magnificent way, **I try to draw sound vibrations in space**.
+Like **Julius Bockelt**, who draws the vibrations of ephemeral clouds and the cosmos in a magnificent way, **I try to draw air / sound vibrations in space**.
