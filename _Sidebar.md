@@ -1,5 +1,6 @@
 ### **English version (in construction)**
 * [Home](https://github.com/Xon77/Live4Life/wiki)
+* [Photos](https://github.com/Xon77/Live4Life/wiki/Photos)
 * [Relationship with the tool](https://github.com/Xon77/Live4Life/wiki/Relationship-with-the-tool)
 * [Motivations behind _Live 4 Life_](https://github.com/Xon77/Live4Life/wiki/Motivations-behind-Live-4-Life)
   * [Spatial improvisation](https://github.com/Xon77/Live4Life/wiki/Spatial-improvisation)
