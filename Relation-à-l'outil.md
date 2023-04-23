@@ -11,4 +11,4 @@ A la différence de l'art brut, ce projet s'en éloigne dans le sens où il a au
 
 A l'instar de l'artiste Jill Gallieni, par la création, je fais le point avec la vie et mon rapport aux autres et ce projet constitue finalement des prières: "ce n'est pas que mon petit monde, ça commence par une prière pour moi, pour les personnes que j'aime beaucoup après, mais cela s'étend à une prière pour le monde."
 
-A l'instar de Julius Bockelt, qui dessine les vibrations des nuages éphémères et du cosmos de manière  magnifique, je dessine des vibrations sonores dans l'espace.
+A l'instar de Julius Bockelt, qui dessine les vibrations des nuages éphémères et du cosmos de manière  magnifique, j'essaie de dessiner des vibrations sonores dans l'espace.
