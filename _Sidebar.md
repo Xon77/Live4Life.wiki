@@ -24,6 +24,7 @@
 * [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
 
 ### **Version française (à venir)**
+* [Relation à l'outil](https://github.com/Xon77/Live4Life/wiki/Relation-à-l'outil)
 * [Improvisation spatiale](https://github.com/Xon77/Live4Life/wiki/Improvisation-spatiale)
 * [Contexte et questions personnels](https://github.com/Xon77/Live4Life/wiki/Contexte-et-questions-personnels)
 * [Configurations spatiales de haut-parleurs](https://github.com/Xon77/Live4Life/wiki/Configurations-spatiales-de-haut-parleurs)
