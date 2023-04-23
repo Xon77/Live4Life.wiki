@@ -7,7 +7,7 @@ In a way, they consider that the tool is just a means to create the final object
 But this remark is typical of an “acousmatic composer“ of fixed works, who thinks above all about the final work and has no regard for “mere tools“, using any to achieve his fixed goal. For traditional composers, works and tools are two distinct things. But **for an improviser, the relationship to the tool or instrument**, especially when he has been developing it personally for years and playing with it, and even if is not visible to the audience, **is just as important as the “unfinished, changing work“, which is constantly evolving with the improviser** (see reference to Friedrich Hölderlin in [Spatial improvisation](https://github.com/Xon77/Live4Life/wiki/Spatial-improvisation)).
 
 **For me, the work, the creator and the tool have become inseparable. 
-The tool is part of the creation and is my partner to play and perform. It has “sadly“ become as one of the only or unique rare members of my “family“, who will always be and stay with me.**
+The tool is part of the creation and is my partner to play and perform.** It has “sadly“ become as one of the only or unique rare members of my “family“, who will always be and stay with me.
 
 ***
 
