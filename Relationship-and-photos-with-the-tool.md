@@ -1,6 +1,6 @@
 
 
-# The relationship between the performer, the tool and the work
+# The relationship between the performer, the tool and the works
 
 Sometimes I have the remark or the insinuation when performing that we see **more the demonstration of a tool than the creation of a real work ?** 
 
