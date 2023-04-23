@@ -2,7 +2,7 @@
 
 # The relationship between the performer, the tool and the work
 
-Sometimes I have the remark or the insinuation when performing that we see **more the demonstration of a tool than the creation of a real work ?** In a way, they consider that the tool is just a means to create the final objective, the finished, fixed composition, or maybe that the performance realised is just a demonstration showing the possibilities of the tool without any kind of real affect or expression.
+Sometimes I have the remark or the insinuation when performing that we see **more the demonstration of a tool than the creation of a real work ?** In a way, they consider that the tool is just a means to create the final objective, the finished, fixed composition, or maybe that the performance realised is just a demonstration showing the possibilities of the tool without feeling any kind of real affect or expression.
 
 This remark is typical of an “acousmatic composer“ of fixed works, who thinks above all about the final work and has no regard for “mere tools“, using any to achieve his fixed goal. But **for an improviser, the relationship to the tool**, especially when he has been developing it personally for years and playing with it, **is just as important as the “unfinished, changing work“, which is constantly evolving with the improviser** (see reference to Friedrich Hölderlin in [Spatial improvisation](https://github.com/Xon77/Live4Life/wiki/Spatial-improvisation)).
 
