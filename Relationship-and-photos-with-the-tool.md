@@ -21,7 +21,7 @@ As I said in 2018 during the ICMC conference in Daegu, South Korea, to present m
 
 “This relationship with this tool is a little bit **like the relationship with a human partner, a lover. You try to stick to a person all your life. Sometimes, you love it, sometimes you hate it. But you never abandon. You try to stick to it, take the time in order to dig and explore more with one thing.** As with humans, I do not want to do zapping and try all the tools available.“ It is an “old-style“ approach, that most new generations might never understand in my living time.
 
-“It is really an experimental and utopian project, trying to **bring the computer closer to a human partner, with which you plan events, and try to realise and create incredible moments. You develop, experiment, improvise and play.**“
+“It is really an **experimental and utopian project**, trying to **bring the computer closer to a human partner, with which you plan events, and try to realise and create incredible moments. You develop, experiment, improvise and play.**“
 
 ***
 
