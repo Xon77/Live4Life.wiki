@@ -36,6 +36,6 @@ Unlike art brut, this project moves away from it in the sense that it also aims 
 
 Like the artist **Aloïse Corbaz**, one of Dubuffet's favorite artists in art brut, who often represents **couples kissing, who almost evokes a single face, like a fusion**, my creative energy often starts from this same representation, ideal, idealised or fantasised.
 
-Like the artist **Jill Gallieni**, through creation, I take stock of life and my relationship with others and this project ultimately constitutes prayers: "it's not just my little world, **it starts with a prayer for me, for the people I love very much afterwards, but it extends to a prayer for the world**."
+Like the artist **Jill Gallieni**, through creation, I take stock of life and my relationship with others and this project ultimately constitutes prayers : “it's not just my little world, **it starts with a prayer for me, for the people I love very much afterwards, but it extends to a prayer for the world**.“
 
 Like **Julius Bockelt**, who draws the vibrations of ephemeral clouds and the cosmos in a magnificent way, **I try to draw air / sound vibrations in space**.
