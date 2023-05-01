@@ -34,9 +34,11 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 ***
 
-# Citations diverses sur l'art, l'amour, les principes et l'engagement...:
+# Citations diverses sur la vie, l'art, l'amour, les principes et l'engagement...:
 
-« Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives. » _Joseph Beuys_
+« Rendre la fin d'un film décevante, est une question de goût ou d’équilibre artistique. On se confronte au choix de renforcer l’illusion, ce que le mélodrame facilite, ou au choix de refléter ce que l’on perçoit de la vie. Dans un mélodrame, tous les problèmes du monde, tous les désastres arrivent aux protagonistes pour au final vous montrer que le monde est un endroit bienveillant et juste. Et chaque épreuve, chaque malheur renforcent cette croyance. Mais la tragédie, ou l’honnêteté, qui tend à être plus réaliste que le mélodrame, peut vous laisser avec un sentiment de désespoir. La formule qui consiste à vous montrer le monde sous un autre jour n’a pas grand mérite à moins de ne faire que du divertissement. » _Stanley Kubrick_
+
+« Chaque être humain est un artiste, un être de liberté, appelé à participer à la transformation et au remodelage des conditions, de la pensée et des structures qui façonnent et informent nos vies. » _Joseph Beuys_
 
 « Aucune institution n’émancipe les gens... L'esprit critique, on se l'apprend soi-même, à travers ce que l'on voit, ce que l'on juge, ou expérimente. » _Jacques Rancière_
 
