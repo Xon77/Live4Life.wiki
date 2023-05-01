@@ -4,7 +4,7 @@
 
 Each improvisation with a different spatial setup is different and cannot be reproduced (partly due to channel-based spatialisations).
 
-As James Yorke says in its chaos theory, we must be ready to change our plans at any time: “In life, it is important to be flexible. I don't plan things anymore. I prefer to discover them.“
+As James Yorke also says in its chaos theory, we must be ready to change our plans at any time: “In life, it is important to be flexible. I don't plan things anymore. I prefer to discover them.“
 
 **Fixed compositions do not interest me no longer, since they do not integrate or represent the risk and ephemeral character of Life...**
 
