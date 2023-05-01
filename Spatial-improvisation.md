@@ -8,7 +8,7 @@ As James Yorke also says in its chaos theory, we must be ready to change our pla
 
 **Fixed compositions do not interest me no longer, since they do not integrate or represent the risk and ephemeral character of Life...**
 
-Improvisation is also a way of creating and destroying creation, as time passes, just like in life. Few artists have destroyed or erased their own creations. Joan Miro did it with his burnt canvases or tapestries. Similarly, at the College of Architects of Catalonia, just below the Picasso frieze, Joan Miro played street artists, painting on the entire glazed surface of the building, and 3 days later, he proceeded to the public destruction of his work.
+Improvisation is also a way of creating and destroying creation, as time goes by, just like in life. Few artists have destroyed or erased their own creations. Joan Miro did it with his burnt canvases or tapestries. Similarly, at the College of Architects of Catalonia, just below the Picasso frieze, Joan Miro played the street artist, painting on the entire glazed surface of the building, and 3 days later, he proceeded to the public destruction of his work.
 
 Similar to the German poet **Friedrich Hölderlin, I allow myself to multiply sketches and rework creations made a long time ago**. In opposition to the majority of compositions of the acousmatic world, I accept the **unfinished form**. I no longer feel obliged to finish a creation definitively and no longer wish to do so, as life is an unfinished form. I can thus **leave fragments as they are**, quite simply because there is something fragmented, broken in my perception, like Friedrich Hölderlin.
 
