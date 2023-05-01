@@ -133,3 +133,9 @@ Si elle n'est plus en vie ou quoiqu'il en soit, d'autres mots ne sauraient le gu
 **On n’aime pas la vie elle-même. On aime des lieux, des animaux, des gens, des souvenirs, la littérature, la musique. Et parfois, on rencontre une personne qui a besoin de tout l’amour qu’on a à offrir. »**
 
 Tentative de réponse momentanée : Sans cette dernière partie, un véritable amour avec une personne, la vie n'a pas vraiment de sens pour moi si je ne peux partager l'intimité avec une personne. Et, plus le temps passe sans cette rencontre, plus on s'essouffle. Seules les personnes seules depuis des temps immémoriaux sans une réelle famille peuvent comprendre cela. C'est aussi la raison pour laquelle j'ai commencé ce projet de vie, car je me serais sûrement adapté à ce putain de monde commercial avec cette rencontre, comme la majorité des gens. Il est maintenant trop tard.
+
+3. Issu du livre _Clair de femme_ de Romain Gary : 
+
+**Je songe souvent à ce que nous serions devenus si nous ne nous étions pas rencontrés [...] Il y a tant d'hommes et de femmes qui se ratent ! Qu'est ce qu'ils deviennent ? De quoi vivent ils ? C'est terriblement injuste. Il me semble que si je ne t'avais pas connu, j'aurais passé ma vie à te haïr.** - C'est justement pourquoi tu vois tant de gens haineux. Tu vois plein de gens qui haïssent tous ceux qu'ils n'ont pas rencontrés, c'est même ce qu'on appelle l'amitié entre les peuples.
+
+Tentative de réponse momentanée : Pour ne pas avoir eu la chance de chance de rencontrer un amour durable sur plusieurs années (si cela n'arrive prochainement, il sera trop tard), je haïrai la vie pour ce qu'elle m'a offert ou infligé. J'ai fait ce que j'ai pu malgré ma timidité, mais je ne la remercierai jamais de m'avoir endurci dans la solitude au lieu de m'attendrir dans l'intimité à deux.
