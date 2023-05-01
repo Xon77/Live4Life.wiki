@@ -102,7 +102,7 @@ Cette radicalité dans la recherche et création, en utilisant pratiquement excl
 Enfin, je finirai de la même manière que le fait Lewis (2018, p. 128) dans son article _Why do we want our computers to improvise ?_, en citant Arnold Davidson :
 « What we say about human / computer interaction is all too frequently dictated by an already determinate picture of the boundaries of the possible and the impossible. [...] When one is pushed to go beyond already established models of intelligibility and habitual practices of the self, when one searches for new forms of self and of social intelligibility, new modes of freedom, the improvisatory way of life assumes not only all of its ethico-political force, but also all of its very real risks of unintelligibility and self-collapse. »
 
-La solitude qui m'a fait commencer ce projet sera peut-être aussi la cause de sa fin. Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon « amour » éventuel, c'est de pouvoir dire au crépuscule de ma vie, à l'instar de Daniel Pennac, qui poursuit dans ses livres la saga de la famille Malausaine depuis 40 ans : « Je ne m'attendais pas à ce que cela dure, comme dure une vie. » 
+**La solitude qui m'a fait commencer ce projet sera peut-être aussi la cause de sa fin. Ceci dit, ce que je me souhaite pour le futur aussi bien pour ce projet que mon « amour » éventuel, c'est de pouvoir dire au crépuscule de ma vie, à l'instar de Daniel Pennac, qui poursuit dans ses livres la saga de la famille Malausaine depuis 40 ans : « Je ne m'attendais pas à ce que cela dure, comme dure une vie. »**
 
 J'aimerais (ou aurais aimé) pouvoir former un couple à l'instar de Louis Aragon et Elsa Triolet et inventer et lui déclarer mon amour de manière similaire à ce poème : 
 
