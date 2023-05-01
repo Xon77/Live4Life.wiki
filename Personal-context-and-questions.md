@@ -92,7 +92,7 @@ This radicalism in research and creation, using SuperCollider almost exclusively
 
 Finally, I will end in the same way as Lewis (2018, p. 128) does in his article _Why do we want our computers to improvise ?_, quoting Arnold Davidson : “What we say about human / computer interaction is all too frequently dictated by an already determine picture of the boundaries of the possible and the impossible. [...] When one is pushed to go beyond already established models of intelligibility and habitual practices of the self, when one searches for new forms of self and of social intelligibility, new modes of freedom, the improvisatory way of life assumes not only all of its ethico-political force, but also all of its very real risks of unintelligibility and self-collapse.“
 
-The loneliness that made me start this project will perhaps also be the cause of its end. That said, what I wish for myself for the future, both for this project and for my eventual "love", is to be able to say at the twilight of my life, like Daniel Pennac, who continues in his books the saga of the Malausaine family for 40 years: “I didn't expect it to last, as a lifetime lasts.“
+**The loneliness that made me start this project will perhaps also be the cause of its end. That said, what I wish for myself for the future, both for this project and for my eventual "love", is to be able to say at the twilight of my life, like Daniel Pennac, who continues in his books the saga of the Malausaine family for 40 years: “I didn't expect it to last, as a lifetime lasts.“**
 
 I would like (or would have liked) to be able to form a couple like Louis Aragon and Elsa Triolet and invent and declare my love to her in a similar way to this poem :
 
