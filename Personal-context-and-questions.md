@@ -122,7 +122,7 @@ Attempted momentary response : If the person is still alive, a heart could somet
 
 Attempted momentary response : Without this last part, a real love with a person, life has no real meaning to me without sharing intimacy with a person. And, the more the time goes by without this meeting, the more you get out of breath. Only people who have been alone since time immemorial without a real family can understand that. This is also the reason why I started this life project, because I would surely have adapted to this fucking business world with this meeting, like most people. It is now too late.
 
-3. From the book _Clair de femme_ by Romain Gary:
+3. From the book _Clair de femme_ by Romain Gary :
 
 **“I often think about what we would have become if we hadn't met [...] There are so many men and women who miss each other! What do they become ? What do they live on ? It is terribly unfair. It seems to me that if I hadn't known you, I would have spent my life hating you.** - That's exactly why you see so many hateful people. You see a lot of people who hate everyone they haven't met, it's even what we call friendship between peoples. »
 
