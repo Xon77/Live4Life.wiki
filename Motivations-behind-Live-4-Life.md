@@ -43,7 +43,7 @@ On the grave of Karl Marx, there is the following epitaph: **“The philosophers
 
 ## Importance of social engagement of an artist : Share and give everything you can
 
-Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance or its way of creating. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the same way. I no longer seek the intelligence or the beauty of what artists do, but their goodness, generosity or example for the world.
+Once, I heard an engineer artist, telling that he does not care about what the audience thinks about its performance or its way of creating. This vision of an artist only preoccupied by its sonic world or expression, with no real engagement for the society in its art, does not interest me in the same way. **I no longer seek the intelligence or the beauty of what artists do, but their goodness, generosity or example for the world.**
 
 According to Jacques T. Godbout, “**the work of art is a gift because the gift, [...] is what confirms to one another that we are not things**”. 
 * **How then to express this gift in music, electronic performance or digital art ?** 
