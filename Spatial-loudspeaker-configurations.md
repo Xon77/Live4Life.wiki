@@ -34,6 +34,7 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 
 I apply relatively the same logic of loudspeaker assignation order as the spatial specialist, developer and composer Jean-Marc Duchenne as explained in [this Facebook post](https://www.facebook.com/permalink.php?story_fbid=pfbid0B9FDNiiuejkBSXVq1zSYb6b62P2WFYg3eSU5NaCKzw7WNcFpXWcoGRJP6WEGhbfHl&id=100010813517804) : 
 **series clockwise + from bottom to top + from outside to inside**.
+
 Examples of loudspeaker assignation order can be seen in [representations of zones of loudspeakers for domes at Université de Montréal] (https://github.com/Xon77/Live4Life/wiki/Spatial-modules#-example-of-zone-placement-for-16-loudspeaker-setup-in-hexagram-at-université-de-montréal-) in a later section or below with the dome Hexagram at Université du Québec in Montréal.
 
 ***
