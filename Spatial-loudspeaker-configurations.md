@@ -32,6 +32,8 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 - circular trajectories with equal-power panning with adjacent loudspeakers, 
 - or static positions rotating (at each new event towards the adjacent loudspeaker).
 
+I apply relatively the same logic of loudspeaker assignation order as the spatial specialist, developer and composer Jean-Marc Duchenne as explained in [this Facebook post](https://www.facebook.com/permalink.php?story_fbid=pfbid0B9FDNiiuejkBSXVq1zSYb6b62P2WFYg3eSU5NaCKzw7WNcFpXWcoGRJP6WEGhbfHl&id=100010813517804) : series clockwise + from bottom to top + from outside to inside.
+
 ***
 
 # Loudspeaker configuration example of the 32-loudspeaker dome from Hexagram at UQAM
