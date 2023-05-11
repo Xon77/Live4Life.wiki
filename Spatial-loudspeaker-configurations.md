@@ -38,7 +38,7 @@ I apply relatively the same logic of loudspeaker assignation order as the spatia
 
 # Loudspeaker configuration example of the 32-loudspeaker dome from Hexagram at UQAM
 
-In the first image, the figures within circles show the initial assignation of loudspeakers towards the RME MADI sound card on four different height levels. The figures within circles show my own assignation within the spatial performance tool Live 4 Life in Supercollider, from Left to right and from bottom to top (in spiral) as previously said.
+In the first image, the figures within circles show the initial assignation of loudspeakers towards the RME MADI sound card on four different height levels. The figures within circles show my own assignation within the spatial performance tool Live 4 Life in Supercollider, as previously said : **from Left to right and from bottom to top (in spiral)**.
 <img width="968" alt="PlanDome_Hexagram" src="https://github.com/Xon77/Live4Life/assets/1010040/3ab39b82-df69-466d-975d-38c39e00b33e">
 
 The second image shows the necessary matrix within TotalMix to match the initial assignation with my own assignation within SuperCollider.
