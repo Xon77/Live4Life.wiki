@@ -29,7 +29,7 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 # Loudspeaker assignation order
 
 **Loudspeaker assignation order is from Left to right and from bottom to top (in spiral)**, in order that some some spatial algorithms have some logic, like : 
-- circular trajectories with equal-power panning with adjacent loudspeakers 
+- circular trajectories with equal-power panning with adjacent loudspeakers, 
 - or static positions rotating (at each new event towards the adjacent loudspeaker).
 
 ***
