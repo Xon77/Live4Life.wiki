@@ -32,13 +32,15 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 - circular trajectories with equal-power panning with adjacent loudspeakers, 
 - or static positions rotating (at each new event towards the adjacent loudspeaker).
 
-I apply relatively the same logic of loudspeaker assignation order as the spatial specialist, developer and composer Jean-Marc Duchenne as explained in [this Facebook post](https://www.facebook.com/permalink.php?story_fbid=pfbid0B9FDNiiuejkBSXVq1zSYb6b62P2WFYg3eSU5NaCKzw7WNcFpXWcoGRJP6WEGhbfHl&id=100010813517804) : series clockwise + from bottom to top + from outside to inside.
+I apply relatively the same logic of loudspeaker assignation order as the spatial specialist, developer and composer Jean-Marc Duchenne as explained in [this Facebook post](https://www.facebook.com/permalink.php?story_fbid=pfbid0B9FDNiiuejkBSXVq1zSYb6b62P2WFYg3eSU5NaCKzw7WNcFpXWcoGRJP6WEGhbfHl&id=100010813517804) : 
+**series clockwise + from bottom to top + from outside to inside**.
 
 ***
 
 # Loudspeaker configuration example of the 32-loudspeaker dome from Hexagram at UQAM
 
-In the first image, the figures within circles show the initial assignation of loudspeakers towards the RME MADI sound card on four different height levels. The figures within circles show my own assignation within the spatial performance tool Live 4 Life in Supercollider, as previously said : **from Left to right and from bottom to top (in spiral)**.
+In the first image, the figures within circles show the initial assignation of loudspeakers towards the RME MADI sound card on four different height levels. The figures within circles show my own assignation within the spatial performance tool Live 4 Life in Supercollider, as previously said : 
+**from Left to right and from bottom to top (in spiral)**.
 <img width="968" alt="PlanDome_Hexagram" src="https://github.com/Xon77/Live4Life/assets/1010040/3ab39b82-df69-466d-975d-38c39e00b33e">
 
 The second image shows the necessary matrix within TotalMix to match the initial assignation with my own assignation within SuperCollider.
