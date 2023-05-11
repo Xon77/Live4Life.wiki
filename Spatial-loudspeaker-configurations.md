@@ -36,6 +36,10 @@ Spatial configurations are defined in variable ~numChannelsConfig within initial
 
 # Loudspeaker configuration example of the 32-loudspeaker dome from Hexagram at UQAM
 
+<img width="968" alt="PlanDome_Hexagram" src="https://github.com/Xon77/Live4Life/assets/1010040/3ab39b82-df69-466d-975d-38c39e00b33e">
+
+<img width="1142" alt="Affectation_CarteSon_Hexagram" src="https://github.com/Xon77/Live4Life/assets/1010040/f26dae86-aa7d-459d-a6a1-d7f17c198f47">
+
 ***
 
 # Why do I now prefer quadraphony ?
