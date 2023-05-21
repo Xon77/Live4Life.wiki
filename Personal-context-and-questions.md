@@ -56,11 +56,11 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 “We only need morality for lack of love.” _André Comte Sponville_
 
-”Love does not want duration; It wants the instant and eternity.” _Friedrich Nietzsche_
+**”Love does not want duration; It wants the instant and eternity.”** _Friedrich Nietzsche_
 
-"I believe that love always goes hand in hand with love, you can't love on your own, I don't believe in that, I don't believe in desperate loves that we experience alone. He loved me so much that I had to love him, he wanted me so much that I had to want him. It's not possible to love someone who doesn't like you at all, who totally annoys you, I don't believe in that.” _Marguerite Duras_ in _The Material Life_
+**"I believe that love always goes hand in hand with love, you can't love on your own, I don't believe in that, I don't believe in desperate loves that we experience alone. He loved me so much that I had to love him, he wanted me so much that I had to want him. It's not possible to love someone who doesn't like you at all, who totally annoys you, I don't believe in that.”** _Marguerite Duras_ in _The Material Life_
 
-”What is the absoluteness of principles worth if it is to the detriment of simple humanity, common sense, gentleness, compassion?" _André Comte Sponville_
+”What is the absoluteness of principles worth if it is to the detriment of simple humanity, common sense, gentleness, compassion ?" _André Comte Sponville_
 
 “There are two sets of principles. The principles of power and privilege and the principles of truth and justice. If you run after power and privilege, it will always be at the expense of truth and justice.” _Noam Chomsky_
 
