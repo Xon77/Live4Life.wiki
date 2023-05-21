@@ -140,7 +140,7 @@ Attempted momentary response : For hyper-sensitive people for whom love is essen
 
 4. From the book _You'll never know how much I love you_ by Daniel Prévost:
 
-**“I am alone and I would like to be two.“**
+**“I am alone and I would like to be two.“
 
 Self-realisation or the desire to be together as two ?** In contrast to Daniel Prévost, two other visions preferring solitude :
 
