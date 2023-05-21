@@ -141,3 +141,9 @@ Tentative de réponse momentanée : Sans cette dernière partie, un véritable a
 **« Je songe souvent à ce que nous serions devenus si nous ne nous étions pas rencontrés [...] Il y a tant d'hommes et de femmes qui se ratent ! Qu'est ce qu'ils deviennent ? De quoi vivent ils ? C'est terriblement injuste. Il me semble que si je ne t'avais pas connu, j'aurais passé ma vie à te haïr.** - C'est justement pourquoi tu vois tant de gens haineux. Tu vois plein de gens qui haïssent tous ceux qu'ils n'ont pas rencontrés, c'est même ce qu'on appelle l'amitié entre les peuples. »
 
 Tentative de réponse momentanée : Pour les personnes hyper-senssibles pour qui l'amour est essentiel, ils deviennent des morts vivant. A ce jour, j'ai vécu grace à ce projet de création spatiale. Mais le jour ou cela s'arrêtera, ma vie s'arrêtera aussi si je suis toujours seul. Je ne vieillirai pas dans la solitude et sans argent dans ce monde capitaliste. J'ai suffisamment vécu la solitude (amoureuse) dans ma vie. Les opportunités de rencontre de la vie décideront de la fin de ma vie. Pour ne pas avoir eu la chance de rencontrer un amour durable sur plusieurs années (si cela n'arrive prochainement, il sera trop tard), je haïrai la vie pour ce qu'elle m'a offert ou infligé. J'ai fait ce que j'ai pu malgré ma timidité, mais je ne la remercierai jamais de m'avoir endurci dans la solitude au lieu de m'attendrir dans l'intimité à deux.
+
+4. Issu du livre _Tu ne sauras jamais combien je t’aime_ de Daniel Prévost : 
+
+**« Je suis seul et je voudrais être deux. »
+
+Réalisation soi-même ou ensemble à deux ?
