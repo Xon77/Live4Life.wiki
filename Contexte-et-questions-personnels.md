@@ -50,7 +50,7 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 « Aimons la goutte qui fait déborder le vase. C'est grâce à elle que commence le changement. » _Inconnu_
 
-« La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais : Dieu merci! » _Albert Einstein_
+« La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais : Dieu merci ! » _Albert Einstein_
 
 « Nous n'avons besoin de morale que faute d'amour. » _André Comte Sponville_
 
