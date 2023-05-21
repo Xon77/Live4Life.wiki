@@ -40,6 +40,8 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 « De la mort nait la vie. Le manque suscite l'espoir. Et l'attente augmente le plaisir à venir. La mort libère notre enveloppe terrestre des scories qui l'ont rendu inapte à accéder au ciel et à la vie immortelle. » _Caspar David Friedrich_
 
+« Vous me dites misanthrope, car j'évite la compagnie des hommes. Vous faites erreur. J'aime le monde. Mais pour ne pas haïr les gens, je m'abstiens de les fréquenter. » _Caspar David Friedrich_
+
 « Chaque être humain est un artiste, un être de liberté, appelé à participer à la transformation et au remodelage des conditions, de la pensée et des structures qui façonnent et informent nos vies. » _Joseph Beuys_
 
 « Aucune institution n’émancipe les gens... L'esprit critique, on se l'apprend soi-même, à travers ce que l'on voit, ce que l'on juge, ou expérimente. » _Jacques Rancière_
