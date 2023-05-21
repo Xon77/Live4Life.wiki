@@ -138,7 +138,7 @@ Attempt at a momentary response : Without this last part, a real love with a per
 
 Attempt at a momentary response : For hyper-sensitive people for whom love is essential, they become living dead. To this day, I have lived thanks to this spatial creation project. But the day it stops, my life will stop too if I'm still alone. I will not grow old in solitude and without money in this capitalist world. I have experienced intimate loneliness (without a lover) enough in my life. Life meeting opportunities will decide of my life end. For not having had the chance to find a lasting love over several years (if it does not happen soon, it will be too late), I will hate life for what it has offered or inflicted on me. I did what I could in spite of my shyness, but I will never thank life for having toughened me up in solitude instead of softening me in the intimacy of two.
 
-4. From the book _You'll never know how much I love you_ by Daniel Prévost:
+4. From the book _You'll never know how much I love you_ by Daniel Prévost :
 
 **“I am alone and I would like to be two.“**
 
