@@ -42,6 +42,8 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 « Vous me dites misanthrope, car j'évite la compagnie des hommes. Vous faites erreur, j'aime le monde. Mais pour ne pas haïr les gens, je m'abstiens de les fréquenter. » _Caspar David Friedrich_
 
+« La mission du peintre n'est pas de représenter fidèlement l'air, l'eau, les rochers ou les arbres. Ce qui doit se refléter dans son œuvre, ce sont son âme et ses sentiments. » _Caspar David Friedrich_
+
 « Chaque être humain est un artiste, un être de liberté, appelé à participer à la transformation et au remodelage des conditions, de la pensée et des structures qui façonnent et informent nos vies. » _Joseph Beuys_
 
 « Aucune institution n’émancipe les gens... L'esprit critique, on se l'apprend soi-même, à travers ce que l'on voit, ce que l'on juge, ou expérimente. » _Jacques Rancière_
