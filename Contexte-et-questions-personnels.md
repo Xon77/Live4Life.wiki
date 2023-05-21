@@ -146,4 +146,4 @@ Tentative de réponse momentanée : Pour les personnes hyper-senssibles pour qui
 
 **« Je suis seul et je voudrais être deux. »**
 
-Réalisation soi-même ou ensemble à deux ?
+Réalisation de soi-même ou ensemble à deux ?
