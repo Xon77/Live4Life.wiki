@@ -134,6 +134,17 @@ Attempted momentary response : Without this last part, a real love with a person
 
 3. From the book _Clair de femme_ by Romain Gary :
 
-**“I often think about what we would have become if we hadn't met [...] There are so many men and women who miss each other ! What do they become ? What do they live on ? It is terribly unfair. It seems to me that if I hadn't known you, I would have spent my life hating you.** - That's exactly why you see so many hateful people. You see a lot of people who hate everyone they haven't met, it's even what we call friendship between peoples. »
+**“I often think about what we would have become if we hadn't met [...] There are so many men and women who miss each other ! What do they become ? What do they live on ? It is terribly unfair. It seems to me that if I hadn't known you, I would have spent my life hating you.** - That's exactly why you see so many hateful people. You see a lot of people who hate everyone they haven't met, it's even what we call friendship between peoples.“
 
 Attempted momentary response : For hyper-sensitive people for whom love is essential, they become living dead. To this day, I have lived thanks to this spatial creation project. But the day it stops, my life will stop too if I'm still alone. I will not grow old in solitude and without money in this capitalist world. I have experienced intimate loneliness (without a lover) enough in my life. Life meeting opportunities will decide of my life end. For not having had the chance to find a lasting love over several years (if it does not happen soon, it will be too late), I will hate life for what it has offered or inflicted on me. I did what I could in spite of my shyness, but I will never thank life for having toughened me up in solitude instead of softening me in the intimacy of two.
+
+4. From the book _You'll never know how much I love you_ by Daniel Prévost:
+“I am alone and I would like to be two.“
+
+Self-realisation or the desire to be together as two ? In contrast to Daniel Prévost, two other visions preferring solitude:
+
+A. In a letter to her husband announcing her break-up, Anna-Eva Bergman wrote: “I think this is the most difficult letter I have ever had to write. It will not please you, but it must. It is obvious that I cannot do otherwise, so we must separate. You will be relieved to know that it is not because of another man. The reasons lie elsewhere and you know them. First of all, this feeling of dependence on my mother, you know how much she made me suffer. So I have to try to make my own way in this world and I will. I have recovered and I have the strength I need. But for that, I have to be free and alone, to have time and not housework or taking care of others, but to only take care of my work and have time to rest. It has been a terrible time for me to come to this conclusion. But, nothing can be done about it, I have to and I want to be alone.“
+
+B. “I need to be alone and know that I am alone to look at nature, to feel it fully. I must surrender to what surrounds me, unite with the clouds and rocks to be what I am.“ _Caspar David Friedrich_
+
+Attempt at a momentary response: I am definitely in line with Daniel Prévost. I can understand the need for solitude, but in its extreme form, it can also become the loss of self for some individuals. I don't have a priority and absolute love for art, I would always prefer that of a person. If I tried to create this spatial performance tool, it is partly to fill this void in my existence, of a presence, of a reciprocal and intimate love. The ideal is of course to know and experience both: the love of art and of a person. But, if both cannot be experienced, or at least one of them can continue, life will stop for me.
