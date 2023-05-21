@@ -38,7 +38,7 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 « Rendre la fin d'un film décevante, est une question de goût ou d’équilibre artistique. On se confronte au choix de renforcer l’illusion, ce que le mélodrame facilite, ou au choix de refléter ce que l’on perçoit de la vie. Dans un mélodrame, tous les problèmes du monde, tous les désastres arrivent aux protagonistes pour au final vous montrer que le monde est un endroit bienveillant et juste. Et chaque épreuve, chaque malheur renforcent cette croyance. Mais la tragédie, ou l’honnêteté, qui tend à être plus réaliste que le mélodrame, peut vous laisser avec un sentiment de désespoir. La formule qui consiste à vous montrer le monde sous un autre jour n’a pas grand mérite à moins de ne faire que du divertissement. » _Stanley Kubrick_
 
-« De la mort nait la vie. Le manque suscite l'espoir. Et l'attente augmente le plaisir à venir. La mort libère notre enveloppe terrestre des scories qui l'ont rendu inapte à accéder au ciel et à la vie immortelle.» _Caspar David Friedrich_
+« De la mort nait la vie. Le manque suscite l'espoir. Et l'attente augmente le plaisir à venir. La mort libère notre enveloppe terrestre des scories qui l'ont rendu inapte à accéder au ciel et à la vie immortelle. » _Caspar David Friedrich_
 
 « Chaque être humain est un artiste, un être de liberté, appelé à participer à la transformation et au remodelage des conditions, de la pensée et des structures qui façonnent et informent nos vies. » _Joseph Beuys_
 
