@@ -34,7 +34,7 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 ***
 
-# Citations diverses sur la vie, la mort, l'art, l'amour, les principes, l'engagement et l'absolu...:
+# Citations diverses sur la vie, la mort, l'amour, l'art, les principes, l'engagement et l'absolu...:
 
 « Rendre la fin d'un film décevante, est une question de goût ou d’équilibre artistique. On se confronte au choix de renforcer l’illusion, ce que le mélodrame facilite, ou au choix de refléter ce que l’on perçoit de la vie. Dans un mélodrame, tous les problèmes du monde, tous les désastres arrivent aux protagonistes pour au final vous montrer que le monde est un endroit bienveillant et juste. Et chaque épreuve, chaque malheur renforcent cette croyance. Mais la tragédie, ou l’honnêteté, qui tend à être plus réaliste que le mélodrame, peut vous laisser avec un sentiment de désespoir. La formule qui consiste à vous montrer le monde sous un autre jour n’a pas grand mérite à moins de ne faire que du divertissement. » _Stanley Kubrick_
 
