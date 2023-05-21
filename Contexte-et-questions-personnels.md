@@ -44,6 +44,8 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 « La mission du peintre n'est pas de représenter fidèlement l'air, l'eau, les rochers ou les arbres. Ce qui doit se refléter dans son œuvre, ce sont son âme et ses sentiments. » _Caspar David Friedrich_
 
+« Mais pour expliquer pourquoi je pars et pourquoi on devient artiste, il faut aller plus en profondeur et tenter de déterminer pourquoi l'art existe et quelle est sa mission. Aujourd'hui comme hier et comme toujours, les artistes ont la même vocation : montrer aux hommes quelque chose qu'ils ne savent ou ne connaissent pas, mais qu'ils devraient savoir et connaître. » _Anna-Eva Bergman_
+
 « Chaque être humain est un artiste, un être de liberté, appelé à participer à la transformation et au remodelage des conditions, de la pensée et des structures qui façonnent et informent nos vies. » _Joseph Beuys_
 
 « Aucune institution n’émancipe les gens... L'esprit critique, on se l'apprend soi-même, à travers ce que l'on voit, ce que l'on juge, ou expérimente. » _Jacques Rancière_
