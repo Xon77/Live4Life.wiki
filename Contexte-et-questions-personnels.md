@@ -144,6 +144,6 @@ Tentative de réponse momentanée : Pour les personnes hyper-senssibles pour qui
 
 4. Issu du livre _Tu ne sauras jamais combien je t’aime_ de Daniel Prévost : 
 
-**« Je suis seul et je voudrais être deux. »
+**« Je suis seul et je voudrais être deux. »**
 
 Réalisation soi-même ou ensemble à deux ?
