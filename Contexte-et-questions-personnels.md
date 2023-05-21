@@ -155,9 +155,11 @@ Tentative de réponse momentanée : Pour les personnes hyper-senssibles pour qui
 **« Je suis seul et je voudrais être deux. »**
 
 Réalisation de soi-même ou ensemble à deux ?
-Par contraste, deux autres visions préférant la solitude :
+À l'inverse de Daniel Prévost, deux autres visions préférant la solitude :
  
 A. Dans une lettre à son mari pour annoncer sa rupture, Anna-Eva Bergman écrit :
 « Je pense que c'est la lettre la plus difficile que je n'ai jamais dû écrire. Elle ne te fera pas plaisir, mais il le faut. Il est évident que je ne puis faire autrement, donc nous devons nous séparer. Tu seras soulagé d'apprendre que ce n'est pas à cause d'un autre homme. Les raisons se trouvent ailleurs et tu les connais. Tout premièrement, cette sensation de dépendance à ma mère, tu sais bien à quel point, elle m'a fait souffrir. Je dois donc tenter de faire ma route seule dans ce monde et je vais y arriver. Je me suis rétablie et j'ai récupéré la force nécessaire. Mais pour cela, je dois être libre et seule, avoir du temps et non des devoir ménagers ou m'occuper des autres, mais m'occuper uniquement de mon travail avoir du temps pour me reposer. Ca a été une période terrible pendant laquelle je suis arrivée à cette conclusion. Mais, rien n'y fait, je dois et je veux être seule. »
 
 B. « Je dois rester seul et savoir que je suis seul pour regarder la nature, la sentir pleinement. Je dois m'abandonner à ce qui m'entoure, m'unir aux nuages et aux rochers pour être ce que je suis. » _Caspar David Friedrich_
+
+Tentative de réponse momentanée : Je suis définitivement dans la lignée de Daniel Prévost. Je peux comprendre le besoin solitude, mais dans son extrême, elle peut aussi devenir la perte de soi-même pour certains individus. Je n'ai pas un amour prioritaire et absolu pour l'art, j'aurais toujours préféré celui d'une personne. Si j'ai tenté de créer cet outil de performance spatial, c'est en partie pour combler ce vide dans mon existence, d'une présence, d'un amour réciproque et intime. L'idéal est bien sûr de connaître et d'expérimenter les deux : l'amour de l'art et d'une personne. Mais, si les deux ne peuvent être expérimenter ou du moins un des deux qui puisse continuer, la vie s'arrête.
