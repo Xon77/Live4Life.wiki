@@ -60,11 +60,11 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 « Nous n'avons besoin de morale que faute d'amour. » _André Comte Sponville_
 
-« L'amour ne veut pas la durée; il veut l'instant et l'éternité. » _Friedrich Nietzsche_
+**« L'amour ne veut pas la durée; il veut l'instant et l'éternité. »** _Friedrich Nietzsche_
 
-« Je crois que l'amour va toujours de pair avec l'amour, on ne peut pas aimer tout seul de son côté, je n'y crois pas à ça, je ne crois pas aux amours désespérées qu'on vit solitairement.
+**« Je crois que l'amour va toujours de pair avec l'amour, on ne peut pas aimer tout seul de son côté, je n'y crois pas à ça, je ne crois pas aux amours désespérées qu'on vit solitairement.
 Il m'aimait tellement que je devais l'en aimer, il me désirait tellement que je devais l'en désirer.
-Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que vous ennuyez, totalement, je ne crois pas à ça. » _Marguerite Duras_ dans _La Vie matérielle_
+Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que vous ennuyez, totalement, je ne crois pas à ça. »** _Marguerite Duras_ dans _La Vie matérielle_
 
 « Je ne suis pas un homme de réflexion, je fonctionne aux sentiments et mes sentiments vont aux estropiés, aux torturés, aux damnés, aux égarés, non par compassion mais par fraternité, parce que je suis l'un des leurs, perdu, paumé, indécent, minable, apeuré, lâche, injuste, avec de brefs éclairs de gentillesse; salement atteint et conscient de l'être, cette lucidité ne m'est aucun recours, au lieu de me guérir elle me plombe. (je vis dans le luxe parce que mes poches sont pleines de rêves...) » _Charles Bukowski_
 
