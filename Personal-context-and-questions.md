@@ -40,6 +40,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ”But to explain why I am leaving and why one becomes an artist, one must go deeper and try to determine why art exists and what its mission is. Today as yesterday and as always, artists have the same vocation: to show men something that they do not know or be aware of, but that they should know and be aware of.” _Anna-Eva Bergman_
 
+”The horizon means for me eternity, the infinite beyond the known, where one passes to the unknown. When I contemplate my horizons in my paintings, they awaken in me a nostalgic desire, but a desire for what ? I do not manage to define it. It inhabits me however, but I do not know how to formulate it. It is as if this horizon was the limited traced of all human experiences. I try desperately to move it back, to enlarge it. Behind the horizontal limit is a realm that, although physically and bodily unreachable, is nevertheless real to experience. Some would call this phenomenon a purely natural, atmospheric or irrational experience. Others would place it in the metaphysical realm, the absolute.” _Anna-Eva Bergman_
+
 “Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives.” _Joseph Beuys_
 
 ”No institution emancipates people... Critical thinking, we learn it ourselves, through what we see, what we judge, or experience.” _Jacques Ranciere_
