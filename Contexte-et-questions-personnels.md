@@ -154,7 +154,7 @@ Tentative de réponse momentanée : Pour les personnes hyper-senssibles pour qui
 
 **« Je suis seul et je voudrais être deux. »**
 
-Réalisation de soi-même ou ensemble à deux ?
+Réalisation de soi-même ou volonté d'être ensemble à deux ?
 À l'inverse de Daniel Prévost, deux autres visions préférant la solitude :
  
 A. Dans une lettre à son mari pour annoncer sa rupture, Anna-Eva Bergman écrit :
