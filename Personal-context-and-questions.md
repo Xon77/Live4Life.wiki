@@ -58,6 +58,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 **”Love does not want duration; It wants the instant and eternity.”** _Friedrich Nietzsche_
 
+**”Since love is not worth more or less than what it lasts...”** from Marie's song with lyrics by Pierre Perrault in the documentary Le règne du jour
+
 **"I believe that love always goes hand in hand with love, you can't love on your own, I don't believe in that, I don't believe in desperate loves that we experience alone. He loved me so much that I had to love him, he wanted me so much that I had to want him. It's not possible to love someone who doesn't like you at all, who totally annoys you, I don't believe in that.”** _Marguerite Duras_ in _The Material Life_
 
 ”What is the absoluteness of principles worth if it is to the detriment of simple humanity, common sense, gentleness, compassion ?" _André Comte Sponville_
