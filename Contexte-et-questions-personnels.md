@@ -161,7 +161,7 @@ Tentative de réponse momentanée : Pour les personnes hyper-senssibles pour qui
 **« Je suis seul et je voudrais être deux. »**
 
 **Réalisation de soi-même ou volonté d'être ensemble à deux ?**
-À l'inverse de Daniel Prévost, deux autres visions préférant la solitude :
+À l'inverse de Daniel Prévost, deux autres visions préférant la solitude et la réalisation de soi-même au désir de vivre ensemble comme un couple :
  
 A. Dans une lettre à son mari pour annoncer sa rupture, Anna-Eva Bergman écrit :
 « Je pense que c'est la lettre la plus difficile que je n'ai jamais dû écrire. Elle ne te fera pas plaisir, mais il le faut. Il est évident que je ne puis faire autrement, donc nous devons nous séparer. Tu seras soulagé d'apprendre que ce n'est pas à cause d'un autre homme. Les raisons se trouvent ailleurs et tu les connais. Tout premièrement, cette sensation de dépendance à ma mère, tu sais bien à quel point, elle m'a fait souffrir. Je dois donc tenter de faire ma route seule dans ce monde et je vais y arriver. Je me suis rétablie et j'ai récupéré la force nécessaire. Mais pour cela, je dois être libre et seule, avoir du temps et non des devoir ménagers ou m'occuper des autres, mais m'occuper uniquement de mon travail avoir du temps pour me reposer. Ça a été une période terrible pendant laquelle je suis arrivée à cette conclusion. Mais, rien n'y fait, je dois et je veux être seule. »
