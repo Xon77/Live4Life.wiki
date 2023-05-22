@@ -21,6 +21,6 @@ The **spatial performance tool** ***Live 4 Life*** aims to simplify the creation
 
 ***
 
-# **Why is this project unconventional in terms of development with SuperCollider?**
+# **Why is this project unconventional in terms of development with SuperCollider ?**
 
 to come
