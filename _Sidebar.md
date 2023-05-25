@@ -6,6 +6,7 @@
   * [Spatial improvisation](https://github.com/Xon77/Live4Life/wiki/Spatial-improvisation)
   * [Personal context and questions](https://github.com/Xon77/Live4Life/wiki/Personal-context-and-questions)
 * [Spatial objectives](https://github.com/Xon77/Live4Life/wiki/Spatial-objectives)
+* [Global setup and usage](https://github.com/Xon77/Live4Life/wiki/Global-setup-and-usage)
 * [Spatial loudspeaker configurations](https://github.com/Xon77/Live4Life/wiki/Spatial-loudspeaker-configurations)
 * [Organising a database of sound files](https://github.com/Xon77/Live4Life/wiki/Organising-a-database-of-sound-files)
 * [GUI-views](https://github.com/Xon77/Live4Life/wiki/GUI-views)
