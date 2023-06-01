@@ -34,31 +34,33 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 ***
 
-# Citations diverses sur la vie, la mort, l'amour, l'art, les principes, l'engagement et l'absolu...:
+# Citations diverses sur :
+
+# la vie, la mort et l'art
 
 « Rendre la fin d'un film décevante, est une question de goût ou d’équilibre artistique. On se confronte au choix de renforcer l’illusion, ce que le mélodrame facilite, ou au choix de refléter ce que l’on perçoit de la vie. Dans un mélodrame, tous les problèmes du monde, tous les désastres arrivent aux protagonistes pour au final vous montrer que le monde est un endroit bienveillant et juste. Et chaque épreuve, chaque malheur renforcent cette croyance. Mais la tragédie, ou l’honnêteté, qui tend à être plus réaliste que le mélodrame, peut vous laisser avec un sentiment de désespoir. La formule qui consiste à vous montrer le monde sous un autre jour n’a pas grand mérite à moins de ne faire que du divertissement. » _Stanley Kubrick_
 
 « De la mort nait la vie. Le manque suscite l'espoir. Et l'attente augmente le plaisir à venir. La mort libère notre enveloppe terrestre des scories qui l'ont rendu inapte à accéder au ciel et à la vie immortelle. » _Caspar David Friedrich_
 
-« Vous me dites misanthrope, car j'évite la compagnie des hommes. Vous faites erreur, j'aime le monde. Mais pour ne pas haïr les gens, je m'abstiens de les fréquenter. » _Caspar David Friedrich_
-
 « La mission du peintre n'est pas de représenter fidèlement l'air, l'eau, les rochers ou les arbres. Ce qui doit se refléter dans son œuvre, ce sont son âme et ses sentiments. » _Caspar David Friedrich_
 
 « Mais pour expliquer pourquoi je pars et pourquoi on devient artiste, il faut aller plus en profondeur et tenter de déterminer pourquoi l'art existe et quelle est sa mission. Aujourd'hui comme hier et comme toujours, les artistes ont la même vocation : montrer aux hommes quelque chose qu'ils ne savent ou ne connaissent pas, mais qu'ils devraient savoir et connaître. » _Anna-Eva Bergman_
-
-« L'horizon signifie pour moi l'éternité, l'infini au-delà du connu, là où l'on passe à l'inconnu. Lorsque je contemple mes horizons dans mes peintures, ils éveillent en moi un désir nostalgique, mais un désir de quoi ? Je ne parviens pas à le cerner. Il m'habite pourtant, mais je ne sais pas le formuler. C'est comme si cet horizon était la limité tracée de toutes les expériences humaines. Je tente désespérément de le reculer, de l'élargir. Derrière la limite horizontale se trouve un domaine qui, bien que physiquement et corporellement inatteignable, est cependant réel à expérimenter. Certains qualifiereraient ce phénomène de pure expérience naturelle, atmosphérique ou irrationnelle. D'autres le rangeront dans le domaine métaphysique, l'absolu. » _Anna-Eva Bergman_
 
 « Sans crainte, mettre la lumière la plus violente sur le moindre recoin de soi-même, et cependant tout le temps avoir un regard perspicace vers l'extérieur, vers les autres. En bref, se définir par rapport à l'entourage. Ce n'est que plus tard que l'on peut commencer à vouer son travail, son art, sa philosophie au service du vrai. C'est alors que l'on peut reconnaître le vrai du faux et que l'on comprend ce que bonheur, joie et vérité veulent dire, car on a reconnu à repousser le faux et le mensonge. Le but final est un grand amour, une grande compassion et un grand respect du vrai. C'est la mission de l'artiste et sa raison de vivre. » _Anna-Eva Bergman_
 
 « Chaque être humain est un artiste, un être de liberté, appelé à participer à la transformation et au remodelage des conditions, de la pensée et des structures qui façonnent et informent nos vies. » _Joseph Beuys_
 
+# d'autres choses
+
+« Vous me dites misanthrope, car j'évite la compagnie des hommes. Vous faites erreur, j'aime le monde. Mais pour ne pas haïr les gens, je m'abstiens de les fréquenter. » _Caspar David Friedrich_
+
 « Aucune institution n’émancipe les gens... L'esprit critique, on se l'apprend soi-même, à travers ce que l'on voit, ce que l'on juge, ou expérimente. » _Jacques Rancière_
 
 « Aimons la goutte qui fait déborder le vase. C'est grâce à elle que commence le changement. » _Inconnu_
 
-« La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais : Dieu merci ! » _Albert Einstein_
+« Je ne suis pas un homme de réflexion, je fonctionne aux sentiments et mes sentiments vont aux estropiés, aux torturés, aux damnés, aux égarés, non par compassion mais par fraternité, parce que je suis l'un des leurs, perdu, paumé, indécent, minable, apeuré, lâche, injuste, avec de brefs éclairs de gentillesse; salement atteint et conscient de l'être, cette lucidité ne m'est aucun recours, au lieu de me guérir elle me plombe. (je vis dans le luxe parce que mes poches sont pleines de rêves...) » _Charles Bukowski_
 
-« Nous n'avons besoin de morale que faute d'amour. » _André Comte Sponville_
+# l'amour
 
 **« L'amour ne veut pas la durée; il veut l'instant et l'éternité. »** _Friedrich Nietzsche_
 
@@ -68,9 +70,15 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 Il m'aimait tellement que je devais l'en aimer, il me désirait tellement que je devais l'en désirer.
 Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que vous ennuyez, totalement, je ne crois pas à ça. »** _Marguerite Duras_ dans _La Vie matérielle_
 
-« Je ne suis pas un homme de réflexion, je fonctionne aux sentiments et mes sentiments vont aux estropiés, aux torturés, aux damnés, aux égarés, non par compassion mais par fraternité, parce que je suis l'un des leurs, perdu, paumé, indécent, minable, apeuré, lâche, injuste, avec de brefs éclairs de gentillesse; salement atteint et conscient de l'être, cette lucidité ne m'est aucun recours, au lieu de me guérir elle me plombe. (je vis dans le luxe parce que mes poches sont pleines de rêves...) » _Charles Bukowski_
+## les principes, l'engagement et l'absolu
+
+« Nous n'avons besoin de morale que faute d'amour. » _André Comte Sponville_
+
+« La valeur morale ne peut être remplacée par la valeur de l'intelligence et j'ajouterais : Dieu merci ! » _Albert Einstein_
 
 « Que vaut l'absoluité des principes, si c'est au détriment de la simple humanité, du bon sens, de la douceur, de la compassion ? » _André Comte Sponville_
+
+« L'horizon signifie pour moi l'éternité, l'infini au-delà du connu, là où l'on passe à l'inconnu. Lorsque je contemple mes horizons dans mes peintures, ils éveillent en moi un désir nostalgique, mais un désir de quoi ? Je ne parviens pas à le cerner. Il m'habite pourtant, mais je ne sais pas le formuler. C'est comme si cet horizon était la limité tracée de toutes les expériences humaines. Je tente désespérément de le reculer, de l'élargir. Derrière la limite horizontale se trouve un domaine qui, bien que physiquement et corporellement inatteignable, est cependant réel à expérimenter. Certains qualifiereraient ce phénomène de pure expérience naturelle, atmosphérique ou irrationnelle. D'autres le rangeront dans le domaine métaphysique, l'absolu. » _Anna-Eva Bergman_
 
 « Il existe deux ensembles de principes. Les principes de pouvoir et de privilège et les principes de vérité et de justice. Si vous courez après le pouvoir et les privilèges, ce sera toujours au détriment de la vérité et de la justice. » _Noam Chomsky_
 
