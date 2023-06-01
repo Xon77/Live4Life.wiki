@@ -28,7 +28,9 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ***
 
-# Various quotes on life, death, art, love, principles, commitment and the absolute...:
+# Various quotes on : 
+
+## life, death and art
 
 ”How disappointing you make the end of a film, is a matter, I suppose, of taste or artistic balance, whatever it is. But you’ll always are faced with the problem of : are you going to try to reinforce this illusion, which melodrama fosters, or are you going to try to reflect what we sees about life. Melodrama uses all the problems of the world and all the disasters, which will be fall on the main characters, to finally show you that the world is a benevolent and fair place. And all the tests and trials, and seeming misfortune which occur in the end just reinforce this belief. But tragedy or honesty are attempted presenting life in a way that seems closer to the reality than melodrama, can leave a feeling of desolation. But, certainly, the formula approach, which presents the world, other than it is, doesn’t seem to have a great of merit, unless you’re just making entertainment.” _Stanley Kubrick_
 
@@ -39,6 +41,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 ”The painter's task is not to represent air, water, rocks or trees faithfully. What must be reflected in his work are his soul and his feelings.” _Caspar David Friedrich_
 
 ”But to explain why I am leaving and why one becomes an artist, one must go deeper and try to determine why art exists and what its mission is. Today as yesterday and as always, artists have the same vocation : to show men something that they do not know or are not aware of, but that they should know and be aware of.” _Anna-Eva Bergman_
+
+## other things
 
 ”The horizon means for me eternity, the infinite beyond the known, where one passes to the unknown. When I contemplate my horizons in my paintings, they awaken in me a nostalgic desire, but a desire for what ? I do not manage to define it. It inhabits me however, but I do not know how to formulate it. It is as if this horizon was the limited traced of all human experiences. I try desperately to move it back, to enlarge it. Behind the horizontal limit is a realm that, although physically and bodily unreachable, is nevertheless real to experience. Some would call this phenomenon a purely natural, atmospheric or irrational experience. Others would place it in the metaphysical realm, the absolute.” _Anna-Eva Bergman_
 
@@ -56,11 +60,15 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 “We only need morality for lack of love.” _André Comte Sponville_
 
+## love
+
 **”Love does not want duration; It wants the instant and eternity.”** _Friedrich Nietzsche_
 
 **”Since love is not worth more or less than what it lasts...”** from Marie's song with lyrics by _Pierre Perrault_ in the documentary _Le règne du jour_
 
 **"I believe that love always goes hand in hand with love, you can't love on your own, I don't believe in that, I don't believe in desperate loves that we experience alone. He loved me so much that I had to love him, he wanted me so much that I had to want him. It's not possible to love someone who doesn't like you at all, who totally annoys you, I don't believe in that.”** _Marguerite Duras_ in _The Material Life_
+
+## principles, commitment and the absolute
 
 ”What is the absoluteness of principles worth if it is to the detriment of simple humanity, common sense, gentleness, compassion ?" _André Comte Sponville_
 
