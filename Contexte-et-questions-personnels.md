@@ -70,6 +70,8 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 Il m'aimait tellement que je devais l'en aimer, il me désirait tellement que je devais l'en désirer.
 Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que vous ennuyez, totalement, je ne crois pas à ça. »** _Marguerite Duras_ dans _La Vie matérielle_
 
+**« Se souvenir de ne pas lui en vouloir, se souvenir du début de notre amour, se souvenir de ce qui a fait que j'ai eu envie de l'aimer, se souvenir de son regard intimidé, de son sourire rouge de plaisir rien qu'à me regarder. Si seulement les gens se souvenaient, ils ne se quitteraient jamais. (C'est beau, même si cela fait un petit peu fleur bleue.) »** du film québécois _Tu te souviendras de moi_
+
 ## - les principes, l'engagement et l'absolu
 
 « Nous n'avons besoin de morale que faute d'amour. » _André Comte Sponville_
