@@ -30,37 +30,31 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 # Various quotes on : 
 
-## life, death and art
+## Life, death and art
 
 ”How disappointing you make the end of a film, is a matter, I suppose, of taste or artistic balance, whatever it is. But you’ll always are faced with the problem of : are you going to try to reinforce this illusion, which melodrama fosters, or are you going to try to reflect what we sees about life. Melodrama uses all the problems of the world and all the disasters, which will be fall on the main characters, to finally show you that the world is a benevolent and fair place. And all the tests and trials, and seeming misfortune which occur in the end just reinforce this belief. But tragedy or honesty are attempted presenting life in a way that seems closer to the reality than melodrama, can leave a feeling of desolation. But, certainly, the formula approach, which presents the world, other than it is, doesn’t seem to have a great of merit, unless you’re just making entertainment.” _Stanley Kubrick_
 
 ”From death comes life. Lack gives rise to hope. And expectation increases the pleasure to come. Death frees our earthly shell from the dross that has made it unfit for heaven and immortal life.” _Caspar David Friedrich_
 
-”You call me a misanthrope because I avoid the company of men. You are wrong, I love the world. But in order not to hate people, I abstain from their company.” _Caspar David Friedrich_
-
 ”The painter's task is not to represent air, water, rocks or trees faithfully. What must be reflected in his work are his soul and his feelings.” _Caspar David Friedrich_
 
 ”But to explain why I am leaving and why one becomes an artist, one must go deeper and try to determine why art exists and what its mission is. Today as yesterday and as always, artists have the same vocation : to show men something that they do not know or are not aware of, but that they should know and be aware of.” _Anna-Eva Bergman_
-
-## other things
-
-”The horizon means for me eternity, the infinite beyond the known, where one passes to the unknown. When I contemplate my horizons in my paintings, they awaken in me a nostalgic desire, but a desire for what ? I do not manage to define it. It inhabits me however, but I do not know how to formulate it. It is as if this horizon was the limited traced of all human experiences. I try desperately to move it back, to enlarge it. Behind the horizontal limit is a realm that, although physically and bodily unreachable, is nevertheless real to experience. Some would call this phenomenon a purely natural, atmospheric or irrational experience. Others would place it in the metaphysical realm, the absolute.” _Anna-Eva Bergman_
 
 ”Without fear, to put the most violent light on the smallest corner of oneself, and yet all the time to have a perceptive look towards the outside, towards others. In short, to define oneself in relation to one's surroundings. It is only later that one can begin to dedicate one's work, one's art, one's philosophy to the service of the true. It is then that one can recognise the true from the false and understand what happiness, joy and truth mean, because one has recognised to push away the false and the lie. The final goal is great love, great compassion and great respect for the true. This is the artist's mission and reason for living.” _Anna-Eva Bergman_
 
 “Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives.” _Joseph Beuys_
 
+## Other things
+
+”You call me a misanthrope because I avoid the company of men. You are wrong, I love the world. But in order not to hate people, I abstain from their company.” _Caspar David Friedrich_
+
 ”No institution emancipates people... Critical thinking, we learn it ourselves, through what we see, what we judge, or experience.” _Jacques Ranciere_
 
 “Love the straw that breaks the camel’s back. It is thanks to her that the change begins.” _Unknown_
 
-“Moral value cannot be replaced by the value of intelligence and I would add : thank God!” _Albert Einstein_
-
 "I am not a man of reflection, I work on feelings and my feelings go out to the crippled, the tortured, the damned, the lost, not out of compassion but out of fraternity, because I am one of them, lost, lost , indecent, shabby, scared, cowardly, unjust, with brief flashes of kindness; badly affected and conscious of being so, this lucidity is of no help to me, instead of curing me it weighs me down. (I live in luxury because my pockets are full of dreams...)” _Charles Bukowski_
 
-“We only need morality for lack of love.” _André Comte Sponville_
-
-## love
+## Love
 
 **”Love does not want duration; It wants the instant and eternity.”** _Friedrich Nietzsche_
 
@@ -68,9 +62,15 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 **"I believe that love always goes hand in hand with love, you can't love on your own, I don't believe in that, I don't believe in desperate loves that we experience alone. He loved me so much that I had to love him, he wanted me so much that I had to want him. It's not possible to love someone who doesn't like you at all, who totally annoys you, I don't believe in that.”** _Marguerite Duras_ in _The Material Life_
 
-## principles, commitment and the absolute
+## Principles, commitment and the absolute
+
+“We only need morality for lack of love.” _André Comte Sponville_
+
+“Moral value cannot be replaced by the value of intelligence and I would add : thank God!” _Albert Einstein_
 
 ”What is the absoluteness of principles worth if it is to the detriment of simple humanity, common sense, gentleness, compassion ?" _André Comte Sponville_
+
+”The horizon means for me eternity, the infinite beyond the known, where one passes to the unknown. When I contemplate my horizons in my paintings, they awaken in me a nostalgic desire, but a desire for what ? I do not manage to define it. It inhabits me however, but I do not know how to formulate it. It is as if this horizon was the limited traced of all human experiences. I try desperately to move it back, to enlarge it. Behind the horizontal limit is a realm that, although physically and bodily unreachable, is nevertheless real to experience. Some would call this phenomenon a purely natural, atmospheric or irrational experience. Others would place it in the metaphysical realm, the absolute.” _Anna-Eva Bergman_
 
 “There are two sets of principles. The principles of power and privilege and the principles of truth and justice. If you run after power and privilege, it will always be at the expense of truth and justice.” _Noam Chomsky_
 
