@@ -30,7 +30,7 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 # Various quotes on : 
 
-## Life, death and art
+## - Life, death and art
 
 ”How disappointing you make the end of a film, is a matter, I suppose, of taste or artistic balance, whatever it is. But you’ll always are faced with the problem of : are you going to try to reinforce this illusion, which melodrama fosters, or are you going to try to reflect what we sees about life. Melodrama uses all the problems of the world and all the disasters, which will be fall on the main characters, to finally show you that the world is a benevolent and fair place. And all the tests and trials, and seeming misfortune which occur in the end just reinforce this belief. But tragedy or honesty are attempted presenting life in a way that seems closer to the reality than melodrama, can leave a feeling of desolation. But, certainly, the formula approach, which presents the world, other than it is, doesn’t seem to have a great of merit, unless you’re just making entertainment.” _Stanley Kubrick_
 
@@ -44,7 +44,7 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 “Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives.” _Joseph Beuys_
 
-## Other things
+## - Other things
 
 ”You call me a misanthrope because I avoid the company of men. You are wrong, I love the world. But in order not to hate people, I abstain from their company.” _Caspar David Friedrich_
 
@@ -54,7 +54,7 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 "I am not a man of reflection, I work on feelings and my feelings go out to the crippled, the tortured, the damned, the lost, not out of compassion but out of fraternity, because I am one of them, lost, lost , indecent, shabby, scared, cowardly, unjust, with brief flashes of kindness; badly affected and conscious of being so, this lucidity is of no help to me, instead of curing me it weighs me down. (I live in luxury because my pockets are full of dreams...)” _Charles Bukowski_
 
-## Love
+## - Love
 
 **”Love does not want duration; It wants the instant and eternity.”** _Friedrich Nietzsche_
 
@@ -62,7 +62,7 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 **"I believe that love always goes hand in hand with love, you can't love on your own, I don't believe in that, I don't believe in desperate loves that we experience alone. He loved me so much that I had to love him, he wanted me so much that I had to want him. It's not possible to love someone who doesn't like you at all, who totally annoys you, I don't believe in that.”** _Marguerite Duras_ in _The Material Life_
 
-## Principles, commitment and the absolute
+## - Principles, commitment and the absolute
 
 “We only need morality for lack of love.” _André Comte Sponville_
 
