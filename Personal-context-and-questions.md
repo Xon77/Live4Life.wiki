@@ -28,23 +28,9 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ***
 
-# Various quotes on : 
+# Quotes on : 
 
-## - Life, death and art
-
-”How disappointing you make the end of a film, is a matter, I suppose, of taste or artistic balance, whatever it is. But you’ll always are faced with the problem of : are you going to try to reinforce this illusion, which melodrama fosters, or are you going to try to reflect what we sees about life. Melodrama uses all the problems of the world and all the disasters, which will be fall on the main characters, to finally show you that the world is a benevolent and fair place. And all the tests and trials, and seeming misfortune which occur in the end just reinforce this belief. But tragedy or honesty are attempted presenting life in a way that seems closer to the reality than melodrama, can leave a feeling of desolation. But, certainly, the formula approach, which presents the world, other than it is, doesn’t seem to have a great of merit, unless you’re just making entertainment.” _Stanley Kubrick_
-
-”From death comes life. Lack gives rise to hope. And expectation increases the pleasure to come. Death frees our earthly shell from the dross that has made it unfit for heaven and immortal life.” _Caspar David Friedrich_
-
-”The painter's task is not to represent air, water, rocks or trees faithfully. What must be reflected in his work are his soul and his feelings.” _Caspar David Friedrich_
-
-”But to explain why I am leaving and why one becomes an artist, one must go deeper and try to determine why art exists and what its mission is. Today as yesterday and as always, artists have the same vocation : to show men something that they do not know or are not aware of, but that they should know and be aware of.” _Anna-Eva Bergman_
-
-”Without fear, to put the most violent light on the smallest corner of oneself, and yet all the time to have a perceptive look towards the outside, towards others. In short, to define oneself in relation to one's surroundings. It is only later that one can begin to dedicate one's work, one's art, one's philosophy to the service of the true. It is then that one can recognise the true from the false and understand what happiness, joy and truth mean, because one has recognised to push away the false and the lie. The final goal is great love, great compassion and great respect for the true. This is the artist's mission and reason for living.” _Anna-Eva Bergman_
-
-“Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives.” _Joseph Beuys_
-
-## - Other things
+## - various things
 
 ”You call me a misanthrope because I avoid the company of men. You are wrong, I love the world. But in order not to hate people, I abstain from their company.” _Caspar David Friedrich_
 
@@ -64,6 +50,23 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 **”Remember not to ne angry. Remember when we fell in love. Remember what made me want to love her. Remember her expression, intimidated, her smile, red with pleasure, just from looking at me. If people remembered, they'd never leave each other. (It's beautiful, even if it's a little sappy.)”** from the québec movie _You will remember me_
 
+## - Utopy and hope
+
+"And even if nothing were to turn out the way we'd hoped, that wouldn't change our hopes. Hopes would remain, utopia would be necessary, not as an illusion or a mirage, but as the very condition of our existence. For if we were to lose hope in a better world, in a fairer society, in a brighter tomorrow, then we would also lose the meaning of our commitment, the strength of our resistance and the impetus of our creativity. Utopia, far from being a pipe dream, is the driving force that keeps us imagining, dreaming and fighting for a future where freedom, equality and fraternity are not just empty words, but tangible realities. So, even if nothing turns out as we had hoped, our hopes will remain, eternal and indispensable, carrying with them the promise of a better world, a world to come where dreams become reality." _Jean-Luc Godard_
+
+## - Life, death and art
+
+”How disappointing you make the end of a film, is a matter, I suppose, of taste or artistic balance, whatever it is. But you’ll always are faced with the problem of : are you going to try to reinforce this illusion, which melodrama fosters, or are you going to try to reflect what we sees about life. Melodrama uses all the problems of the world and all the disasters, which will be fall on the main characters, to finally show you that the world is a benevolent and fair place. And all the tests and trials, and seeming misfortune which occur in the end just reinforce this belief. But tragedy or honesty are attempted presenting life in a way that seems closer to the reality than melodrama, can leave a feeling of desolation. But, certainly, the formula approach, which presents the world, other than it is, doesn’t seem to have a great of merit, unless you’re just making entertainment.” _Stanley Kubrick_
+
+”From death comes life. Lack gives rise to hope. And expectation increases the pleasure to come. Death frees our earthly shell from the dross that has made it unfit for heaven and immortal life.” _Caspar David Friedrich_
+
+”The painter's task is not to represent air, water, rocks or trees faithfully. What must be reflected in his work are his soul and his feelings.” _Caspar David Friedrich_
+
+”But to explain why I am leaving and why one becomes an artist, one must go deeper and try to determine why art exists and what its mission is. Today as yesterday and as always, artists have the same vocation : to show men something that they do not know or are not aware of, but that they should know and be aware of.” _Anna-Eva Bergman_
+
+”Without fear, to put the most violent light on the smallest corner of oneself, and yet all the time to have a perceptive look towards the outside, towards others. In short, to define oneself in relation to one's surroundings. It is only later that one can begin to dedicate one's work, one's art, one's philosophy to the service of the true. It is then that one can recognise the true from the false and understand what happiness, joy and truth mean, because one has recognised to push away the false and the lie. The final goal is great love, great compassion and great respect for the true. This is the artist's mission and reason for living.” _Anna-Eva Bergman_
+
+“Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives.” _Joseph Beuys_
 
 ## - Principles, commitment and the absolute
 
