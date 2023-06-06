@@ -34,23 +34,9 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 ***
 
-# Citations diverses sur :
+# Citations sur :
 
-## - la vie, la mort et l'art
-
-« Rendre la fin d'un film décevante, est une question de goût ou d’équilibre artistique. On se confronte au choix de renforcer l’illusion, ce que le mélodrame facilite, ou au choix de refléter ce que l’on perçoit de la vie. Dans un mélodrame, tous les problèmes du monde, tous les désastres arrivent aux protagonistes pour au final vous montrer que le monde est un endroit bienveillant et juste. Et chaque épreuve, chaque malheur renforcent cette croyance. Mais la tragédie, ou l’honnêteté, qui tend à être plus réaliste que le mélodrame, peut vous laisser avec un sentiment de désespoir. La formule qui consiste à vous montrer le monde sous un autre jour n’a pas grand mérite à moins de ne faire que du divertissement. » _Stanley Kubrick_
-
-« De la mort naît la vie. Le manque suscite l'espoir. Et l'attente augmente le plaisir à venir. La mort libère notre enveloppe terrestre des scories qui l'ont rendu inapte à accéder au ciel et à la vie immortelle. » _Caspar David Friedrich_
-
-« La mission du peintre n'est pas de représenter fidèlement l'air, l'eau, les rochers ou les arbres. Ce qui doit se refléter dans son œuvre, ce sont son âme et ses sentiments. » _Caspar David Friedrich_
-
-« Mais pour expliquer pourquoi je pars et pourquoi on devient artiste, il faut aller plus en profondeur et tenter de déterminer pourquoi l'art existe et quelle est sa mission. Aujourd'hui comme hier et comme toujours, les artistes ont la même vocation : montrer aux hommes quelque chose qu'ils ne savent ou ne connaissent pas, mais qu'ils devraient savoir et connaître. » _Anna-Eva Bergman_
-
-« Sans crainte, mettre la lumière la plus violente sur le moindre recoin de soi-même, et cependant tout le temps avoir un regard perspicace vers l'extérieur, vers les autres. En bref, se définir par rapport à l'entourage. Ce n'est que plus tard que l'on peut commencer à vouer son travail, son art, sa philosophie au service du vrai. C'est alors que l'on peut reconnaître le vrai du faux et que l'on comprend ce que bonheur, joie et vérité veulent dire, car on a reconnu à repousser le faux et le mensonge. Le but final est un grand amour, une grande compassion et un grand respect du vrai. C'est la mission de l'artiste et sa raison de vivre. » _Anna-Eva Bergman_
-
-« Chaque être humain est un artiste, un être de liberté, appelé à participer à la transformation et au remodelage des conditions, de la pensée et des structures qui façonnent et informent nos vies. » _Joseph Beuys_
-
-## - d'autres choses
+## - diverses choses
 
 « Vous me dites misanthrope, car j'évite la compagnie des hommes. Vous faites erreur, j'aime le monde. Mais pour ne pas haïr les gens, je m'abstiens de les fréquenter. » _Caspar David Friedrich_
 
@@ -71,6 +57,24 @@ Il m'aimait tellement que je devais l'en aimer, il me désirait tellement que je
 Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que vous ennuyez, totalement, je ne crois pas à ça. »** _Marguerite Duras_ dans _La Vie matérielle_
 
 **« Se souvenir de ne pas lui en vouloir, se souvenir du début de notre amour, se souvenir de ce qui a fait que j'ai eu envie de l'aimer, se souvenir de son regard intimidé, de son sourire rouge de plaisir rien qu'à me regarder. Si seulement les gens se souvenaient, ils ne se quitteraient jamais. (C'est beau, même si cela fait un petit peu fleur bleue.) »** du film québécois _Tu te souviendras de moi_
+
+## - l'utopie et l'espoir
+
+**« Et même si rien ne devait être comme nous l’avions espéré, cela ne changerait rien à nos espérances. Les espérances resteraient, l’utopie serait nécessaire, non pas comme une illusion ou un mirage, mais comme la condition même de notre existence. Car si nous perdions l’espoir en un monde meilleur, en une société plus juste, en des lendemains plus lumineux, alors nous perdrions également le sens de notre engagement, la force de notre résistance et l’élan de notre créativité. L’utopie, loin d’être une chimère, est le moteur qui nous pousse à continuer d’imaginer, de rêver et de lutter pour un avenir où la liberté, l’égalité et la fraternité ne seraient pas de vains mots, mais des réalités tangibles. Ainsi, même si rien ne devait être comme nous l’avions espéré, nos espérances demeureraient, éternelles et indispensables, portant en elles la promesse d’un monde meilleur, d’un monde à venir où les rêves deviendraient réalité. »** _Jean-Luc Godard_
+
+## - la vie, la mort et l'art
+
+« Rendre la fin d'un film décevante, est une question de goût ou d’équilibre artistique. On se confronte au choix de renforcer l’illusion, ce que le mélodrame facilite, ou au choix de refléter ce que l’on perçoit de la vie. Dans un mélodrame, tous les problèmes du monde, tous les désastres arrivent aux protagonistes pour au final vous montrer que le monde est un endroit bienveillant et juste. Et chaque épreuve, chaque malheur renforcent cette croyance. Mais la tragédie, ou l’honnêteté, qui tend à être plus réaliste que le mélodrame, peut vous laisser avec un sentiment de désespoir. La formule qui consiste à vous montrer le monde sous un autre jour n’a pas grand mérite à moins de ne faire que du divertissement. » _Stanley Kubrick_
+
+« De la mort naît la vie. Le manque suscite l'espoir. Et l'attente augmente le plaisir à venir. La mort libère notre enveloppe terrestre des scories qui l'ont rendu inapte à accéder au ciel et à la vie immortelle. » _Caspar David Friedrich_
+
+« La mission du peintre n'est pas de représenter fidèlement l'air, l'eau, les rochers ou les arbres. Ce qui doit se refléter dans son œuvre, ce sont son âme et ses sentiments. » _Caspar David Friedrich_
+
+« Mais pour expliquer pourquoi je pars et pourquoi on devient artiste, il faut aller plus en profondeur et tenter de déterminer pourquoi l'art existe et quelle est sa mission. Aujourd'hui comme hier et comme toujours, les artistes ont la même vocation : montrer aux hommes quelque chose qu'ils ne savent ou ne connaissent pas, mais qu'ils devraient savoir et connaître. » _Anna-Eva Bergman_
+
+« Sans crainte, mettre la lumière la plus violente sur le moindre recoin de soi-même, et cependant tout le temps avoir un regard perspicace vers l'extérieur, vers les autres. En bref, se définir par rapport à l'entourage. Ce n'est que plus tard que l'on peut commencer à vouer son travail, son art, sa philosophie au service du vrai. C'est alors que l'on peut reconnaître le vrai du faux et que l'on comprend ce que bonheur, joie et vérité veulent dire, car on a reconnu à repousser le faux et le mensonge. Le but final est un grand amour, une grande compassion et un grand respect du vrai. C'est la mission de l'artiste et sa raison de vivre. » _Anna-Eva Bergman_
+
+« Chaque être humain est un artiste, un être de liberté, appelé à participer à la transformation et au remodelage des conditions, de la pensée et des structures qui façonnent et informent nos vies. » _Joseph Beuys_
 
 ## - les principes, l'engagement et l'absolu
 
