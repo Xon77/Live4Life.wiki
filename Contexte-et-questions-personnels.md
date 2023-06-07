@@ -148,7 +148,7 @@ Des amants qui n'ont point d'autre lit que leurs bras. » _J'inventerai pour toi
 
 ***
 
-# Questions infinies
+# Questions et espoirs infinis
 
 1. Issu du film _Val Kilmer - Une vie entre « Top Gun » et « The Doors »_, où Val Kilmer joue et reprend les propos de Mark Twain :
 
