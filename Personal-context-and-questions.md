@@ -160,7 +160,7 @@ Attempt at a momentary response : Without this last part, a real love with a per
 
 Attempt at a momentary response : For hyper-sensitive people for whom love is essential, they become living dead. To this day, I have lived thanks to this spatial creation project. But the day it stops, my life will stop too if I'm still alone. I will not grow old in solitude and without money in this capitalist world. I have experienced intimate loneliness (without a lover) enough in my life. Life meeting opportunities will decide of my life end. For not having had the chance to find a lasting love over several years (if it does not happen soon, it will be too late), I will hate life for what it has offered or inflicted on me. I did what I could in spite of my shyness, but I will never thank life for having toughened me up in solitude instead of softening me in the intimacy of two.
 
-4. From the correspondence between Romain Gary and Maria Casarès :
+4. From the _correspondence_ between Romain Gary and Maria Casarès :
 
 “You came, by chance, into a life I wasn't proud of, and from that day on something began to change. I breathed better, I hated fewer things, I freely admired what deserved to be admired. Before you, apart from you, I didn't believe in anything. This strength, which you sometimes mocked, was never anything but a solitary strength, a strength of refusal. With you, I accepted more things. I learned to live. That's probably why my love has always been mingled with immense gratitude.“
 
