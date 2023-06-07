@@ -177,3 +177,9 @@ A. In a letter to her husband announcing her break-up, Anna-Eva Bergman wrote : 
 B. “I need to be alone and know that I am alone to look at nature, to feel it fully. I must surrender to what surrounds me, unite with the clouds and rocks to be what I am.“ _Caspar David Friedrich_
 
 Momentary response attempt : I am definitely in line with Daniel Prévost. I can understand the need for solitude, but in its extreme form, it can also become the loss of self for some individuals. I don't have a priority and absolute love for art, I would always prefer that of a person. If I tried to create this spatial performance tool, it is partly to fill this void in my existence, of a presence, of a reciprocal and intimate love. The ideal is of course to know and experience both : the love of art and of a person. But, if both cannot be experienced, or at least one of them cannot continue due to life constraints, life will stop for me.
+
+6. From Guy de Maupassant's _Bel ami_ : 
+
+“Get married, my friend, you don't know what it's like to live alone, at my age. Solitude, today, fills me with a horrible anguish: solitude in the dwelling, by the fire, in the evening. It seems to me then that I'm alone on earth, horribly alone, but surrounded by vague dangers, unknown and terrible things; and the partition that separates me from my neighbor, whom I don't know, distances me from him as much as from the stars seen through my window. A kind of fever comes over me, a fever of pain and fear, and the silence of the walls frightens me. It's so deep and so sad, the silence of the room where one lives alone. It's not just a silence around the body, but a silence around the soul, and, when a piece of furniture creaks, one shudders to the core, for no sound is expected in this dreary dwelling.“
+
+Momentary response attempt : I met this woman with whom I wanted to marry and build a family. But she wouldn't have me. I can't marry the world, but only one person.
