@@ -172,7 +172,13 @@ Tentative de réponse momentanée : Sans cette dernière partie, un véritable a
 
 Tentative de réponse momentanée : Pour les personnes hyper-senssibles pour qui l'amour est essentiel, ils deviennent des morts vivant. A ce jour, j'ai vécu grace à ce projet de création spatiale. Mais le jour ou cela s'arrêtera, ma vie s'arrêtera aussi si je suis toujours seul. Je ne vieillirai pas dans la solitude et sans argent dans ce monde capitaliste. J'ai suffisamment vécu la solitude (amoureuse) dans ma vie. Les opportunités de rencontre de la vie décideront de la fin de ma vie. Pour ne pas avoir eu la chance de rencontrer un amour durable sur plusieurs années (si cela n'arrive prochainement, il sera trop tard), je haïrai la vie pour ce qu'elle m'a offert ou infligé. J'ai fait ce que j'ai pu malgré ma timidité, mais je ne la remercierai jamais de m'avoir endurci dans la solitude au lieu de m'attendrir dans l'intimité à deux.
 
-4. Issu du livre _Tu ne sauras jamais combien je t’aime_ de Daniel Prévost : 
+4. Issu des _correspondances_ entre Romain Gary et Maria Casarès :
+
+« Tu es entrée, par hasard, dans une vie dont je n’étais pas fier, et de ce jour-là quelque chose a commencé de changer. J’ai mieux respiré, j’ai détesté moins de choses, j’ai admiré librement ce qui méritait de l’être. Avant toi, hors de toi, je n’adhérais à rien. Cette force, dont tu te moquais quelquefois, n’a jamais été qu’une force solitaire, une force de refus. Avec toi, j’ai accepté plus de choses. J’ai appris à vivre. C’est pour cela sans doute qu’il s’est toujours mêlé à mon amour une gratitude immense. »
+
+Tentative de réponse momentanée : Je n'ai pas vraiment de commentaires. Tout est dit. Et c'est pour cela que je n'ai actuellement pas de gratitude envers la vie, car pour moi l'apprentissage de la vie seule sans amour ne vaut rien, et m'a mené vers le combat désespéré et suicidaire pour mes idéaux au lieu d'être dans l'acceptation de la vie. J'espère cependant que cette chance arrivera bientôt avant qu'il ne soit trop tard.
+
+5. Issu du livre _Tu ne sauras jamais combien je t’aime_ de Daniel Prévost : 
 
 **« Je suis seul et je voudrais être deux. »**
 
