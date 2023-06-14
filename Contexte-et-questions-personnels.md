@@ -218,4 +218,11 @@ JPL : « Non, je crois que c'est pas possible, comme ça, non, c'est pas possibl
 
 CG : « Regardez moi dans les yeux. Si je vous dis un jour, peut-être je vous aimerais, ça vous ferait plaisir ? »
 
-JPL : « Bien sûr, cela me ferait plaisir. »
+JPL : « Bien sûr, cela me ferait plaisir. » [..]
+
+CG : « Amour, amour,
+Au coeur de l’homme, solitude,
+Et ton visage est renversé,
+Sur mon front de femme toute nue,
+Et mon amour est dans la mer, dans les songes,
+Et nous voici contre la mort. »
