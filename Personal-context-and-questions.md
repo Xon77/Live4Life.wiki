@@ -162,7 +162,7 @@ Momentary response attempt : For hyper-sensitive people for whom love is essenti
 
 4. From the _correspondence_ between Romain Gary and Maria Casarès :
 
-**“You came, by chance, into a life I wasn't proud of, and from that day on something began to change. I breathed better, I hated fewer things, I freely admired what deserved to be admired. Before you, apart from you, I didn't believe in anything. This strength, which you sometimes mocked, was never anything but a solitary strength, a strength of refusal. With you, I accepted more things. I learned to live. That's probably why my love has always been mingled with immense gratitude.** [..] Every moment to come is sweet to me because it's on my way to you.“
+**“You came, by chance, into a life I wasn't proud of, and from that day on something began to change. I breathed better, I hated fewer things, I freely admired what deserved to be admired. Before you, apart from you, I didn't believe in anything. This strength, which you sometimes mocked, was never anything but a solitary strength, a strength of refusal. With you, I accepted more things. I learned to live. That's probably why my love has always been mingled with immense gratitude.** [...] Every moment to come is sweet to me because it's on my way to you.“
 
 Momentary response attempt : I don't really have any comments. It's all been said. And that's why I currently have no gratitude towards life, because for me learning to live alone without love is worthless, and has led me towards the desperate and suicidal fight for my ideals instead of being in acceptance of life. I hope, however, that this chance will come soon, before it's too late.
 
@@ -186,7 +186,7 @@ Momentary response attempt : I met this woman with whom I wanted to marry and bu
 
 7. From Jean-Luc Godard's movie _Masculin Féminin_, in which actor Jean-Pierre Léaud and Chantal Goya ask each other :
 
-CG: **“What is the center of the world for you ?“** [..]
+CG: **“What is the center of the world for you ?“** [...]
 
 JPL: “Like that, **love**, I find.“
 
@@ -204,6 +204,6 @@ JPL: “No, I don't think it's possible, like that, no, it's not possible. I mea
 
 CG: “Look me in the eye. If I said to you one day, maybe I'd love you, would that make you happy ?“
 
-JPL: “Of course it would please me.“ [..]
+JPL: “Of course it would please me.“ [...]
 
 CG: “Love, love, In the heart of man, solitude, And your face is upturned, On my naked woman's forehead, And my love is in the sea, in the dreams, And here we are against death.“
