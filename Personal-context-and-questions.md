@@ -183,3 +183,27 @@ Momentary response attempt : I am definitely in line with Daniel Prévost. I can
 “Get married, my friend, you don't know what it's like to live alone, at my age. Solitude, today, fills me with a horrible anguish : solitude in the dwelling, by the fire, in the evening. It seems to me then that I'm alone on earth, horribly alone, but surrounded by vague dangers, unknown and terrible things; and the partition that separates me from my neighbor, whom I don't know, distances me from him as much as from the stars seen through my window. A kind of fever comes over me, a fever of pain and fear, and the silence of the walls frightens me. It's so deep and so sad, the silence of the room where one lives alone. It's not just a silence around the body, but a silence around the soul, and, when a piece of furniture creaks, one shudders to the core, for no sound is expected in this dreary dwelling.“
 
 Momentary response attempt : I met this woman with whom I wanted to marry and build a family. But, when my heart finally opened up, she didn't want me or didn't want me anymore. I must be too slow and other things... I can't marry the world, but only one person.
+
+7. From Jean-Luc Godard's movie _Masculin Féminin_, in which actor Jean-Pierre Léaud and Chantal Goya ask each other :
+
+CG: **“What is the center of the world for you ?“** [..]
+
+JPL: “Like that, **love**, I find.“
+
+CG: “That's funny, I would have told you, **me**. Does it seem strange to you? Don't you think you're the center of the world ?“
+
+JPL: “In a way, yes, of course.“
+
+CG: “But in what way ?“
+
+JPL: “Like this, to live, to be, to see with your own eyes, to speak with your own mouth, to think with your own head.“
+
+CG: **“Do you think it's possible to live on your own, all the time on your own ?“**
+
+JPL: “No, I don't think it's possible, like that, no, it's not possible. I mean, you can't live, that's what I was saying, without tenderness. It's enough to get you killed.“
+
+CG: “Look me in the eye. If I said to you one day, maybe I'd love you, would that make you happy ?“
+
+JPL: “Of course it would please me.“ [..]
+
+CG: “Love, love, In the heart of man, solitude, And your face is upturned, On my naked woman's forehead, And my love is in the sea, in the dreams, And here we are against death.“
