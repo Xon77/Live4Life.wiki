@@ -170,7 +170,7 @@ Momentary response attempt : I don't really have any comments. It's all been sai
 
 **“I am alone and I would like to be two.“**
 
-**Self-realisation or the desire to be together as two ?** In contrast to Daniel Prévost, two other visions preferring solitude and self-realisation than the desire to live together as a couple :
+**Self-realisation or the desire to be and do together as two ?** In contrast to Daniel Prévost, two other visions preferring solitude and self-realisation than the desire to live together as a couple :
 
 A. In a letter to her husband announcing her break-up, Anna-Eva Bergman wrote : “I think this is the most difficult letter I have ever had to write. It will not please you, but it must. It is obvious that I cannot do otherwise, so we must separate. You will be relieved to know that it is not because of another man. The reasons lie elsewhere and you know them. First of all, this feeling of dependence on my mother, you know how much she made me suffer. So I have to try to make my own way in this world and I will. I have recovered and I have the strength I need. But for that, I have to be free and alone, to have time and not housework or taking care of others, but to only take care of my work and have time to rest. It has been a terrible time for me to come to this conclusion. But, nothing can be done about it, I have to and I want to be alone.“
 
