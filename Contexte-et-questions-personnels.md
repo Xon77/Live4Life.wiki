@@ -201,12 +201,21 @@ Tentative de réponse momentanée : J'ai rencontré cette femme avec qui j'aurai
 7. Issu du film « _Masculin Féminin_ », de Jean-Luc Godard où l’acteur Jean-Pierre Léaud et Chantal Goya se questionnent l'un l'autre :
 
 CG : **« Qu'est ce que c'est que pour vous le centre du monde ? »** [..]
+
 JPL : « Comme cela, l'amour, je trouve. »
+
 CG : « C'est drôle, moi, je vous aurais dit, moi. Ca vous semble étrange un peu ? Vous ne pensez pas que vous êtes le centre du monde ? »
+
 JPL : « D'une certaine manière, oui, bien sûr. »
+
 CG : « Mais de quelle manière ? »
+
 JPL : « Comme ça, de vivre, d'être, de voir avec ses propres yeux, de parler avec sa propre bouche, de penser avec sa propre tête. »
+
 CG : **« Est ce que vous pensez qu'on peut vivre tout seul, sans arrêt tout seul ? »**
+
 JPL : « Non, je crois que c'est pas possible, comme ça, non, c'est pas possible. Je veux dire, on peut pas vivre, c'est ce que je disais comme ça, sans tendresse. Y a de quoi se flinguer. »
+
 CG : « Regardez moi dans les yeux. Si je vous dis un jour, peut-être je vous aimerais, ça vous ferait plaisir ? »
+
 JPL : « Bien sûr, cela me ferait plaisir. »
