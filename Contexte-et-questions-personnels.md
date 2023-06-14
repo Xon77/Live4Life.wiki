@@ -174,7 +174,7 @@ Tentative de réponse momentanée : Pour les personnes hyper-senssibles pour qui
 
 4. Issu des _correspondances_ entre Romain Gary et Maria Casarès :
 
-**« Tu es entrée, par hasard, dans une vie dont je n’étais pas fier, et de ce jour-là quelque chose a commencé de changer. J’ai mieux respiré, j’ai détesté moins de choses, j’ai admiré librement ce qui méritait de l’être. Avant toi, hors de toi, je n’adhérais à rien. Cette force, dont tu te moquais quelquefois, n’a jamais été qu’une force solitaire, une force de refus. Avec toi, j’ai accepté plus de choses. J’ai appris à vivre. C’est pour cela sans doute qu’il s’est toujours mêlé à mon amour une gratitude immense.** [..] Tout instant à venir m'est doux car il se trouve vers mon chemin vers toi. »
+**« Tu es entrée, par hasard, dans une vie dont je n’étais pas fier, et de ce jour-là quelque chose a commencé de changer. J’ai mieux respiré, j’ai détesté moins de choses, j’ai admiré librement ce qui méritait de l’être. Avant toi, hors de toi, je n’adhérais à rien. Cette force, dont tu te moquais quelquefois, n’a jamais été qu’une force solitaire, une force de refus. Avec toi, j’ai accepté plus de choses. J’ai appris à vivre. C’est pour cela sans doute qu’il s’est toujours mêlé à mon amour une gratitude immense.** [...] Tout instant à venir m'est doux car il se trouve vers mon chemin vers toi. »
 
 Tentative de réponse momentanée : Je n'ai pas vraiment de commentaires. Tout est dit. Et c'est pour cela que je n'ai actuellement pas de gratitude envers la vie, car pour moi l'apprentissage de la vie seule sans amour ne vaut rien, et m'a mené vers le combat désespéré et suicidaire pour mes idéaux au lieu d'être dans l'acceptation de la vie. J'espère cependant que cette chance arrivera bientôt avant qu'il ne soit trop tard.
 
@@ -200,7 +200,7 @@ Tentative de réponse momentanée : J'ai rencontré cette femme avec qui j'aurai
 
 7. Issu du film _Masculin Féminin_, de Jean-Luc Godard où l’acteur Jean-Pierre Léaud et Chantal Goya se questionnent l'un l'autre :
 
-CG : **« Qu'est ce que c'est que pour vous le centre du monde ? »** [..]
+CG : **« Qu'est ce que c'est que pour vous le centre du monde ? »** [...]
 
 JPL : « Comme cela, l'amour, je trouve. »
 
@@ -218,7 +218,7 @@ JPL : « Non, je crois que c'est pas possible, comme ça, non, c'est pas possibl
 
 CG : « Regardez moi dans les yeux. Si je vous dis un jour, peut-être je vous aimerais, ça vous ferait plaisir ? »
 
-JPL : « Bien sûr, cela me ferait plaisir. » [..]
+JPL : « Bien sûr, cela me ferait plaisir. » [...]
 
 CG : « Amour, amour,
 Au coeur de l’homme, solitude,
