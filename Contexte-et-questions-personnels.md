@@ -198,7 +198,7 @@ Tentative de réponse momentanée : Je suis définitivement dans la lignée de D
 
 Tentative de réponse momentanée : J'ai rencontré cette femme avec qui j'aurais voulu me marier et construire une famille. Mais, quand mon cœur s'est finalement ouvert, elle n'a pas ou plus voulu de moi. Je dois être trop lent et d'autres choses... Je ne peux épouser le monde, mais qu'une seule personne.
 
-7. Issu du film « _Masculin Féminin_ », de Jean-Luc Godard où l’acteur Jean-Pierre Léaud et Chantal Goya se questionnent l'un l'autre :
+7. Issu du film _Masculin Féminin_, de Jean-Luc Godard où l’acteur Jean-Pierre Léaud et Chantal Goya se questionnent l'un l'autre :
 
 CG : **« Qu'est ce que c'est que pour vous le centre du monde ? »** [..]
 
