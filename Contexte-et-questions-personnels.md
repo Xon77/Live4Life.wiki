@@ -182,7 +182,7 @@ Tentative de réponse momentanée : Je n'ai pas vraiment de commentaires. Tout e
 
 **« Je suis seul et je voudrais être deux. »**
 
-**Réalisation de soi-même ou volonté d'être ensemble à deux ?**
+**Réalisation de soi-même ou volonté d'être et faire ensemble à deux ?**
 À l'inverse de Daniel Prévost, deux autres visions préférant la solitude et la réalisation de soi-même au désir de vivre ensemble comme un couple :
  
 A. Dans une lettre à son mari pour annoncer sa rupture, Anna-Eva Bergman écrit :
