@@ -197,3 +197,16 @@ Tentative de réponse momentanée : Je suis définitivement dans la lignée de D
 « Mariez-vous, mon ami, vous ne savez pas ce que c'est que de vivre seul, à mon âge. La solitude, aujourd'hui, m'emplit d'une angoisse horrible : la solitude dans le logis, auprès du feu, le soir. Il me semble alors que je suis seul sur la terre, affreusement seul, mais entouré de dangers vagues, de choses inconnues et terribles ; et la cloison qui me sépare de mon voisin que je ne connais pas, m'éloigne de lui autant que des étoiles aperçues par ma fenêtre. Une sorte de fièvre m'envahit, une fièvre de douleur et de crainte, et le silence des murs m'épouvante. Il est si profond et si triste, le silence de la chambre où l'on vit seul. Ce n'est pas seulement un silence autour du corps, mais un silence autour de l'âme, et, quand un meuble craque, on tressaille jusqu'au cœur, car aucun bruit n'est attendu dans ce morne logis. »
 
 Tentative de réponse momentanée : J'ai rencontré cette femme avec qui j'aurais voulu me marier et construire une famille. Mais, quand mon cœur s'est finalement ouvert, elle n'a pas ou plus voulu de moi. Je dois être trop lent et d'autres choses... Je ne peux épouser le monde, mais qu'une seule personne.
+
+7. Issu du film « _Masculin Féminin_ », de Jean-Luc Godard où l’acteur Jean-Pierre Léaud et Chantal Goya se questionnent l'un l'autre :
+
+CG : **« Qu'est ce que c'est que pour vous le centre du monde ? »** [..]
+JPL : « Comme cela, l'amour, je trouve. »
+CG : « C'est drôle, moi, je vous aurais dit, moi. Ca vous semble étrange un peu ? Vous ne pensez pas que vous êtes le centre du monde ? »
+JPL : « D'une certaine manière, oui, bien sûr. »
+CG : « Mais de quelle manière ? »
+JPL : « Comme ça, de vivre, d'être, de voir avec ses propres yeux, de parler avec sa propre bouche, de penser avec sa propre tête. »
+CG : **« Est ce que vous pensez qu'on peut vivre tout seul, sans arrêt tout seul ? »**
+JPL : « Non, je crois que c'est pas possible, comme ça, non, c'est pas possible. Je veux dire, on peut pas vivre, c'est ce que je disais comme ça, sans tendresse. Y a de quoi se flinguer. »
+CG : « Regardez moi dans les yeux. Si je vous dis un jour, peut-être je vous aimerais, ça vous ferait plaisir ? »
+JPL : « Bien sûr, cela me ferait plaisir. »
