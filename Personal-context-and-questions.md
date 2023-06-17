@@ -70,6 +70,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 “Every human being is an artist, a freedom being, called to participate in transforming and reshaping the conditions, thinking and structures that shape and inform our lives.” _Joseph Beuys_
 
+“There are two worlds side by side: the world of perception, which is immense, and the world of ideas, which is tiny. And the problem with words is that they are in-between, acting as intermediaries between these worlds. [...] When you're an artist, you have to remain a child for life. A child is perpetually in a state of discovery, because he doesn't know. So, naturally, they discard preconceived ideas. Children play and build without thinking, without preparation. They're not governed by fear. They just go for it. And even as you get older, you have to keep moving forward, surpassing yourself again and again, exploring, overcoming obstacles, swimming, clearing a path. When you're a painter, you can't stick to your habits. You have to be curious, you have to keep an open mind at all times. I confess I have no principles when it comes to painting. In fact, I don't think there's any need for principles in painting. To create, you have to forget principles, to detach yourself from them. Principle fades away in creation.“ _Raphaëlle Ricol_
+
 ## - Principles, commitment and the absolute
 
 “We only need morality for lack of love.” _André Comte Sponville_
