@@ -214,6 +214,6 @@ CG: “Love, love, In the heart of man, solitude, And your face is upturned, On 
 
 8. From a report/interview on Jean-Luc Verna's visual work :
 
-"In my drawings, I could talk about a lot of very specific things, like what it's like to be born in the 60s, what it's like to grow old, what it's like to live in a country at war, all these things that for me are symptoms of a single disease, which is life. And I prefer the overall subject to be the vicissitudes of life, which are the same and will always be the same, from the beginning of humanity to its end, i.e. "we live, we love, we unlove, we die".
+“In my drawings, I could talk about a lot of very specific things, like what it's like to be born in the 60s, what it's like to grow old, what it's like to live in a country at war, all these things that for me are symptoms of a single disease, which is life. And I prefer the overall subject to be **the vicissitudes of life, which are the same and will always be the same, from the beginning of humanity to its end, i.e. "we live, we love, we unlove, we die**“.
 
 Momentary question attempt : Can't we go on loving forever, even if the other's love has died ? Can't love continue between two people/souls, despite the hazards and constraints of life ? Don't we keep a trace of love anchored within us that spreads into our future lives of love ?
