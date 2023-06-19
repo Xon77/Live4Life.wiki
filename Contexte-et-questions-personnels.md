@@ -162,6 +162,8 @@ Des amants qui n'ont point d'autre lit que leurs bras. » _J'inventerai pour toi
 Tentative de réponse momentanée : Si la personne est toujours en vie, un coeur pourrait parfois peut-être guérir que de cette même personne qui l'a brisé, si elle nous prend dans ses bras, en nous disant simplement et sincèrement la plus belle des phrases : je t'aime.
 Si elle n'est plus en vie ou quoiqu'il en soit, d'autres mots ne sauraient le guérir selon moi, bien que certains considèrent qu'il y ait certaines visions de la nature qui peuvent le guérir de toutes les douleurs. Une guérison partielle ne pourrait venir que de la foi dans la vie et dans ce monde, bien qu'ils soient à la fois beaux et horribles, en donnant le plus d'amour possible... Je m'y efforce, mais n'ai pas encore vraiment réussi... car sans amour, il est difficile de redonner de l'amour à des personnes qui ne sont pas capables de tout partager et dont les visions non portées sur le partage envers l'humanité toute entière ne m'intéressent pas vraiment.
 
+***
+
 2. Issu du film « _Mr Morgan's Last love_ », où l’acteur Michael Caine répond à une question :
 
 **« Pourquoi as tu arrêté d’aimer la vie ?**
@@ -170,17 +172,23 @@ Si elle n'est plus en vie ou quoiqu'il en soit, d'autres mots ne sauraient le gu
 
 Tentative de réponse momentanée : Sans cette dernière partie, un véritable amour avec une personne, la vie n'a pas vraiment de sens pour moi si je ne peux partager l'intimité avec une personne. Et, plus le temps passe sans cette rencontre, plus on s'essouffle. Seules les personnes seules depuis des temps immémoriaux sans une réelle famille peuvent comprendre cela. C'est aussi la raison pour laquelle j'ai commencé ce projet de vie, car je me serais sûrement adapté à ce putain de monde commercial avec cette rencontre, comme la majorité des gens. Il est maintenant trop tard.
 
+***
+
 3. Issu du livre _Clair de femme_ de Romain Gary : 
 
 **« Je songe souvent à ce que nous serions devenus si nous ne nous étions pas rencontrés [...] Il y a tant d'hommes et de femmes qui se ratent ! Qu'est ce qu'ils deviennent ? De quoi vivent ils ? C'est terriblement injuste. Il me semble que si je ne t'avais pas connu, j'aurais passé ma vie à te haïr.** - C'est justement pourquoi tu vois tant de gens haineux. Tu vois plein de gens qui haïssent tous ceux qu'ils n'ont pas rencontrés, c'est même ce qu'on appelle l'amitié entre les peuples. »
 
 Tentative de réponse momentanée : Pour les personnes hyper-senssibles pour qui l'amour est essentiel, ils deviennent des morts vivant. A ce jour, j'ai vécu grace à ce projet de création spatiale. Mais le jour ou cela s'arrêtera, ma vie s'arrêtera aussi si je suis toujours seul. Je ne vieillirai pas dans la solitude et sans argent dans ce monde capitaliste. J'ai suffisamment vécu la solitude (amoureuse) dans ma vie. Les opportunités de rencontre de la vie décideront de la fin de ma vie. Pour ne pas avoir eu la chance de rencontrer un amour durable sur plusieurs années (si cela n'arrive prochainement, il sera trop tard), je haïrai la vie pour ce qu'elle m'a offert ou infligé. J'ai fait ce que j'ai pu malgré ma timidité, mais je ne la remercierai jamais de m'avoir endurci dans la solitude au lieu de m'attendrir dans l'intimité à deux.
 
+***
+
 4. Issu des _correspondances_ entre Romain Gary et Maria Casarès :
 
 **« Tu es entrée, par hasard, dans une vie dont je n’étais pas fier, et de ce jour-là quelque chose a commencé de changer. J’ai mieux respiré, j’ai détesté moins de choses, j’ai admiré librement ce qui méritait de l’être. Avant toi, hors de toi, je n’adhérais à rien. Cette force, dont tu te moquais quelquefois, n’a jamais été qu’une force solitaire, une force de refus. Avec toi, j’ai accepté plus de choses. J’ai appris à vivre. C’est pour cela sans doute qu’il s’est toujours mêlé à mon amour une gratitude immense.** [...] Tout instant à venir m'est doux car il se trouve vers mon chemin vers toi. »
 
 Tentative de réponse momentanée : Je n'ai pas vraiment de commentaires. Tout est dit. Et c'est pour cela que je n'ai actuellement pas de gratitude envers la vie, car pour moi l'apprentissage de la vie seule sans amour ne vaut rien, et m'a mené vers le combat désespéré et suicidaire pour mes idéaux au lieu d'être dans l'acceptation de la vie. J'espère cependant que cette chance arrivera bientôt avant qu'il ne soit trop tard.
+
+***
 
 5. Issu du livre _Tu ne sauras jamais combien je t’aime_ de Daniel Prévost : 
 
@@ -196,11 +204,15 @@ B. « Je dois rester seul et savoir que je suis seul pour regarder la nature, la
 
 Tentative de réponse momentanée : Je suis définitivement dans la lignée de Daniel Prévost. Je peux comprendre le besoin solitude, mais dans sa forme extrême, elle peut aussi devenir la perte de soi-même pour certains individus. Je n'ai pas un amour prioritaire et absolu pour l'art, j'aurais toujours préféré celui d'une personne. Si j'ai tenté de créer cet outil de performance spatial, c'est en partie pour combler ce vide dans mon existence, d'une présence, d'un amour réciproque et intime. L'idéal est bien sûr de connaître et d'expérimenter les deux : l'amour de l'art et d'une personne. Mais, si les deux ne peuvent être expérimentés ou du moins un des deux qui ne puisse continuer en raison des contraintes de la vie, la vie s'arrêtera pour moi.
 
+***
+
 6. Issu de _Bel ami_ de Guy de Maupassant : 
 
 « Mariez-vous, mon ami, vous ne savez pas ce que c'est que de vivre seul, à mon âge. La solitude, aujourd'hui, m'emplit d'une angoisse horrible : la solitude dans le logis, auprès du feu, le soir. Il me semble alors que je suis seul sur la terre, affreusement seul, mais entouré de dangers vagues, de choses inconnues et terribles ; et la cloison qui me sépare de mon voisin que je ne connais pas, m'éloigne de lui autant que des étoiles aperçues par ma fenêtre. Une sorte de fièvre m'envahit, une fièvre de douleur et de crainte, et le silence des murs m'épouvante. Il est si profond et si triste, le silence de la chambre où l'on vit seul. Ce n'est pas seulement un silence autour du corps, mais un silence autour de l'âme, et, quand un meuble craque, on tressaille jusqu'au cœur, car aucun bruit n'est attendu dans ce morne logis. »
 
 Tentative de réponse momentanée : J'ai rencontré cette femme avec qui j'aurais voulu me marier et construire une famille. Mais, quand mon cœur s'est finalement ouvert, elle n'a pas ou plus voulu de moi. Je dois être trop lent et d'autres choses... Je ne peux épouser le monde, mais qu'une seule personne.
+
+***
 
 7. Issu du film _Masculin Féminin_, de Jean-Luc Godard où l’acteur Jean-Pierre Léaud et Chantal Goya se questionnent l'un l'autre :
 
@@ -230,6 +242,8 @@ Et ton visage est renversé,
 Sur mon front de femme toute nue,
 Et mon amour est dans la mer, dans les songes,
 Et nous voici contre la mort. »
+
+***
 
 8. Issu d'un reportage/interview sur le travail plastique de Jean-Luc Verna :
 
