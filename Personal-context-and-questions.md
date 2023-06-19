@@ -22,8 +22,6 @@ I knew the Faculty of Music of Montreal at a time of transition: In the past, at
 
 Although I have cut off my relations with the University of Montréal (at least with certain professors), this will not prevent me from returning there on occasion to see certain interesting conferences. But, just like the SAT, I try to avoid these places as much as possible, because I don't need to surround myself with people who toughen me up. I only need people who soften me up.
 
-The writer Andreï Makine once evoked, the sentence, formulated by Dostoyeski “Beauty will save the world”, “means everything without saying anything”: “I think that what will save the world is perhaps completely desperate attempt of the last poets and the last writers who say : man is not a piece of flesh, man is not his social status, man is not these little worldliness, the man is not someone who with 30 million spectators watches a football match while people are dying in Ukraine. The man is something else. And the poets try to say it. And that, that vision will save the world, I believe.” However, like the writer Michel Houellebecq, I believe more and more that no great theory or idea, not even beauty, will save the world, just love and its beauty.
-
 My vision, philosophy or belief are obviously to be moderated and time and life (if it gives me the time) will surely perhaps help me to do so...
 
 ***
@@ -91,6 +89,11 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 ***
 
 # Beginning of a critique on my closed principles, beliefs or commitments advocating for open source and its consequences and contradictions
+
+The writer Andreï Makine once evoked, the sentence, formulated by Dostoyeski “Beauty will save the world”, “means everything without saying anything”: “I think that what will save the world is perhaps completely desperate attempt of the last poets and the last writers who say : man is not a piece of flesh, man is not his social status, man is not these little worldliness, the man is not someone who with 30 million spectators watches a football match while people are dying in Ukraine. The man is something else. And the poets try to say it. And that, that vision will save the world, I believe.” 
+
+
+However, like the writer Michel Houellebecq, I believe more and more that no great theory or idea, not even beauty, will save the world, just love and its beauty.
 
 As a lesson from the little prince might teach, ”there are no good or bad people, there are people who do what they can as best they can, according to what they have and what they have received. A person cannot give what he does not have, so it is important to always cultivate love.”
 
