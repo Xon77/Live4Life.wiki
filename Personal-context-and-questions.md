@@ -150,6 +150,8 @@ For lovers who have no other bed than their arms.“ _I will invent for you the 
 
 Momentary response attempt : If the person is still alive, a heart could sometimes perhaps heal only from that same person who broke it, if they take us in their arms, telling us simply and sincerely the most beautiful of sentences : I love you. If she is no longer alive or whatever, other words cannot heal a heart him in my opinion, although some consider that there are certain visions of nature which can heal them of all pains. Partial healing could only come from faith in life and in this world, though they are both beautiful and horrible, giving as much love as possible... I try to do it but I have not really succeeded yet... since without love, it is difficult to give love back to people who are not able to share everything and whose visions not focused on sharing to the whole humanity do not really interest me.
 
+***
+
 2. From the film "_Mr Morgan's Last love_", where the actor Michael Caine answers a question :
 
 **“Why did you stop loving life ?**
