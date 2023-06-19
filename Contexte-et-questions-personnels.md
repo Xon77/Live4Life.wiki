@@ -231,7 +231,7 @@ Sur mon front de femme toute nue,
 Et mon amour est dans la mer, dans les songes,
 Et nous voici contre la mort. »
 
-7. Issu d'un reportage/interview sur le travail plastique de Jean-Luc Verna :
+8. Issu d'un reportage/interview sur le travail plastique de Jean-Luc Verna :
 
 « Dans mes dessins, je pourrais parler de plein de choses très spécifiques, de qu’est que c’est d’être né dans les années 60, qu’est ce que c’est que le vieillissement, qu’est ce que c’est que de vivre dans un pays en guerre, de toutes ces choses qui sont pour moi les symptômes d’une seule maladie, qui est la vie. Et je préfère que le sujet global, ce soit les **vicissitudes de la vie, qui sont les mêmes et qui seront toujours les mêmes, depuis le début de l’humanité jusqu’à son terme, c’est à dire : « on vit, on aime, on désaime, on meurt** ».
 
