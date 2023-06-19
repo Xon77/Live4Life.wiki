@@ -160,17 +160,23 @@ Momentary response attempt : If the person is still alive, a heart could sometim
 
 Momentary response attempt : Without this last part, a real love with a person, life has no real meaning to me without sharing intimacy with a person. And, the more the time goes by without this meeting, the more you get out of breath. Only people who have been alone since time immemorial without a real family can understand that. This is also the reason why I started this life project, because I would surely have adapted to this fucking business world with this meeting, like most people. It is now too late.
 
+***
+
 3. From the book _Clair de femme_ by Romain Gary :
 
 **“I often think about what we would have become if we hadn't met [...] There are so many men and women who miss each other ! What do they become ? What do they live on ? It is terribly unfair. It seems to me that if I hadn't known you, I would have spent my life hating you.** - That's exactly why you see so many hateful people. You see a lot of people who hate everyone they haven't met, it's even what we call friendship between peoples.“
 
 Momentary response attempt : For hyper-sensitive people for whom love is essential, they become living dead. To this day, I have lived thanks to this spatial creation project. But the day it stops, my life will stop too if I'm still alone. I will not grow old in solitude and without money in this capitalist world. I have experienced intimate loneliness (without a lover) enough in my life. Life meeting opportunities will decide of my life end. For not having had the chance to find a lasting love over several years (if it does not happen soon, it will be too late), I will hate life for what it has offered or inflicted on me. I did what I could in spite of my shyness, but I will never thank life for having toughened me up in solitude instead of softening me in the intimacy of two.
 
+***
+
 4. From the _correspondence_ between Romain Gary and Maria Casarès :
 
 **“You came, by chance, into a life I wasn't proud of, and from that day on something began to change. I breathed better, I hated fewer things, I freely admired what deserved to be admired. Before you, apart from you, I didn't believe in anything. This strength, which you sometimes mocked, was never anything but a solitary strength, a strength of refusal. With you, I accepted more things. I learned to live. That's probably why my love has always been mingled with immense gratitude.** [...] Every moment to come is sweet to me because it's on my way to you.“
 
 Momentary response attempt : I don't really have any comments. It's all been said. And that's why I currently have no gratitude towards life, because for me learning to live alone without love is worthless, and has led me towards the desperate and suicidal fight for my ideals instead of being in acceptance of life. I hope, however, that this chance will come soon, before it's too late.
+
+***
 
 5. From the book _You'll never know how much I love you_ by Daniel Prévost :
 
@@ -184,11 +190,15 @@ B. “I need to be alone and know that I am alone to look at nature, to feel it 
 
 Momentary response attempt : I am definitely in line with Daniel Prévost. I can understand the need for solitude, but in its extreme form, it can also become the loss of self for some individuals. I don't have a priority and absolute love for art, I would always prefer that of a person. If I tried to create this spatial performance tool, it is partly to fill this void in my existence, of a presence, of a reciprocal and intimate love. The ideal is of course to know and experience both : the love of art and of a person. But, if both cannot be experienced, or at least one of them cannot continue due to life constraints, life will stop for me.
 
+***
+
 6. From Guy de Maupassant's _Bel ami_ : 
 
 “Get married, my friend, you don't know what it's like to live alone, at my age. Solitude, today, fills me with a horrible anguish : solitude in the dwelling, by the fire, in the evening. It seems to me then that I'm alone on earth, horribly alone, but surrounded by vague dangers, unknown and terrible things; and the partition that separates me from my neighbor, whom I don't know, distances me from him as much as from the stars seen through my window. A kind of fever comes over me, a fever of pain and fear, and the silence of the walls frightens me. It's so deep and so sad, the silence of the room where one lives alone. It's not just a silence around the body, but a silence around the soul, and, when a piece of furniture creaks, one shudders to the core, for no sound is expected in this dreary dwelling.“
 
 Momentary response attempt : I met this woman with whom I wanted to marry and build a family. But, when my heart finally opened up, she didn't want me or didn't want me anymore. I must be too slow and other things... I can't marry the world, but only one person.
+
+***
 
 7. From Jean-Luc Godard's movie _Masculin Féminin_, in which actor Jean-Pierre Léaud and Chantal Goya ask each other :
 
@@ -213,6 +223,8 @@ CG: “Look me in the eye. If I said to you one day, maybe I'd love you, would t
 JPL: “Of course it would please me.“ [...]
 
 CG: “Love, love, In the heart of man, solitude, And your face is upturned, On my naked woman's forehead, And my love is in the sea, in the dreams, And here we are against death.“
+
+***
 
 8. From a report/interview on Jean-Luc Verna's visual work :
 
