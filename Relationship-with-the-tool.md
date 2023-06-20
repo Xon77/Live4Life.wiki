@@ -25,8 +25,12 @@ As I said in 2018 during the ICMC conference in Daegu, South Korea, to present m
 
 ***
 
-# A project in the form of Art Brut ?
+# A life project 
 
+Live 4 Life has become for a life project. Even if there are some differences, it has many similitudes with the spirit of the performer Steven Cohen, especially about his project _Boudoir_, when he says : « I’ve been working on it for so long that I’ve almost lost the sense of why I am doing it. […] It is almost unworkable trying to incorporate performance into installation to visual art, plastic video. This (work) was intended as an accumulation of everything I have collected in my life, put it in a single space, and also trying  to say everything that have happened in my life in a single work. But, none of that is going to happen. […] It is interesting because everything I ever wanted was a lot of everything. But I came to realize that it’s not what you need in making good art. In fact, endless resources can be an impediment to saying what you need to say. There’s a whole of everything and not enough something. Almost not enough me. Because I thought it was the last work I’ll ever make, I wanted to make it bigger, better, braver, fuller, more fabulous than ever. But, it is any of those things. I also haven’t started, so I don’t know what it is, or how it will work or where it worked.
+
+# A project in the form of Art Brut ?
+ 
 The **Live 4 life project** can be considered as **a form of art brut**, also called outsider art, art of the insane or singular art, **in the field of sound and the creation of digital tools in its primitive, infantile and obsessive form**. The project approaches art brut in certain aspects and moves away from it by considering others.
 
 It comes close in the sense that what is important is the process, the energy of creation with the compelling need to do it. The conservation of works outside the place and the moment (hic and nunc) and life is of no importance. This project was a refuge from this world, from the madness and the traumas that had triggered it. It was thus an attempt to build me an inhabitable world, to escape the boredom and hardness of life in solitude. It started at a time when I was not going well in my life (it hasn't changed much and won't get better until I have a lover in my life), where I tried to fill a pain. It offers an individual aesthetic, not a story of categories, but a story of individuals, the pursuit of my own personal vision.
