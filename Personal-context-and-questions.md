@@ -238,3 +238,14 @@ CG: “Love, love, In the heart of man, solitude, And your face is upturned, On 
 
 Momentary question attempt : Can't we go on loving forever, even if the other's love has died ? Can't love continue between two people/souls, despite the hazards and constraints of life ? Don't we keep a trace of love anchored within us that spreads into our future lives of love ?
 
+***
+
+9. From the film _Mademoiselle de Jonquières_, itself loosely based on a story by Diderot :
+
+“Nature is changeable. I only believe in friendship. When love is linked to the flesh, it becomes as fragile as the flesh itself. Nothing can spoil it. [...] You love her and she doesn't love you. Love stories are always like that. There's always one who loves too much and one who loves too little. My father used to say that nature doesn't like equality, that it likes to bother us. You always need one who is more and one who is less in all subjects and all matters, even those of pleasure. [...]
+
+The French language is right : Happiness (bonheur)  is just one good hour (bonne heure) among many.
+
+You're wrong : happiness that doesn't last is called pleasure.“
+
+Momentary question attempt : Can we or can I really experience a lasting and equitable love, without separating this link between two bodies and souls ?
