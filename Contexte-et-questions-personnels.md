@@ -263,7 +263,7 @@ Tentative de questionnement momentané : Ne peut-on pas continuer à aimer pour 
 
 9. Issu du film _Mademoiselle de Jonquières_, lui-même librement inspiré d'un récit de Diderot :
 
-« La nature est changeante. Je ne crois qu'à amitié. L'amour quand il est lié à la chair devient aussi fragile que celle-ci. Un rien l'abîme. [...] Tu l'aimes et elle ne t'aime pas. Les histoires d'amour, c'est toujours comme celà. Il en faut toujours un qui aime trop et l'autre pas assez. Mon père disait que la nature n'aime pas l'égalité, qu'elle se plaît à nous tracasser. Il en faut toujours un qui est plus et un qui est moins dans tous les sujets et toutes les matières, même celles du plaisir. [...]
+« **La nature est changeante. Je ne crois qu'à amitié. L'amour quand il est lié à la chair devient aussi fragile que celle-ci. Un rien l'abîme.** [...] Tu l'aimes et elle ne t'aime pas. Les histoires d'amour, c'est toujours comme celà. Il en faut toujours un qui aime trop et l'autre pas assez. Mon père disait que la nature n'aime pas l'égalité, qu'elle se plaît à nous tracasser. Il en faut toujours un qui est plus et un qui est moins dans tous les sujets et toutes les matières, même celles du plaisir. [...]
 
 - Notre langue est juste : Le bonheur n'est qu'une bonne heure parmi les autres heures. 
 
