@@ -144,6 +144,12 @@ For lovers who have no other bed than their arms.“ _I will invent for you the 
 
 # Endless questions and hopes
 
+0. One of naturo-biologist and astro-biologist Nathalie Cabrol's answers to the question : **“What is life?“**
+
+“No definitions, but descriptions of life. Life is bio-physics. Schrödinger and the new models today think that life is inevitable in the universe, because it's the way to fight entropy, which is chaos and disorder.“
+
+***
+
 1. From the film _Val Kilmer - A life between "Top Gun" and "The Doors"_, where Val Kilmer plays and takes up the words of Mark Twain :
 
 **“How do you heal a broken heart ? What are the words that heal a broken heart ? I know it's not the most important question in the world, but it's the ball and chain around my memory tonight.“**
