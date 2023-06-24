@@ -256,3 +256,15 @@ Et nous voici contre la mort. »
 « Dans mes dessins, je pourrais parler de plein de choses très spécifiques, de qu’est que c’est d’être né dans les années 60, qu’est ce que c’est que le vieillissement, qu’est ce que c’est que de vivre dans un pays en guerre, de toutes ces choses qui sont pour moi les symptômes d’une seule maladie, qui est la vie. Et je préfère que le sujet global, ce soit **les vicissitudes de la vie, qui sont les mêmes et qui seront toujours les mêmes, depuis le début de l’humanité jusqu’à son terme, c’est à dire : on vit, on aime, on désaime, on meurt** ».
  
 Tentative de questionnement momentané : Ne peut-on pas continuer à aimer pour toujours, même si l'amour de l'autre est mort ? L'amour, ne peut-il pas continuer entre deux personnes/âmes malgré les aléas et contraintes de la vie ? Ne garde t-on pas une trace d'amour ancrée en nous qui se diffuse dans nos futurs vies d'amours ?
+
+***
+
+9. Issu du film _Mademoiselle de Jonquières_, lui-même librement inspiré d'un récit de Diderot :
+
+« La nature est changeante. Je ne crois qu'à amitié. L'amour quand il est lié à la chair devient aussi fragile que celle-ci. Un rien l'abîme. [...] Tu l'aimes et elle ne t'aime pas. Les histoires d'amour, c'est toujours comme celà. Il en faut toujours un qui aime trop et l'autre pas assez. Mon père disait que la nature n'aime pas l'égalité, qu'elle se plaît à nous tracasser. Il en faut toujours un qui est plus et un qui est moins dans tous les sujets et toutes les matières, même celles du plaisir. [...]
+
+- Notre langue est juste : Le bonheur n'est qu'une bonne heure parmi les autres heures. 
+
+- Vous vous trompez : Un bonheur qui ne dure pas, on appelle cela du plaisir. »
+
+Tentative de questionnement momentané : Peut-on ou puis-je réellement expérimenter un amour durable et équitable, sans séparer ce lien entre deux corps et âmes ?
