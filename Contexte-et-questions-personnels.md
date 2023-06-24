@@ -154,6 +154,12 @@ Des amants qui n'ont point d'autre lit que leurs bras. » _J'inventerai pour toi
 
 # Questions et espoirs infinis
 
+0. Réponse de la naturo-biologiste et astrobiologie Nathalie Cabrol à la question « **Qu'est ça que la vie ?** »
+
+« Pas de définition, mais des description de la vie. La vie, c'est de la bio-physique. Schrödinger et les nouveaux modèles aujourd'hui pensent que la vie est inévitable dans l'univers, car c'est le moyen de combattre l'entropie, qui est le chaos et le désordre. »
+
+***
+
 1. Issu du film _Val Kilmer - Une vie entre « Top Gun » et « The Doors »_, où Val Kilmer joue et reprend les propos de Mark Twain :
 
 **« Comment guérit-on un coeur brisé ? Quels sont les mots qui guérissent un coeur brisé ?**
