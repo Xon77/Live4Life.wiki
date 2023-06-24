@@ -244,7 +244,7 @@ Momentary question attempt : Can't we go on loving forever, even if the other's 
 
 9. From the film _Mademoiselle de Jonquières_, itself loosely based on a story by Diderot :
 
-“Nature is changeable. I only believe in friendship. When love is linked to the flesh, it becomes as fragile as the flesh itself. Nothing can spoil it. [...] You love her and she doesn't love you. Love stories are always like that. There's always one who loves too much and one who loves too little. My father used to say that nature doesn't like equality, that it likes to bother us. You always need one who is more and one who is less in all subjects and all matters, even those of pleasure. [...]
+“**Nature is changeable. I only believe in friendship. When love is linked to the flesh, it becomes as fragile as the flesh itself. A mere nothing can spoil it.** [...] You love her and she doesn't love you. Love stories are always like that. There's always one who loves too much and one who loves too little. My father used to say that nature doesn't like equality, that it likes to bother us. You always need one who is more and one who is less in all subjects and all matters, even those of pleasure. [...]
 
 The French language is right : Happiness (bonheur)  is just one good hour (bonne heure) among many.
 
