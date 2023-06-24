@@ -76,7 +76,7 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 « Chaque être humain est un artiste, un être de liberté, appelé à participer à la transformation et au remodelage des conditions, de la pensée et des structures qui façonnent et informent nos vies. » _Joseph Beuys_
 
-« L'homme est la nature prenant conscience d'elle même. » de Élisée Reclus dans la préface du premier tome de "L'homme et la terre" publié en 1905, année de sa mort.
+« L'homme est la nature prenant conscience d'elle même. » de _Élisée Reclus_ dans la préface du premier tome de "L'homme et la terre" publié en 1905, année de sa mort.
 
 « Il y a deux mondes côte à côte : le monde de la perception, qui est immense et le monde des idées, qui est tout petit. Et le problème avec les mots, c’est qu’ils sont dans l’entre deux, et sont des intermédiaires entre ces mondes. [...] Quand on est un artiste, il faut rester un enfant à vie, ça on le sait. Car un enfant, il est perpétuellement dans la découverte, car il ne sait pas. Donc, naturellement, il écarte les idées reçues. Un enfant, il s’amuse, il construit sans réfléchir, sans préparation. Il n’est pas régie par la peur. Il fonce direct. Et même en prenant de l’âge, il faut continuer à avancer, se dépasser encore et encore, explorer, surmonter les embuches, nager, se frayer un chemin. Quand on est artiste peintre, on ne doit pas rester sur ses habitudes. Il faut être curieux, il faut garder en permanence une ouverture d’esprit. Moi, j’avoue, je n’ai pas de principes dans ma peinture. Je crois même qu’il n’y a pas à avoir de principes en peinture. Pour créer, il faut oublier les principes, s’en détacher. Le principe s’efface dans la création. » _Raphaëlle Ricol_
 
