@@ -214,7 +214,7 @@ CG: **“What is the center of the world for you ?“** [...]
 
 JPL: “Like that, **love**, I find.“
 
-CG: “That's funny, I would have told you, **me**. Does it seem strange to you? Don't you think you're the center of the world ?“
+CG: “That's funny, I would have told you, **me**. Does it seem strange to you ? Don't you think you're the center of the world ?“
 
 JPL: “In a way, yes, of course.“
 
