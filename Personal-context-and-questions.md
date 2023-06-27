@@ -146,7 +146,7 @@ For lovers who have no other bed than their arms.“ _I will invent for you the 
 
 # Endless questions and hopes
 
-0. One of naturo-biologist and astro-biologist Nathalie Cabrol's answers to the question : **“What is life?“**
+0. One of naturo-biologist and astro-biologist Nathalie Cabrol's answers to the question : **“What is life ?“**
 
 “No definitions, but descriptions of life. Life is bio-physics. Schrödinger and the new models today think that life is inevitable in the universe, because it's the way to fight entropy, which is chaos and disorder.“
 
