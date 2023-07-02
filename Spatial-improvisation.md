@@ -28,7 +28,7 @@ The performer Steven Cohen says : “You know how I really feel when I’m perfo
 
 ## To focus on the real instant
 
-As I have a natural tendency to focus too much on the heavy past or the slipping future, I have chosen real time to better learn and apprehend the life of the moment and a certain happiness. As Nietzsche says in Genealogy of Morals: “The man who is unable to sit on the threshold of the moment, forgetting all the events of the past, the man who cannot without vertigo and without fear stand up for a moment as if in victory, will never know what happiness is, and what is worse, he will never do anything to give happiness to others.“
+As I have a natural tendency to focus too much on the heavy past or the slipping future, I have chosen real time to better learn and apprehend the life of the moment and a certain happiness. As Nietzsche says in Genealogy of Morals : “The man who is unable to sit on the threshold of the moment, forgetting all the events of the past, the man who cannot without vertigo and without fear stand up for a moment as if in victory, will never know what happiness is, and what is worse, he will never do anything to give happiness to others.“
 
 ***
 
