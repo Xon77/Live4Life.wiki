@@ -30,7 +30,7 @@ The performer Steven Cohen says : “You know how I really feel when I’m perfo
 
 ***
 
-# Quotations :
+# Other Quotations :
 
 “You must have chaos within you to give birth to a dancing star.“ _Nietzsche_
 
