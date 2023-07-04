@@ -52,7 +52,7 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 **« Puisque l'amour ne vaut pas plus ni moins que ce qu'il dure... »** de la chanson de Marie sur des paroles de _Pierre Perrault_ dans le documentaire _Le règne du jour_
 
-**« Je crois que l'amour va toujours de pair avec l'amour, on ne peut pas aimer tout seul de son côté, je n'y crois pas à ça, je ne crois pas aux amours désespérées qu'on vit solitairement.
+**« Je crois que l'amour va toujours de pair avec l'amour, on ne peut pas aimer tout seul de son côté, je n'y crois pas à ça, je ne crois pas aux amours désespérés qu'on vit solitairement.
 Il m'aimait tellement que je devais l'en aimer, il me désirait tellement que je devais l'en désirer.
 Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que vous ennuyez, totalement, je ne crois pas à ça. »** _Marguerite Duras_ dans _La Vie matérielle_
 
