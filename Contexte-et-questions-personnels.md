@@ -248,7 +248,7 @@ JPL : « Comme ça, de vivre, d'être, de voir avec ses propres yeux, de parler 
 
 CG : **« Est ce que vous pensez qu'on peut vivre tout seul, sans arrêt tout seul ? »**
 
-JPL : « Non, je crois que c'est pas possible, comme ça, non, c'est pas possible. Je veux dire, on peut pas vivre, c'est ce que je disais comme ça, sans tendresse. Y a de quoi se flinguer. »
+JPL : **« Non, je crois que c'est pas possible, comme ça, non, c'est pas possible. Je veux dire, on peut pas vivre, c'est ce que je disais comme ça, sans tendresse. Y a de quoi se flinguer. »**
 
 CG : « Regardez moi dans les yeux. Si je vous dis un jour, peut-être je vous aimerais, ça vous ferait plaisir ? »
 
