@@ -196,7 +196,7 @@ A. Des _correspondances_ avec Maria Casarès :
 
 **« Tu es entrée, par hasard, dans une vie dont je n’étais pas fier, et de ce jour-là quelque chose a commencé de changer. J’ai mieux respiré, j’ai détesté moins de choses, j’ai admiré librement ce qui méritait de l’être. Avant toi, hors de toi, je n’adhérais à rien. Cette force, dont tu te moquais quelquefois, n’a jamais été qu’une force solitaire, une force de refus. Avec toi, j’ai accepté plus de choses. J’ai appris à vivre. C’est pour cela sans doute qu’il s’est toujours mêlé à mon amour une gratitude immense.** [...] Tout instant à venir m'est doux car il se trouve vers mon chemin vers toi. »
 
-A. D'un interview de l'ORTF en mars 1972 : 
+B. D'un interview de l'ORTF en mars 1972 : 
 
 RG : « Je suis pour la vie du couple et pour la vie de famille. En réalité, je ne suis ni pour ni contre, je suis pour le bonheur là où les gens le trouvent. Il y a des gens qui trouvent leur bonheur dans la vie de famille et les autres qui le trouvent dans les bistrots ou ailleurs... »
 
