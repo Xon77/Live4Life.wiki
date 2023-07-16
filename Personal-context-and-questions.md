@@ -178,9 +178,19 @@ Momentary response attempt : For hyper-sensitive people for whom love is essenti
 
 ***
 
-4. From the _correspondence_ between Romain Gary and Maria Casarès :
+4. Again from Romain Gary : 
+
+A. From the _correspondence_ with Maria Casarès :
 
 **“You came, by chance, into a life I wasn't proud of, and from that day on something began to change. I breathed better, I hated fewer things, I freely admired what deserved to be admired. Before you, apart from you, I didn't believe in anything. This strength, which you sometimes mocked, was never anything but a solitary strength, a strength of refusal. With you, I accepted more things. I learned to live. That's probably why my love has always been mingled with immense gratitude.** [...] Every moment to come is sweet to me because it's on my way to you.“
+
+B. From an ORTF interview in March 1972 :
+
+RG : “I'm in favor of married life and family life. In reality, I'm neither for nor against, I'm for happiness wherever people find it. There are people who find their happiness in family life and others who find it in bistros or elsewhere...“
+
+Q : **“Where do you find your happiness?“**
+
+RG : “Like everyone else. **For me, the unity in life is the couple, that's the ideal** [...] **In the end, the truth is that the unity remains a couple. When there's no couple, there's nothing.**“
 
 Momentary response attempt : I don't really have any comments. It's all been said. And that's why I currently have no gratitude towards life, because for me learning to live alone without love is worthless, and has led me towards the desperate and suicidal fight for my ideals instead of being in acceptance of life. I hope, however, that this chance will come soon, before it's too late.
 
@@ -224,7 +234,7 @@ JPL: “Like this, to live, to be, to see with your own eyes, to speak with your
 
 CG: **“Do you think it's possible to live on your own, all the time on your own ?“**
 
-JPL: “No, I don't think it's possible, like that, no, it's not possible. I mean, you can't live, that's what I was saying, without tenderness. It's enough to get you killed.“
+JPL: **“No, I don't think it's possible, like that, no, it's not possible. I mean, you can't live, that's what I was saying, without tenderness. It's enough to get you killed.“**
 
 CG: “Look me in the eye. If I said to you one day, maybe I'd love you, would that make you happy ?“
 
