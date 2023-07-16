@@ -261,3 +261,11 @@ The French language is right : Happiness (bonheur)  is just one good hour (bonne
 You're wrong : happiness that doesn't last is called pleasure.“
 
 Momentary question attempt : Can we or can I really experience a lasting and equitable love, without separating this link between two bodies and souls ?
+
+***
+
+10. From the book _Julie ou la nouvelle Héloïse_ by Jean Jacques Rousseau :
+
+“I see, my friend, **by the temper of our souls** and the common turn of our tastes, that love will be the great business of our lives. When once it has made the deep impressions we have received, it must extinguish or absorb all other passions; the slightest cooling would soon be for us the languor of death; an invincible disgust, an eternal boredom, would succeed extinguished love, and **we would not know how to live long after ceasing to love**.“
+
+Momentary reflection : Although love has been the great business, or rather expectation, of my life, I don't think I've been loved by the few women I've been able to love, as much as I've been able to love them, because they've never yet wanted to commit to me. **I've become nothing more than a homeless person, a beggar or a Kleenex of love** in a consumer society, where commitment over time is difficult to maintain, or at least I've never succeeded in doing so to this day. We're all just hopes, which rarely come true. To my loneliness in love, I've sometimes been awkwardly told to get a cat to compensate for the lack of tenderness. To this unsuitable proposal, I can retort ironically in the same vein that some cats or animals receive more love and tenderness from their owners than some men. While I may love animals, I surely focus too much on the human race, also for its complexity, although it can hurt. I would never say that I prefer animals to people, because it's simply not comparable...
