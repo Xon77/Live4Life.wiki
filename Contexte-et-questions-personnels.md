@@ -280,3 +280,11 @@ Tentative de questionnement momentané : Ne peut-on pas continuer à aimer pour 
 - Vous vous trompez : Un bonheur qui ne dure pas, on appelle cela du plaisir. »
 
 Tentative de questionnement momentané : Peut-on ou puis-je réellement expérimenter un amour durable et équitable, sans séparer ce lien entre deux corps et âmes ?
+
+***
+
+10. Issu du livre _Julie ou la nouvelle Héloïse_ de Jean Jacques Rousseau : 
+
+« Je vois, mon ami, par la trempe de nos âmes et par le tour commun de nos goûts, que l'amour sera la grande affaire de notre vie. Quand une fois il a fait les impressions profondes que nous avons reçues, il faut qu'il éteigne ou absorbe toutes les autres passions; le moindre refroidissement serait bientôt pour nous la langueur de la mort; un dégoût invincible, un éternel ennui, succèderaient à l'amour éteint, et nous ne saurions longtemps vivre après avoir cessé d'aimer. »
+
+Réflexion momentanée : Bien que l'amour ait été la grand affaire ou plutôt attente de ma vie, je ne crois pas avoir été aimé par une compagne autant que j'ai pu les aimer. Je ne suis devenu qu'un SDF, mendiant ou Kleenex de l'amour dans une société de consommation, où l'engagement dans le temps sont difficiles à faire perdurer, où en tout cas je n'y ai jamais réussi jusqu'à ce jour.
