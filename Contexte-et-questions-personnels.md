@@ -64,6 +64,8 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 ## - la vie, la mort et l'art
 
+« Il n'y a qu'un problème philosophique vraiment sérieux c'est le suicide. Juger que la vie vaut ou ne vaut pas la peine d'être vécue, c'est répondre à la question fondamentale de la philosophie. » Albert Camus dans l'essai _Le Mythe de Sisyphe_
+
 « Rendre la fin d'un film décevante, est une question de goût ou d’équilibre artistique. On se confronte au choix de renforcer l’illusion, ce que le mélodrame facilite, ou au choix de refléter ce que l’on perçoit de la vie. Dans un mélodrame, tous les problèmes du monde, tous les désastres arrivent aux protagonistes pour au final vous montrer que le monde est un endroit bienveillant et juste. Et chaque épreuve, chaque malheur renforcent cette croyance. Mais la tragédie, ou l’honnêteté, qui tend à être plus réaliste que le mélodrame, peut vous laisser avec un sentiment de désespoir. La formule qui consiste à vous montrer le monde sous un autre jour n’a pas grand mérite à moins de ne faire que du divertissement. » _Stanley Kubrick_
 
 « De la mort naît la vie. Le manque suscite l'espoir. Et l'attente augmente le plaisir à venir. La mort libère notre enveloppe terrestre des scories qui l'ont rendu inapte à accéder au ciel et à la vie immortelle. » _Caspar David Friedrich_
