@@ -56,6 +56,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ## - Life, death and art
 
+”There is only one really serious philosophical problem, and that is suicide. To judge whether life is worth living or not is to answer the fundamental question of philosophy.” _Albert Camus_ in his essay The Myth of Sisyphus
+
 ”How disappointing you make the end of a film, is a matter, I suppose, of taste or artistic balance, whatever it is. But you’ll always are faced with the problem of : are you going to try to reinforce this illusion, which melodrama fosters, or are you going to try to reflect what we sees about life. Melodrama uses all the problems of the world and all the disasters, which will be fall on the main characters, to finally show you that the world is a benevolent and fair place. And all the tests and trials, and seeming misfortune which occur in the end just reinforce this belief. But tragedy or honesty are attempted presenting life in a way that seems closer to the reality than melodrama, can leave a feeling of desolation. But, certainly, the formula approach, which presents the world, other than it is, doesn’t seem to have a great of merit, unless you’re just making entertainment.” _Stanley Kubrick_
 
 ”From death comes life. Lack gives rise to hope. And expectation increases the pleasure to come. Death frees our earthly shell from the dross that has made it unfit for heaven and immortal life.” _Caspar David Friedrich_
