@@ -172,7 +172,9 @@ Des amants qui n'ont point d'autre lit que leurs bras. » _J'inventerai pour toi
 
 0. Une des réponses de la naturo-biologiste et astro-biologiste Nathalie Cabrol à la question : **« Qu'est ce que la vie ? »**
 
-« Pas de définition, mais des descriptions de la vie. La vie, c'est de la bio-physique. Schrödinger et les nouveaux modèles aujourd'hui pensent que la vie est inévitable dans l'univers, car c'est le moyen de combattre l'entropie, qui est le chaos et le désordre. »
+« Pas de définition, mais des descriptions de la vie. La vie, c'est de la bio-physique. Schrödinger et les nouveaux modèles aujourd'hui pensent que la vie est inévitable dans l'univers, car **c'est le moyen de combattre l'entropie**, qui est le chaos et le désordre. »
+
+Réflexion momentanée : La vie aurait donc pour but de s'unir pour construire... J'aurais recherché cela principalement dans l'amour, mais aussi dans l'art pour tous...
 
 ***
 
