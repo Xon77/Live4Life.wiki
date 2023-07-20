@@ -152,7 +152,7 @@ J'aimerais (ou aurais aimé) pouvoir former un couple à l'instar de Louis Arago
 
 Que jusqu'au bout la vie et l'amour, c'est pareil,
 
-Qu'il y a des amours nouées comme une treille,
+Qu'il y a des amours noués comme une treille,
 
 Tant que la veine est bleue, il y coule du vin.
 
