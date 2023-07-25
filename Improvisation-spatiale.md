@@ -6,6 +6,8 @@ Comme le dit **Claude Como**, artiste visuelle, réalisant notamment des tapisse
 
 ...
 
+Comme le dit Erri de Luca dans son livre _Valeur_, “J'attache de la valuer à ce qui demain ne vaudra plus rien et à ce qui aujourd'hui vaut encore peu de choses.“
+
 
 Ayant tendance naturellement à trop me focaliser sur le lourd passé ou l'avenir qui se dérobe, j'ai choisi le temps réel pour mieux apprendre et appréhender la vie de l'instant et un certain bonheur. Comme le dit, Nietzsche dans Généalogie de la morale : « L'homme qui est incapable de s'asseoir au seuil de l'instant en oubliant tous les événements du passé, celui qui ne peut pas sans vertige et sans peur se dresser un instant tout debout comme une victoire, ne saura jamais ce qu'est un bonheur, et ce qui est pire, il ne fera jamais rien pour donner du bonheur aux autres. »
 
