@@ -58,6 +58,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ## - Life, death and art
 
+”Such is human life. A few joys, quickly erased by unforgettable sorrows. There's no need to tell children.” _Marcel Pagnol_, concluding his book _Le Château de ma mère_
+
 ”There is only one really serious philosophical problem, and that is suicide. To judge whether life is worth living or not is to answer the fundamental question of philosophy.” _Albert Camus_ in his essay The Myth of Sisyphus
 
 **”Art is not a power, it is only a consolation, it is only an alibi for turning away from the world and escaping reality. Through the beauty of works of art, we contemplate perfection and the ideal, we ascend to higher heights, we find refuge in divine spheres. But art doesn't solve the world's problems, it can't change the real conditions of existence. It merely provides momentary relief, a respite for the spirit.”** allegedly attributed to _Thomas Mann_ in _The Artist and Society_ ?
