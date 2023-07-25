@@ -188,7 +188,7 @@ Momentary response attempt : If the person is still alive, a heart could sometim
 
 **Well, you don’t love life itself. You love places, animal, people, memories, food, literature, music. And sometimes, you meet someone who requires all the love you have to give.“**
 
-Momentary response attempt : Without this last part, a real love with a person, life has no real meaning to me without sharing intimacy with a person. And, the more the time goes by without this meeting, the more you get out of breath. Only people who have been alone since time immemorial without a real family can understand that. This is also the reason why I started this life project, because I would surely have adapted to this fucking business world with this meeting, like most people. It is now too late.
+Momentary response attempt : Without this last part, a real love with a person, life has no real meaning to me without sharing intimacy with a person. And, the more the time goes by without this meeting, the more you get out of breath. Only people who have been alone since time immemorial without a real family can understand that. This is also the reason why I started this life project, because I would surely have adapted to this fucking business world with this meeting, like most people. It is now too late. In no way putting art or creation above all else, I'm not an artist, just a tinkerer, on a quest to give and make love to his love.
 
 ***
 
