@@ -66,6 +66,8 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 ## - la vie, la mort et l'art
 
+« Telle est la vie des hommes. Quelques joies, très vite effacées par d'inoubliables chagrins. Il n'est pas nécessaire de le dire aux enfants. » _Marcel Pagnol_ en conclusion du livre _Le Château de ma mère_
+
 « Il n'y a qu'un problème philosophique vraiment sérieux c'est le suicide. Juger que la vie vaut ou ne vaut pas la peine d'être vécue, c'est répondre à la question fondamentale de la philosophie. » _Albert Camus_ dans l'essai _Le Mythe de Sisyphe_
 
 **« L'art ne constitue pas une puissance, il n'est qu'une consolation, il n'est qu'un alibi qui permet de se détourner du monde et d'échapper à la réalité. À travers la beauté des œuvres d'art, nous contemplons la perfection et l'idéal, nous nous élevons vers des hauteurs plus élevées, nous trouvons un refuge dans les sphères divines. Mais l'art ne résout pas les problèmes du monde, il ne peut pas changer les conditions réelles de l'existence. Il ne fait que fournir un soulagement momentané, un répit pour l'esprit. »** prétendument attribué à _Thomas Mann_ dans _L'artiste et la société_ ?
