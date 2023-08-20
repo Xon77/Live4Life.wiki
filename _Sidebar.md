@@ -21,7 +21,7 @@
   * [Global View](https://github.com/Xon77/Live4Life/wiki/Global-View)
     * [Build an improvisation](https://github.com/Xon77/Live4Life/wiki/Build-an-improvisation)
 * [Audiovisual extension](https://github.com/Xon77/Live4Life/wiki/Audiovisual-extension)
-  * [Graphical representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)
+  * [Graphical off-line representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-off-line-representation-in-SuperCollider)
 * [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
 
 ### **Version française (à venir)**
