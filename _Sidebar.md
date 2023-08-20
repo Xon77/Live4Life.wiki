@@ -23,6 +23,7 @@
 * [Audiovisual extension](https://github.com/Xon77/Live4Life/wiki/Audiovisual-extension)
   * [Graphical off-line representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-off-line-representation-in-SuperCollider)
   * [Visual realtime representation in](https://github.com/Xon77/Live4Life/wiki/Visual-realtime-representation-in)
+    * [Processing](https://github.com/Xon77/Live4Life/wiki/Processing)
 * [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
 
 ### **Version française (à venir)**
