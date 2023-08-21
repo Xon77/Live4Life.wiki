@@ -10,6 +10,8 @@ Mais cette remarque est typique d'un « compositeur acousmatique » d'œuvres fi
 
 ***
 
+# Quelques mots sur ma première présentation en anglais lors de la conférence ICMC en 2018 :
+
 # Le projet d'une vie
 
 Comme l’écrivit Louis Blériot, juste quelques jours avant son exploit de la traversée de la Manche avec son prototype Blériot 11, j’aurais pu exprimer quelque chose de similaire par rapport à la construction de outil et la persévérance dans le temps : « J’ai construit le numéro 11, le dernier vraisemblablement, **je l’ai construit avec toute la ferveur que mettent les naufragés à lier ensemble les planches de leur radeau; cet appareil est tout pour moi et je vais tout lui demander.** »
