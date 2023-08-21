@@ -1,5 +1,13 @@
 # La relation entre l'interprète, l'outil et les œuvres
 
+Parfois, j'ai la remarque ou l'insinuation, lorsque je joue, que nous assistons plus à la démonstration d'un outil qu'à la création d'une véritable œuvre ?
+
+D'une certaine manière, ils considèrent que l'outil n'est qu'un moyen de créer l'objectif final, la composition finie, fixe, ou peut-être que la performance réalisée n'est qu'une démonstration montrant toutes les possibilités de l'outil pour impressionner, là où ils ont ressenti une sorte d'affect ou d'expression réelle, ce qui peut parfois être dû à mon temps limité de préparation, d'entraînement en studio ou à ma rare représentation en concert.
+
+Mais cette remarque est typique d'un "compositeur acousmatique" d'œuvres fixes, qui pense avant tout à l'œuvre finale et n'a aucune considération pour les "simples outils", utilisant n'importe lequel pour atteindre son objectif. Pour les compositeurs traditionnels, les œuvres et les outils sont deux choses distinctes. Mais pour un improvisateur, la relation à l'outil ou à l'instrument, surtout lorsqu'il l'a développé personnellement pendant des années et qu'il joue avec, et même s'il n'est pas visible pour le public, est tout aussi importante que "l'œuvre inachevée et changeante", qui évolue constamment avec l'improvisateur (voir la référence à Friedrich Hölderlin dans Spatial improvisation).
+
+Pour moi, l'œuvre, le créateur et l'outil sont devenus inséparables. L'outil fait partie de la création et est mon partenaire pour jouer et interpréter. Il est "malheureusement" devenu l'un des seuls ou uniques membres de ma "famille", qui restera toujours avec moi.
+
 Comme l’écrivit Louis Blériot, juste quelques jours avant son exploit de la traversée de la Manche avec son prototype Blériot 11, j’aurais pu exprimer quelque chose de similaire par rapport à la construction de outil et la persévérance dans le temps : « J’ai construit le numéro 11, le dernier vraisemblablement, **je l’ai construit avec toute la ferveur que mettent les naufragés à lier ensemble les planches de leur radeau; cet appareil est tout pour moi et je vais tout lui demander.** »
 
 Comme le dit Catherine Maunoury « On peut parler de **la relation entre la passion et la patience**, qui ont la même racine grecque, qui veut dire : ressentir, éprouver. Quand vous avez une passion, si vous arrêtez sans approfondir, vous n’avez aucune chance. On peut avoir de la patience pour rien, mais **sans patience, aucune passion ne peut se développer. La passion a besoin de se transformer sans arrêt**, pour en tirer à chaque essai le meilleur. »
