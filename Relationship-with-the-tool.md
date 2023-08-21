@@ -11,7 +11,7 @@ The tool is part of the creation and is my partner to play and perform.** It has
 
 ***
 
-# Some words about my first presentation in english in the ICMC conference in 2018 :
+# Some words about my first presentation in english in a conference :
 
 As I said in 2018 during the ICMC conference in Daegu, South Korea, to present my first article in english : 
 
