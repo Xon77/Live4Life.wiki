@@ -20,7 +20,7 @@ Comme je l'ai dit en 2018 lors de la conférence ICMC à Daegu, en Corée du Sud
 
 « Cette relation avec cet outil est un peu comme la relation avec un partenaire humain, un amant. On essaie de rester fidèle à une personne toute sa vie. Parfois, on l'aime, parfois on la déteste. Mais on ne l'abandonne jamais. On essaie de s'y tenir, de prendre le temps de creuser et d'explorer davantage une chose. Comme pour les humains, je ne veux pas faire de zapping et j'essaie tous les outils disponibles. » Il s'agit d'une approche « à l'ancienne », que la plupart des nouvelles générations ne comprendront peut-être jamais de mon vivant.
 
-« C'est vraiment un projet expérimental et utopique, qui tente de rapprocher l'ordinateur d'un partenaire humain, avec lequel on planifie des événements et on essaie de réaliser et de créer des moments incroyables. On développe, expérimente, improvise et joue.  »
+« C'est vraiment un projet expérimental et utopique, qui tente de rapprocher l'ordinateur d'un partenaire humain, avec lequel on planifie des événements et on essaie de réaliser et de créer des moments incroyables. On développe, expérimente, improvise et joue. »
 
 ***
 
