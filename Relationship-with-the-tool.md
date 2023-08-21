@@ -25,7 +25,7 @@ As I said in 2018 during the ICMC conference in Daegu, South Korea, to present m
 
 ***
 
-# A life project 
+# A lifetime project 
 
 **_Live 4 Life_ and its documentation with this wiki has become for a life project.** Even if there are differences, it has many similitudes with the spirit of the performer Steven Cohen, especially about his project _Boudoir_ in terms of maximalism in duration and accumulation of everything and its limits, when he says : “I’ve been working on it for so long that I’ve almost lost the sense of why I am doing it. […] It is almost unworkable trying to incorporate performance into installation to visual art, plastic video. **This (work) was intended as an accumulation of everything I have collected in my life, put it in a single space, and also trying  to say everything that have happened in my life in a single work. But, none of that is going to happen.** […] It is interesting because everything I ever wanted was a lot of everything. But I came to realise that it’s not what you need in making good art. In fact, endless resources can be an impediment to saying what you need to say. There’s a whole of everything and not enough something. Almost not enough me. Because I thought it was the last work I’ll ever make, I wanted to make it bigger, better, braver, fuller, more fabulous than ever. But, it is any of those things. I also haven’t started, so I don’t know what it is, or how it will work or where it worked.“ In this desire to accumulate and overfill with a lot of details, it's for me not so much a question of occupying space or imposing, but of **giving a sense of the multiplicity that exists within each person**.
 
