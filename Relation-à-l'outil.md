@@ -10,7 +10,7 @@ Mais cette remarque est typique d'un « compositeur acousmatique » d'œuvres fi
 
 ***
 
-# Quelques mots sur ma première présentation en anglais lors de la conférence ICMC en 2018 :
+# Quelques mots sur ma première présentation en anglais lors d'une conférence :
 
 ***
 
