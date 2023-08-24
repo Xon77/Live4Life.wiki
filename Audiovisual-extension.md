@@ -4,5 +4,5 @@ This section deals with visual representations on different tools :
 
 2. or realtime : 
   
-  1. in Processing
-  2. in TouchDesigner
+  - in Processing
+  - in TouchDesigner.
