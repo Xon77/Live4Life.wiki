@@ -1,4 +1,4 @@
-This section deals with visual representations on different tools :
+This section deals with visual representations from the data generated with Live 4 Life through OSC towards different tools :
 
 1. either [offline in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-off-line-representation-in-SuperCollider),
 
