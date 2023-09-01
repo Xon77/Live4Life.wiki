@@ -1,4 +1,4 @@
-Le code dans Processing est disponible dans ce [dossier](https://github.com/Xon77/Live4Life/tree/main/L4L_Visuals/Processing/Live4Life_to_Processing13). Ce code fonctionne avec la version 4.3 de Processing et nécessite l'installation de la librairie OSC P5, disponible dans le dossier Live 4 Live ou directement sur internet.
+Le code dans Processing, qui est disponible dans ce [dossier](https://github.com/Xon77/Live4Life/tree/main/L4L_Visuals/Processing/Live4Life_to_Processing13), fonctionne avec la version 4.3 de Processing et nécessite aussi l'installation de la librairie OSC P5, disponible dans le dossier Live 4 Live ou directement sur internet.
 
 La vidéo ci-dessous montre quelques captures d'écran de la représentation visuelle d'objets sonores réalisée dans Processing. 
 
