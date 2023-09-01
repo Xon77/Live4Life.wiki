@@ -26,11 +26,11 @@ Globalement, deux types d'informations sonores sont générés :
 - a : le volume perçu,
 - b : la hauteur (pitch),
 - c : certaines informations sur le spectre sonore, comme :
- - le centroïde spectral (fréquence moyenne pondérée, brillance perceptive d'un signal, masse centrale d'un spectre, zone de fréquences la plus importante du point de vue perceptif),
- - la complexité d'un signal (spectral flatness : sinus = 0 et bruit blanc = 1),
- - un indicateur de la présence de pics dans la distribution de l'énergie spectrale (FFT crest : sinus = 1 et bruit blanc = 0),
- - la dispersion spectrale (FFTSpread),
- - la dissonance (SensoryDissonance : consonance = 0 et dissonance = 1),
+  - le centroïde spectral (fréquence moyenne pondérée, brillance perceptive d'un signal, masse centrale d'un spectre, zone de fréquences la plus importante du point de vue perceptif),
+  - la complexité d'un signal (spectral flatness : sinus = 0 et bruit blanc = 1),
+  - un indicateur de la présence de pics dans la distribution de l'énergie spectrale (FFT crest : sinus = 1 et bruit blanc = 0),
+  - la dispersion spectrale (FFTSpread),
+  - la dissonance (SensoryDissonance : consonance = 0 et dissonance = 1),
 
 ## Les informations de bas niveau :
 
