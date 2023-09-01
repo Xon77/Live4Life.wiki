@@ -1,4 +1,4 @@
-Visual representation realtime : 
+Visual representation realtime in : 
   
-1. [in Processing](https://github.com/Xon77/Live4Life/wiki/Processing),
-2. in TouchDesigner.
+1. [Processing](https://github.com/Xon77/Live4Life/wiki/Processing),
+2. TouchDesigner.
