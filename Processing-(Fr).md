@@ -16,6 +16,24 @@ Afin que les données sonores dans SuperCollider soient transmises via OSC dans 
 
 # Détails sur les données sonores générées à partir de SuperCollider et transmises via OSC
 
+Globalement, deux types d'informations sonores sont générés :
+
+## Les informations de haut niveau :
+
+### sur les évènements sonores (contrôlés par l'interface) venant du langage (comme le numéro de piste ou de séquence, la durée de l'évènement, le type de synthèse utilisée, l'amplitude, le type d'enveloppe de volume - percussive, gaussienne -, la vitesse de lecture ou fréquence, le numéro de dossier son, le type de dossier son, le numéro de fichier, la position dans le fichier son de début de lecture, le type de spatialisation et d'effets, ainsi que certaines variables associées à ces derniers paramètres), sachant que des dizaines, voire des centaines d'évènements peuvent être générés en même temps.
+
+### sur le signal sonore venant du server audio en temps-réel : 
+- a : volume perçu,
+- b : hauteur (pitch),
+- c : certaines informations sur le spectre sonore :
+- centroïde spectral (fréquence moyenne pondérée, brillance perceptive d'un signal, masse centrale d'un spectre, zone de fréquences la plus importante du point de vue perceptif),
+- complexité d'un signal (spectral flatness : sinus = 0 et bruit blanc = 1),
+- un indicateur de la présence de pics dans la distribution de l'énergie spectrale (FFT crest : sinus = 1 et bruit blanc = 0),
+- dispersion spectrale (FFTSpread),
+- dissonance (SensoryDissonance : consonance = 0 et dissonance = 1),
+
+## Les informations de bas niveau :
+
 ***
 
 # Mapping
