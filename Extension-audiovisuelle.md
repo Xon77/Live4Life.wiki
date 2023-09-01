@@ -2,7 +2,7 @@ Cette section traite des représentations visuelles des données générées par
 
 1. soit hors ligne dans SuperCollider,
 
-2 soit en temps réel dans :
+2. soit en temps réel dans :
 
   - Processing,
   - TouchDesigner.
