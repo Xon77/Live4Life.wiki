@@ -20,7 +20,19 @@ Globalement, deux types d'informations sonores sont transmises à Processing :
 
 ## Les informations de haut niveau :
 
-1. sur chacun des évènements sonores (contrôlés par l'interface) venant du langage (comme le numéro de piste ou éventuellement de séquence, la durée de l'évènement, le type de synthèse utilisée, l'amplitude, le type d'enveloppe de volume - percussive, gaussienne -, la vitesse de lecture ou fréquence, le numéro de dossier son, le type de dossier son, le numéro de fichier, la position dans le fichier son de début de lecture, le type de spatialisation et d'effets, ainsi que certaines variables associées à ces derniers paramètres), sachant que des dizaines, voire des centaines d'évènements peuvent être générés en même temps.
+1. sur chacun des évènements sonores (contrôlés par l'interface graphique) venant du langage, comme : 
+- le numéro de piste ou éventuellement de séquence, 
+- la durée de l'évènement, 
+- le type de synthèse utilisée, 
+- l'amplitude, 
+- le type d'enveloppe de volume - percussive, gaussienne -, 
+- la vitesse de lecture ou fréquence, 
+- le numéro de dossier son, le type de dossier son, le numéro de fichier, 
+- la position dans le fichier son de début de lecture, 
+- le type de spatialisation,
+- l'envoi vers des effets, 
+- ainsi que certaines variables associées à ces derniers paramètres.
+Des dizaines, voire des centaines d'évènements, peuvent être générés en même temps dans une même piste.
 
 2. sur le signal sonore venant du server audio en temps-réel : 
 - a : le volume perçu,
