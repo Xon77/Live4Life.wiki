@@ -27,11 +27,12 @@ Globalement, deux types d'informations sonores sont transmises à Processing :
 - [l'amplitude](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4819), 
 - [le type d'enveloppe de volume](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4820) (percussive, gaussienne, etc.), 
 - [la vitesse de lecture ou fréquence](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4821-L4822), 
-- le numéro de dossier son, le type de dossier son, le numéro de fichier, 
-- la position dans le fichier son de début de lecture, 
-- le type de spatialisation,
-- l'envoi vers des effets, 
-- ainsi que certaines variables paramètres associés au type de synthèse.
+- [le numéro de dossier sonore](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4824), [le type de dossier sonore](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4823), [le numéro de fichier sonore](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4825-L4826), 
+- [la position de début de lecture dans le fichier sonore](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4827), 
+- [le type de spatialisation](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4832),
+- [l'envoi vers des numéros de haut-parleurs ou d'autres paramètres spatiaux en fonction du type de spatialisation](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4834-L4835),
+- [l'envoi vers des pistes d'effets](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4836-L4837), 
+- ainsi que [certaines variables paramètres associés au type de synthèse](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4828-L4831).
 
 Des dizaines, voire des centaines d'événements, peuvent être générés en même temps dans une même piste.
 
