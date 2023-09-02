@@ -14,7 +14,7 @@ Afin que les données sonores dans SuperCollider soient transmises via OSC dans 
 
 ***
 
-# Détails sur les données sonores générées à partir de SuperCollider et transmises via OSC
+# Détails des données sonores générées à partir de SuperCollider et transmises via OSC à Processing
 
 Globalement, deux types d'informations sonores sont transmises à Processing :
 
