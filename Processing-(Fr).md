@@ -21,7 +21,7 @@ Globalement, deux types d'informations sonores sont transmises à Processing :
 ## Les informations de haut niveau :
 
 1. sur chacun des évènements sonores (contrôlés par l'interface graphique) venant du langage, comme : 
-- [le numéro de piste]((https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4818) ou éventuellement de séquence, 
+- [le numéro de piste](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4818) ou éventuellement de séquence, 
 - la durée de l'évènement, 
 - le type de synthèse utilisée, 
 - l'amplitude, 
