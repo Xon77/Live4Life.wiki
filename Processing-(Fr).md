@@ -31,7 +31,7 @@ Globalement, deux types d'informations sonores sont transmises à Processing :
 - la position dans le fichier son de début de lecture, 
 - le type de spatialisation,
 - l'envoi vers des effets, 
-- ainsi que certaines variables associées à ces derniers paramètres.
+- ainsi que certaines variables paramètres associés au type de synthèse.
 
 Des dizaines, voire des centaines d'événements, peuvent être générés en même temps dans une même piste.
 
