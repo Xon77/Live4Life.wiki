@@ -22,11 +22,11 @@ Globalement, deux types d'informations sonores sont transmises à Processing :
 
 1. sur chacun des événements sonores (contrôlés par l'interface graphique) venant du langage, comme : 
 - [le numéro de piste](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4817) ou éventuellement de séquence, 
-- la durée de l'évènement, 
+- [la durée de l'évènement](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4815), 
 - [le numéro de type de synthèse utilisée](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4817), 
-- l'amplitude, 
-- le type d'enveloppe de volume (percussive, gaussienne, etc.), 
-- la vitesse de lecture ou fréquence, 
+- [l'amplitude](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4819), 
+- [le type d'enveloppe de volume](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4820) (percussive, gaussienne, etc.), 
+- [la vitesse de lecture ou fréquence](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4821-4822), 
 - le numéro de dossier son, le type de dossier son, le numéro de fichier, 
 - la position dans le fichier son de début de lecture, 
 - le type de spatialisation,
