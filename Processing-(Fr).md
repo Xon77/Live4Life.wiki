@@ -56,4 +56,6 @@ Il aurait été intéressant d'utiliser les informations de bas-niveau pour dét
 
 ***
 
-# Mapping
+# Mapping actuel
+
+# Mapping à développer
