@@ -32,6 +32,7 @@ Globalement, deux types d'informations sonores sont transmises à Processing :
 - le type de spatialisation,
 - l'envoi vers des effets, 
 - ainsi que certaines variables associées à ces derniers paramètres.
+
 Des dizaines, voire des centaines d'évènements, peuvent être générés en même temps dans une même piste.
 
 2. sur le signal sonore venant du server audio en temps-réel : 
