@@ -26,7 +26,7 @@ Globalement, deux types d'informations sonores sont transmises à Processing :
 - [le numéro de type de synthèse utilisée](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4817), 
 - [l'amplitude](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4819), 
 - [le type d'enveloppe de volume](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4820) (percussive, gaussienne, etc.), 
-- [la vitesse de lecture ou fréquence](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4821-4822), 
+- [la vitesse de lecture ou fréquence](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4821-L4822), 
 - le numéro de dossier son, le type de dossier son, le numéro de fichier, 
 - la position dans le fichier son de début de lecture, 
 - le type de spatialisation,
