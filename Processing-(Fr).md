@@ -25,7 +25,7 @@ Globalement, deux types d'informations sonores sont transmises à Processing :
 - la durée de l'évènement, 
 - [le numéro de type de synthèse utilisée](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4817), 
 - l'amplitude, 
-- le type d'enveloppe de volume - percussive, gaussienne -, 
+- le type d'enveloppe de volume (percussive, gaussienne, etc.), 
 - la vitesse de lecture ou fréquence, 
 - le numéro de dossier son, le type de dossier son, le numéro de fichier, 
 - la position dans le fichier son de début de lecture, 
