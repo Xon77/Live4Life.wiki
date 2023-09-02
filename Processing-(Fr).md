@@ -34,7 +34,7 @@ Globalement, deux types d'informations sonores sont transmises à Processing :
 - [l'envoi vers des pistes d'effets](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4836-L4837), 
 - ainsi que [certaines variables paramètres associés au type de synthèse](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4828-L4831).
 
-Cette liste de paramètres pour chaque événement sonore déclenché n'est pas exhaustive et pourrait inclure plusieurs autres types de paramètres. Des dizaines, voire des centaines d'événements, peuvent être générés en même temps dans une même piste.
+Cette liste de paramètres pour chaque événement sonore déclenché n'est pas exhaustive et pourrait inclure plusieurs autres types de paramètres. Des dizaines, voire des centaines d'événements, peuvent être générés en même temps dans une même piste. Ces données sont accumulées et retirées en fonction de leurs durées [dans des listes dans Processing](https://github.com/Xon77/Live4Life/blob/main/L4L_Visuals/Processing/Live4Life_to_Processing13/OSC.pde#L5-L65).
 
 2. sur le signal sonore venant du server audio en temps-réel : 
 - a : le volume perçu,
