@@ -21,6 +21,10 @@ Bien que la musique acousmatique permette de se concentrer sur une seule modalit
 
 # Axes théoriques
 
+Ma démarche de lier (ou non) la musique à la lumière et au signe visuel se focalisera principalement sur deux axes théoriques (artistiques et scientifiques). Dans un premier temps, j'étudierai les Polytopes de Iannis Xenakis, notamment celui de Montréal et tout particulièrement celui de Cluny, qui sont des espaces architecturaux où le spectateur est bombardé de sons et de lumières.
+
+Par la suite, j'analyserai certaines études de Walker (Walker, 1987) et Giannakis (Giannakis, 2006), explorant les associations entre des dimensions sonores et visuelles, et notamment le timbre. (Adeli et al., 2014) De la même façon que ces dernières suggèrent qu’un paramètre sonore peut correspondre de manière efficace à plusieurs paramètres visuels (Berthaut et al., 2010) et surtout que le choix et le sens de l’échelle des correspondances auraient plus d’importance que la correspondance elle même (Lipscomb et al., 2004), on peut penser qu’il en est de même pour le rapport et l’association entre le son et son espace (audio-visuel), où de multiples relations peuvent coexister.
+
 ## Axe artistique
 
 ## Axe scientifique
