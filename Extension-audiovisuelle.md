@@ -14,3 +14,9 @@ Dans le cadre de ma recherche sonore, qui se focalise sur la spatialisation des 
 Aussi, dans mon projet de recherche-création, je m'intéresse à la représentation et création visuelle à partir du sonore et aux formes de mapping audiovisuel, afin de développer une extension visuelle à mon programme, aussi bien 
 1. dans un but d'aide à la composition et à l'improvisation (une sorte de partition augmentée avec une transcription graphique, éventuellement pour un public dans un cadre pédagogique), 
 2. que dans un but performatif, avec une représentation visuelle ayant son "propre message", en accord, se déformant, ou même en opposition avec le sonore, mais toujours dans un dialogue où mouvements colorés et sons se répondent.
+
+# Axes théoriques
+
+## Axe artistique
+
+## Axe scientifique
