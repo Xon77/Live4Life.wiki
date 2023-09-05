@@ -62,6 +62,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ”All my life, I've believed in the power of desire. We'll no doubt discover that desire is tangible matter. Everything we write ends up being true.” _Colette_
 
+”The difference between dream and reality, that's the real hell. [...] That's what I feel in myself, it's a disappointment  of what one whishes. But, in a way, it's normal. It does not necessarily mean that one becomes insane. Because, I think, almost everybody has hopes either about their work or their marriage or something, that does not quite come true.” _Patricia Highsmith_
+
 ## - Life, death and art
 
 ”We have to see ourselves as fertile land to be cultivated. If we don't, we rot like a cow that we don't milk. Everything we don't exploit in ourselves dies, spoiled.” ” _Patricia Highsmith_
