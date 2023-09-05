@@ -70,6 +70,12 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 « Toute ma vie, j'ai cru à la force du souhait. On découvrira sans doute que le désir est une matière tangible. Tout ce qu'on écrit finit par devenir vrai. » _Colette_
 
+« La différence entre le rêve et la réalité, c'est ça le réel enfer.
+[...] C'est ce que je ressens, une déception face à ses désirs.
+Mais dans un sens c'est normal.
+Cela ne signifie pas nécessairement qu'on va devenir fou.
+Je pense que presque tout le monde a des attentes au travail, dans son mariage ou autre, mais qui ne se réalisent pas toujours. » _Patricia Highsmith_
+
 ## - la vie, la mort et l'art
 
 « On doit se percevoir comme une terre fertile à cultiver. Si on ne le fait pas, on pourrit comme une vache qu'on ne trait pas. Tout ce qu'on n'exploite pas en soi meurt, gâché. » _Patricia Highsmith_
