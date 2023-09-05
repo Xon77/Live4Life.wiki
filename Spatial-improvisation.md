@@ -34,6 +34,10 @@ As Nietzsche says in _Genealogy of Morals_ : “The man who is unable to sit on 
 
 As Erri de Luca says in his book _Value_, “I attach value to what tomorrow will be worth nothing and to what today is still worth little...“
 
+## To be in contact with the ephemeral and fragile real body
+
+“Moi, c'est mon corps qui pense. Il est plus intelligent que mon cerveau. Il ressent plus finement, plus complètement que mon cerveau. Toute ma peau a une âme.“ _Colette_
+
 ***
 
 # Other quotations :
