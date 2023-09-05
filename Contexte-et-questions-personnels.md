@@ -60,6 +60,8 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 **« Celui qui passe à côté de la plus belle histoire de sa vie n'aura que l'âge de ses regrets et tous les soupirs du monde ne sauraient bercer son âme. »** _Yasmina Khadra_ dans _Ce que le jour doit à la nuit_
 
+« Je veux chérir qui m'aime et lui donner tout ce qui est à moi dans le monde :  mon corps rebelle au partage, mon corps si doux et ma liberté. » _Colette_
+
 ## - l'utopie et l'espoir
 
 **« Et même si rien ne devait être comme nous l’avions espéré, cela ne changerait rien à nos espérances. Les espérances resteraient, l’utopie serait nécessaire, non pas comme une illusion ou un mirage, mais comme la condition même de notre existence. Car si nous perdions l’espoir en un monde meilleur, en une société plus juste, en des lendemains plus lumineux, alors nous perdrions également le sens de notre engagement, la force de notre résistance et l’élan de notre créativité. L’utopie, loin d’être une chimère, est le moteur qui nous pousse à continuer d’imaginer, de rêver et de lutter pour un avenir où la liberté, l’égalité et la fraternité ne seraient pas de vains mots, mais des réalités tangibles. Ainsi, même si rien ne devait être comme nous l’avions espéré, nos espérances demeureraient, éternelles et indispensables, portant en elles la promesse d’un monde meilleur, d’un monde à venir où les rêves deviendraient réalité. »** _Jean-Luc Godard_
