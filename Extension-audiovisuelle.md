@@ -35,6 +35,8 @@ Par la suite, j'analyserai certaines études de Walker [2] et Giannakis [3], exp
 
 ## Axe artistique
 
+### Les Polytopes de Xenakis
+
 ***
 
 ## Axe scientifique
