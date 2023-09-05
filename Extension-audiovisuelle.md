@@ -38,3 +38,6 @@ Par la suite, j'analyserai certaines études de Walker (Walker, 1987) et Giannak
 ***
 
 # Références
+
+[1] I. Viaud-Delmon, « Les aspects cognitifs de la perception 3D », Communication présentée au Forum International du Son Multicanal, Paris, France, 2014.
+
