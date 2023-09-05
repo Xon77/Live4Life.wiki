@@ -36,7 +36,7 @@ As Erri de Luca says in his book _Value_, “I attach value to what tomorrow wil
 
 ## To be in contact with the present and fragile real body
 
-“Me, it's my body that thinks. It's smarter than my brain. It feels more finely, more completely than my brain. All my skin has a soul.“ _Colette_
+“**Me, it's my body that thinks. It's smarter than my brain. It feels more finely, more completely than my brain. All my skin has a soul.**“ _Colette_
 
 ***
 
