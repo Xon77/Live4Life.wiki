@@ -72,6 +72,8 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 ## - la vie, la mort et l'art
 
+« On doit se percevoir comme une terre fertile à cultiver. Si on ne le fait pas, on pourrit comme une vache qu'on ne trait pas. Tout ce qu'on n'exploite pas en soi meurt, gâché. » _Patricia Highsmith_
+
 « Telle est la vie des hommes. Quelques joies, très vite effacées par d'inoubliables chagrins. Il n'est pas nécessaire de le dire aux enfants. » _Marcel Pagnol_ en conclusion du livre _Le Château de ma mère_
 
 « Il n'y a qu'un problème philosophique vraiment sérieux, c'est le suicide. Juger que la vie vaut ou ne vaut pas la peine d'être vécue, c'est répondre à la question fondamentale de la philosophie. » _Albert Camus_ dans l'essai _Le Mythe de Sisyphe_
