@@ -52,6 +52,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 **”He who misses out on the most beautiful story of his life will only be as old as his regrets, and all the sighs in the world won't be able to lull his soul to sleep.”** _Yasmina Khadra_ in _What the Day Owes to the Night_
 
+”I want to cherish whoever loves me and give them everything that's mine in the world: my body that rebels against sharing, my body that's so sweet and my freedom.” _Colette_
+
 ## - Utopy and hope
 
 **”And even if nothing were to turn out the way we'd hoped, that wouldn't change our hopes. Hopes would remain, utopia would be necessary, not as an illusion or a mirage, but as the very condition of our existence. For if we were to lose hope in a better world, in a fairer society, in a brighter tomorrow, then we would also lose the meaning of our commitment, the strength of our resistance and the impetus of our creativity. Utopia, far from being a pipe dream, is the driving force that keeps us imagining, dreaming and fighting for a future where freedom, equality and fraternity are not just empty words, but tangible realities. So, even if nothing turns out as we had hoped, our hopes will remain, eternal and indispensable, carrying with them the promise of a better world, a world to come where dreams become reality.”** _Jean-Luc Godard_
