@@ -86,6 +86,10 @@ Je pense que presque tout le monde a des attentes au travail, dans son mariage o
 
 **« L'art ne constitue pas une puissance, il n'est qu'une consolation, il n'est qu'un alibi qui permet de se détourner du monde et d'échapper à la réalité. À travers la beauté des œuvres d'art, nous contemplons la perfection et l'idéal, nous nous élevons vers des hauteurs plus élevées, nous trouvons un refuge dans les sphères divines. Mais l'art ne résout pas les problèmes du monde, il ne peut pas changer les conditions réelles de l'existence. Il ne fait que fournir un soulagement momentané, un répit pour l'esprit. »** prétendument attribué à _Thomas Mann_ dans _L'artiste et la société_ ?
 
+« Ecrire est, cela va de soi, un substitut pour la vie que je ne peux vivre, que je suis incapable de vivre. » _Patricia Highsmith_
+
+« Le poète sait que les meilleurs images viennent lorsque l'esprit ne pense point trop intensément, quand il fait quelque chose d'autre, quelque chose de mécanique. Inspiration et idée proviennent du subconscient. Faut-il encore lui lâcher la bribe. » _Patricia Highsmith_
+
 « Rendre la fin d'un film décevante, est une question de goût ou d’équilibre artistique. On se confronte au choix de renforcer l’illusion, ce que le mélodrame facilite, ou au choix de refléter ce que l’on perçoit de la vie. Dans un mélodrame, tous les problèmes du monde, tous les désastres arrivent aux protagonistes pour au final vous montrer que le monde est un endroit bienveillant et juste. Et chaque épreuve, chaque malheur renforcent cette croyance. Mais la tragédie, ou l’honnêteté, qui tend à être plus réaliste que le mélodrame, peut vous laisser avec un sentiment de désespoir. La formule qui consiste à vous montrer le monde sous un autre jour n’a pas grand mérite à moins de ne faire que du divertissement. » _Stanley Kubrick_
 
 « De la mort naît la vie. Le manque suscite l'espoir. Et l'attente augmente le plaisir à venir. La mort libère notre enveloppe terrestre des scories qui l'ont rendu inapte à accéder au ciel et à la vie immortelle. » _Caspar David Friedrich_
