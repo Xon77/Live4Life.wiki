@@ -28,3 +28,5 @@ Par la suite, j'analyserai certaines études de Walker (Walker, 1987) et Giannak
 ## Axe artistique
 
 ## Axe scientifique
+
+# Références
