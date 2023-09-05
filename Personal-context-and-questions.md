@@ -66,13 +66,17 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ## - Life, death and art
 
-”We have to see ourselves as fertile land to be cultivated. If we don't, we rot like a cow that we don't milk. Everything we don't exploit in ourselves dies, spoiled.” ” _Patricia Highsmith_
+”We have to see ourselves as fertile land to be cultivated. If we don't, we rot like a cow that we don't milk. Everything we don't exploit in ourselves dies, spoiled.” _Patricia Highsmith_
 
 ”Such is human life. A few joys, quickly erased by unforgettable sorrows. There's no need to tell children.” _Marcel Pagnol_, concluding his book _Le Château de ma mère_
 
 ”There is only one really serious philosophical problem, and that is suicide. To judge whether life is worth living or not is to answer the fundamental question of philosophy.” _Albert Camus_ in his essay The Myth of Sisyphus
 
 **”Art is not a power, it is only a consolation, it is only an alibi for turning away from the world and escaping reality. Through the beauty of works of art, we contemplate perfection and the ideal, we ascend to higher heights, we find refuge in divine spheres. But art doesn't solve the world's problems, it can't change the real conditions of existence. It merely provides momentary relief, a respite for the spirit.”** allegedly attributed to _Thomas Mann_ in _The Artist and Society_ ?
+
+”Writing is, it goes without saying, a substitute for the life I cannot live, that I am incapable of living.” _Patricia Highsmith_
+
+”The poet knows that the best images come when the mind is not thinking too intensely, when it is doing something else, something mechanical. Inspiration and ideas come from the subconscious. You still have to let it have it.” _Patricia Highsmith_
 
 ”How disappointing you make the end of a film, is a matter, I suppose, of taste or artistic balance, whatever it is. But you’ll always are faced with the problem of : are you going to try to reinforce this illusion, which melodrama fosters, or are you going to try to reflect what we sees about life. Melodrama uses all the problems of the world and all the disasters, which will be fall on the main characters, to finally show you that the world is a benevolent and fair place. And all the tests and trials, and seeming misfortune which occur in the end just reinforce this belief. But tragedy or honesty are attempted presenting life in a way that seems closer to the reality than melodrama, can leave a feeling of desolation. But, certainly, the formula approach, which presents the world, other than it is, doesn’t seem to have a great of merit, unless you’re just making entertainment.” _Stanley Kubrick_
 
