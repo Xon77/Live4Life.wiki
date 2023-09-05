@@ -52,7 +52,7 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 **”He who misses out on the most beautiful story of his life will only be as old as his regrets, and all the sighs in the world won't be able to lull his soul to sleep.”** _Yasmina Khadra_ in _What the Day Owes to the Night_
 
-”I want to cherish whoever loves me and give them everything that's mine in the world: my body that rebels against sharing, my body that's so sweet and my freedom.” _Colette_
+”I want to cherish whoever loves me and give them everything that's mine in the world : my body that rebels against sharing, my body that's so sweet and my freedom.” _Colette_
 
 ## - Utopy and hope
 
