@@ -56,6 +56,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 **”And even if nothing were to turn out the way we'd hoped, that wouldn't change our hopes. Hopes would remain, utopia would be necessary, not as an illusion or a mirage, but as the very condition of our existence. For if we were to lose hope in a better world, in a fairer society, in a brighter tomorrow, then we would also lose the meaning of our commitment, the strength of our resistance and the impetus of our creativity. Utopia, far from being a pipe dream, is the driving force that keeps us imagining, dreaming and fighting for a future where freedom, equality and fraternity are not just empty words, but tangible realities. So, even if nothing turns out as we had hoped, our hopes will remain, eternal and indispensable, carrying with them the promise of a better world, a world to come where dreams become reality.”** _Jean-Luc Godard_
 
+”All my life, I've believed in the power of desire. We'll no doubt discover that desire is tangible matter. Everything we write ends up being true.” _Colette_
+
 ## - Life, death and art
 
 ”Such is human life. A few joys, quickly erased by unforgettable sorrows. There's no need to tell children.” _Marcel Pagnol_, concluding his book _Le Château de ma mère_
