@@ -60,7 +60,7 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 **« Celui qui passe à côté de la plus belle histoire de sa vie n'aura que l'âge de ses regrets et tous les soupirs du monde ne sauraient bercer son âme. »** _Yasmina Khadra_ dans _Ce que le jour doit à la nuit_
 
-« Je veux chérir qui m'aime et lui donner tout ce qui est à moi dans le monde :  mon corps rebelle au partage, mon corps si doux et ma liberté. » _Colette_
+« **Je veux chérir qui m'aime et lui donner tout ce qui est à moi dans le monde :  mon corps rebelle au partage, mon corps si doux et ma liberté.** » _Colette_
 
 **« Le sexe devrait être une religion. Je n'en ai pas d'autre.** [...] **J'ai fait duré une heure une éternité.** » _Patricia Highsmith_
 
