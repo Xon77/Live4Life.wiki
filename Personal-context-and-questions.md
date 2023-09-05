@@ -64,6 +64,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ## - Life, death and art
 
+”We have to see ourselves as fertile land to be cultivated. If we don't, we rot like a cow that we don't milk. Everything we don't exploit in ourselves dies, spoiled.” ” _Patricia Highsmith_
+
 ”Such is human life. A few joys, quickly erased by unforgettable sorrows. There's no need to tell children.” _Marcel Pagnol_, concluding his book _Le Château de ma mère_
 
 ”There is only one really serious philosophical problem, and that is suicide. To judge whether life is worth living or not is to answer the fundamental question of philosophy.” _Albert Camus_ in his essay The Myth of Sisyphus
