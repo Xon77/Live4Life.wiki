@@ -314,7 +314,8 @@ Momentary thought : Although love has been the great business, or rather expecta
 
 ***
 
-11. From an interview with Martin Walser on the afterlife:
+11. From an interview with Martin Walser on the afterlife :
+
 “I've never asked myself : **Where is my afterlife ? What does it look like ?**“
 
 “**My afterlife is a frequency. It's not a (concrete) place, but a vibration, a capacity that's not always present.** But when it is, it's very good. [...] These images create impressions. [...] They are mental images, but deep down in our minds, they never reach that degree of materiality or concrete reality... You could say a **state of mind**. [...] **So we're really alone, I can tell you. We had a monologue for two. Several together in a monologue.**“
