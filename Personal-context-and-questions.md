@@ -98,6 +98,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 “Art has placed itself in the same sphere as religion and philosophy to be nothing more than a way of expressing and bringing to consciousness the divine, the deepest interests of man, the broadest truths of the spirit... Art has this destination in common with religion and philosophy, but in such a way, however, that it presents in a sensible way even that which is highest and thus brings it closer to the mode of manifestation that is proper to nature, the senses and sensation.“ allegedly attributed to "_Hegel_ or _Wilhelm Heinrich Wackenroder_ ?
 
+“There's no difference between art and religion. Only the taxman can tell the difference.“ _Martin Walser_
+
 ## - Principles, commitment and the absolute
 
 “We only need morality for lack of love.” _André Comte Sponville_
