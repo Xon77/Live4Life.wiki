@@ -41,7 +41,21 @@ Par la suite, j'analyserai certaines études de Walker [2] et Giannakis [3], exp
 
 « Dans certains cas on a essayé et on essaye de lier la musique à d’autres formes d’expression ou à la lumière et au signe visuel, de façon à donner au concert le sens d’un évènement unique. L’un des cas les plus intéressants en ce sens sont les Polytopes de Iannis Xenakis, espaces architecturaux où le spectateur est complètement plongé dans un bombardement de sons et de lumières, suivant des cartes de mouvement (ou des migrations, pour utiliser le terme de Xenakis) expressément étudiés. » [7]
 
-Du grec Poly (beaucoup, nombreux, plusieurs) et Topos (place, endroit, territoire), il y a l'idée de nombreux endroits et de beaucoup de place derrière le mot Polytope, qui est un néologisme de Xenakis. (Revault d'Allonnes, 1975, p. 10) Les Polytopes sont des spectacles multimédias, combinant musique, projections lumineuses et architecture avec l'idée d'un «spectacle total», sans aucune distinction entre architecture et musique. Au sein de ces installations se déployait un art de l'espace et du temps, où l'espace est ordonné pour faire valoir le temps et ses couches, et un espace immersif avec des trajectoires spatiales.
+Du grec Poly (beaucoup, nombreux, plusieurs) et Topos (place, endroit, territoire), il y a l'idée de nombreux endroits et de beaucoup de place derrière le mot Polytope, qui est un néologisme de Xenakis [8, p. 10]. Les Polytopes sont des spectacles multimédias, combinant musique, projections lumineuses et architecture avec l'idée d'un « spectacle total », sans aucune distinction entre architecture et musique. Au sein de ces installations se déployait un art de l'espace et du temps, où l'espace est ordonné pour faire valoir le temps et ses couches, et un espace immersif avec des trajectoires spatiales.
+
+Xenakis a réalisé 6 Polytopes, qui ont la particularité d'avoir une composition indépendante entre la musique et de la lumière :
+- Polytope de Montréal (1966-67),
+- Polytope d’Osaka (1970),
+- Polytope de Persépolis (1971),
+- Les 2 Polytopes de Cluny (1972 et 1974),
+- Polytope de Mycènes (1978),
+- Le Diatope (ou Polytope de Beaubourg, 1978).
+
+Il souhaitait en créer deux autres dans le début des années 80, notamment au Mexique à Athènes. Mais, il n'a malheureusement pas eu l'occasion de les réaliser. Je me concentrerai principalement sur les modes de composition et diffusion pour le premier de ses Polytopes à Montréal et tout particulièrement celui de Cluny.
+
+#### Le Polytope de Montréal
+
+Le Polytope de Montréal, qui a eu lieu au sein du pavillon français de l'exposition universelle de 1967, était constitué de cinq nappes de câbles, où étaient disposées 800 flashes et 400 sources lumineuses colorées (rouges, jaunes, oranges, violettes, vertes, bleues). À chaque heure, cette installation cliquetait et clignotait frénétiquement durant six minutes.
 
 ***
 
