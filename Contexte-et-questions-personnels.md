@@ -111,6 +111,8 @@ Je pense que presque tout le monde a des attentes au travail, dans son mariage o
 
 « L’art s’est situé dans la même sphère que la religion et la philosophie pour ne plus être qu’une manière d’exprimer et de porter à la conscience le divin, les intérêts les plus profonds de l’homme, les vérités de l’esprit les plus vastes… L’art a cette destination en commun avec la religion et la philosophie, mais de telle sorte cependant qu’il présente de façon sensible même ce qui est le plus élevé et qu’il le rapproche ainsi du mode de manifestation qui est propre à la nature, aux sens et à la sensation. » prétendument attribué à _Hegel_ ou _Wilhelm Heinrich Wackenroder ?_
 
+« Il n’y a pas de différence entre l’art et la religion. Il n’y a que le fisc pour faire la différence. » _Martin Walser_
+
 ## - les principes, l'engagement et l'absolu
 
 « Nous n'avons besoin de morale que faute d'amour. » _André Comte Sponville_
