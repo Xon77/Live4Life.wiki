@@ -39,6 +39,10 @@ Par la suite, j'analyserai certaines études de Walker [2] et Giannakis [3], exp
 
 ### Les Polytopes de Xenakis
 
+« Dans certains cas on a essayé et on essaye de lier la musique à d’autres formes d’expression ou à la lumière et au signe visuel, de façon à donner au concert le sens d’un évènement unique. L’un des cas les plus intéressants en ce sens sont les Polytopes de Iannis Xenakis, espaces architecturaux où le spectateur est complètement plongé dans un bombardement de sons et de lumières, suivant des cartes de mouvement (ou des migrations, pour utiliser le terme de Xenakis) expressément étudiés. » [7]
+
+Du grec Poly (beaucoup, nombreux, plusieurs) et Topos (place, endroit, territoire), il y a l'idée de nombreux endroits et de beaucoup de place derrière le mot Polytope, qui est un néologisme de Xenakis. (Revault d'Allonnes, 1975, p. 10) Les Polytopes sont des spectacles multimédias, combinant musique, projections lumineuses et architecture avec l'idée d'un «spectacle total», sans aucune distinction entre architecture et musique. Au sein de ces installations se déployait un art de l'espace et du temps, où l'espace est ordonné pour faire valoir le temps et ses couches, et un espace immersif avec des trajectoires spatiales.
+
 ***
 
 ## Axe scientifique
@@ -58,3 +62,7 @@ Par la suite, j'analyserai certaines études de Walker [2] et Giannakis [3], exp
 [5] F. Berthaut, M. Desainte-Catherine et M. Hachet, « Combining audiovisual mappings for 3D musical interactions », International Computer Music Conference, New York, Etats-Unis, 2010.
 
 [6] S. D. Lipscomb, et E. M. Kim, « Perceived match between visual parameters and auditory correlates: an experimental multimedia investigation », International Conference on Music Perception and Cognition, Evanston, IL, Etats-Unis, 2004.
+
+[7] N. Sani, « Réflexions sur le rapport entre composition et forme de diffusion de la musique électroacoustique dans la société contemporaine », Dans Académie de Bourges, Actes III, Composition / Diffusion en Musique Electroacoustique (p.161–167), Editions Mnémosyne, 1997.
+
+[8] O. Revault d'Allonnes, « Xenakis : les polytopes », Paris : Balland, 1975.
