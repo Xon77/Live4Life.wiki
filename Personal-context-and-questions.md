@@ -156,7 +156,7 @@ Finally, I will end in the same way as Lewis (2018, p. 128) does in his article 
 
 **The loneliness that made me start this project will perhaps also be the cause of its end. That said, what I wish for myself for the future, both for this project and for my eventual "love", is to be able to say at the twilight of my life, like Daniel Pennac, who continues in his books the saga of the Malausaine family for 40 years: “I didn't expect it to last, as a lifetime lasts.“**
 
-I would like (or would have liked) to be able to form a couple like Louis Aragon and Elsa Triolet did for several decades and invent and declare my love for her in a way similar to these two poems:
+I would like (or would have liked) to be able to form a couple like Louis Aragon and Elsa Triolet did for several decades and invent and declare my love for her in a way similar to these two poems :
 
 “One day, Elsa, my verses will rise to your lips
 
