@@ -7,6 +7,8 @@ Cette section traite des principes qui ont motivé l'envie de représenter visue
   - [Processing](https://github.com/Xon77/Live4Life/wiki/Processing-(Fr)),
   - TouchDesigner.
 
+Quant à La partie pratique, accessible via les liens ci-dessus, j'expose les paramètres de synthèse transmis via le protocole OSC de chaque évènement audio du langage SuperCollider, afin de représenter chaque objet sonore avec un objet graphique virtuel, un symbole, une vidéo ou une image, dont la position, la vitesse de lecture, le décalage, la transparence, le mouvement ou d’autres effets vidéos seraient contrôlés par les paramètres de la synthèse sonore. Différents types de visuels géométriques, issus des données des évènements sonores sont ainsi présentés à partir de points (sphères), lignes, cubes et rectangles.
+
 ***
 
 # Origine audiovisuelle
