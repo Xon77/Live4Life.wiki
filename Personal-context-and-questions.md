@@ -42,15 +42,15 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ## - Love
 
-**”Love does not want duration; It wants the instant and eternity.”** _Friedrich Nietzsche_
+”**Love does not want duration; It wants the instant and eternity.**” _Friedrich Nietzsche_
 
-**”Since love is not worth more or less than what it lasts...”** from Marie's song with lyrics by _Pierre Perrault_ in the documentary _Le règne du jour_
+”**Since love is not worth more or less than what it lasts...**” from Marie's song with lyrics by _Pierre Perrault_ in the documentary _Le règne du jour_
 
-**”I believe that love always goes hand in hand with love, you can't love on your own, I don't believe in that, I don't believe in desperate loves that we experience alone. He loved me so much that I had to love him, he wanted me so much that I had to want him. It's not possible to love someone who doesn't like you at all, who totally annoys you, I don't believe in that.”** _Marguerite Duras_ in _The Material Life_
+”**I believe that love always goes hand in hand with love, you can't love on your own, I don't believe in that, I don't believe in desperate loves that we experience alone. He loved me so much that I had to love him, he wanted me so much that I had to want him. It's not possible to love someone who doesn't like you at all, who totally annoys you, I don't believe in that.**” _Marguerite Duras_ in _The Material Life_
 
-**”Remember not to ne angry. Remember when we fell in love. Remember what made me want to love her. Remember her expression, intimidated, her smile, red with pleasure, just from looking at me. If people remembered, they'd never leave each other.** (It's beautiful, even if it's a little sappy.)” from the québec movie _You will remember me_
+”**Remember not to ne angry. Remember when we fell in love. Remember what made me want to love her. Remember her expression, intimidated, her smile, red with pleasure, just from looking at me. If people remembered, they'd never leave each other.** (It's beautiful, even if it's a little sappy.)” from the québec movie _You will remember me_
 
-**”He who misses out on the most beautiful story of his life will only be as old as his regrets, and all the sighs in the world won't be able to lull his soul to sleep.”** _Yasmina Khadra_ in _What the Day Owes to the Night_
+”**He who misses out on the most beautiful story of his life will only be as old as his regrets, and all the sighs in the world won't be able to lull his soul to sleep.**” _Yasmina Khadra_ in _What the Day Owes to the Night_
 
 ”I want to cherish whoever loves me and give them everything that's mine in the world : my body that rebels against sharing, my body that's so sweet and my freedom.” _Colette_
 
@@ -58,7 +58,7 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ## - Utopy, hope and belief
 
-**”And even if nothing were to turn out the way we'd hoped, that wouldn't change our hopes. Hopes would remain, utopia would be necessary, not as an illusion or a mirage, but as the very condition of our existence. For if we were to lose hope in a better world, in a fairer society, in a brighter tomorrow, then we would also lose the meaning of our commitment, the strength of our resistance and the impetus of our creativity. Utopia, far from being a pipe dream, is the driving force that keeps us imagining, dreaming and fighting for a future where freedom, equality and fraternity are not just empty words, but tangible realities. So, even if nothing turns out as we had hoped, our hopes will remain, eternal and indispensable, carrying with them the promise of a better world, a world to come where dreams become reality.”** _Jean-Luc Godard_
+”**And even if nothing were to turn out the way we'd hoped, that wouldn't change our hopes. Hopes would remain, utopia would be necessary, not as an illusion or a mirage, but as the very condition of our existence. For if we were to lose hope in a better world, in a fairer society, in a brighter tomorrow, then we would also lose the meaning of our commitment, the strength of our resistance and the impetus of our creativity. Utopia, far from being a pipe dream, is the driving force that keeps us imagining, dreaming and fighting for a future where freedom, equality and fraternity are not just empty words, but tangible realities. So, even if nothing turns out as we had hoped, our hopes will remain, eternal and indispensable, carrying with them the promise of a better world, a world to come where dreams become reality.**” _Jean-Luc Godard_
 
 ”All my life, I've believed in the power of desire. We'll no doubt discover that desire is tangible matter. Everything we write ends up being true.” _Colette_
 
@@ -72,7 +72,7 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ”There is only one really serious philosophical problem, and that is suicide. To judge whether life is worth living or not is to answer the fundamental question of philosophy.” _Albert Camus_ in his essay The Myth of Sisyphus
 
-**”Art is not a power, it is only a consolation, it is only an alibi for turning away from the world and escaping reality. Through the beauty of works of art, we contemplate perfection and the ideal, we ascend to higher heights, we find refuge in divine spheres. But art doesn't solve the world's problems, it can't change the real conditions of existence. It merely provides momentary relief, a respite for the spirit.”** allegedly attributed to _Thomas Mann_ in _The Artist and Society_ ?
+”**Art is not a power, it is only a consolation, it is only an alibi for turning away from the world and escaping reality. Through the beauty of works of art, we contemplate perfection and the ideal, we ascend to higher heights, we find refuge in divine spheres. But art doesn't solve the world's problems, it can't change the real conditions of existence. It merely provides momentary relief, a respite for the spirit.**” allegedly attributed to _Thomas Mann_ in _The Artist and Society_ ?
 
 ”Writing is, it goes without saying, a substitute for the life I cannot live, that I am incapable of living.” _Patricia Highsmith_
 
