@@ -48,21 +48,21 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 ## - l'amour
 
-**« L'amour ne veut pas la durée; il veut l'instant et l'éternité. »** _Friedrich Nietzsche_
+« **L'amour ne veut pas la durée; il veut l'instant et l'éternité.** » _Friedrich Nietzsche_
 
-**« Puisque l'amour ne vaut pas plus ni moins que ce qu'il dure... »** de la chanson de Marie sur des paroles de _Pierre Perrault_ dans le documentaire _Le règne du jour_
+« **Puisque l'amour ne vaut pas plus ni moins que ce qu'il dure...** » de la chanson de Marie sur des paroles de _Pierre Perrault_ dans le documentaire _Le règne du jour_
 
-**« Je crois que l'amour va toujours de pair avec l'amour, on ne peut pas aimer tout seul de son côté, je n'y crois pas à ça, je ne crois pas aux amours désespérés qu'on vit solitairement.
+« **Je crois que l'amour va toujours de pair avec l'amour, on ne peut pas aimer tout seul de son côté, je n'y crois pas à ça, je ne crois pas aux amours désespérés qu'on vit solitairement.
 Il m'aimait tellement que je devais l'en aimer, il me désirait tellement que je devais l'en désirer.
 Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que vous ennuyez, totalement, je ne crois pas à ça. »** _Marguerite Duras_ dans _La Vie matérielle_
 
-**« Se souvenir de ne pas lui en vouloir, se souvenir du début de notre amour, se souvenir de ce qui a fait que j'ai eu envie de l'aimer, se souvenir de son regard intimidé, de son sourire rouge de plaisir rien qu'à me regarder. Si seulement les gens se souvenaient, ils ne se quitteraient jamais. (C'est beau, même si cela fait un petit peu fleur bleue.) »** du film québécois _Tu te souviendras de moi_
+« **Se souvenir de ne pas lui en vouloir, se souvenir du début de notre amour, se souvenir de ce qui a fait que j'ai eu envie de l'aimer, se souvenir de son regard intimidé, de son sourire rouge de plaisir rien qu'à me regarder. Si seulement les gens se souvenaient, ils ne se quitteraient jamais.** (C'est beau, même si cela fait un petit peu fleur bleue.) » du film québécois _Tu te souviendras de moi_
 
-**« Celui qui passe à côté de la plus belle histoire de sa vie n'aura que l'âge de ses regrets et tous les soupirs du monde ne sauraient bercer son âme. »** _Yasmina Khadra_ dans _Ce que le jour doit à la nuit_
+« **Celui qui passe à côté de la plus belle histoire de sa vie n'aura que l'âge de ses regrets et tous les soupirs du monde ne sauraient bercer son âme.** » _Yasmina Khadra_ dans _Ce que le jour doit à la nuit_
 
 « **Je veux chérir qui m'aime et lui donner tout ce qui est à moi dans le monde :  mon corps rebelle au partage, mon corps si doux et ma liberté.** » _Colette_
 
-**« Le sexe devrait être une religion. Je n'en ai pas d'autre.** [...] **J'ai fait duré une heure une éternité.** » _Patricia Highsmith_
+« **Le sexe devrait être une religion. Je n'en ai pas d'autre.** [...] **J'ai fait duré une heure une éternité.** » _Patricia Highsmith_
 
 ## - l'utopie, l'espoir et la croyance
 
