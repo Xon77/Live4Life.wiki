@@ -90,7 +90,7 @@ Il emploie également des termes métaphoriques comme « **soleil, éclair, tent
 
 ***
 
-## Axe scientifique (un langage audiovisuel correspondant)
+## Axe scientifique (un langage audiovisuel correspondant et similaire)
 
 ***
 
