@@ -35,7 +35,7 @@ Par la suite, j'analyserai certaines études de Walker [2] et Giannakis [3], exp
 
 ***
 
-## Axe artistique
+## Axe artistique (deux langages audiovisuels différents)
 
 ### Les Polytopes de Xenakis
 
@@ -90,7 +90,7 @@ Il emploie également des termes métaphoriques comme « **soleil, éclair, tent
 
 ***
 
-## Axe scientifique
+## Axe scientifique (un langage audiovisuel correspondant)
 
 ***
 
