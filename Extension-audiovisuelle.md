@@ -98,11 +98,12 @@ Nous faisons tous des associations entre nos sens(-ations) grâce aux expérienc
 
 Une étude de LipsComb [6], évaluant les correspondances entre quatre dimensions sonores (hauteur, intensité, timbre, durée) et visuelles (couleur, position verticale, forme, taille), démontre (voire tableau 1 et 2, page 24) :
 
-
 <p align="center">
 <img width="1000" alt="Visual1" src="https://github.com/Xon77/Live4Life/assets/1010040/69ccb671-6927-4af4-8e6a-bc2c6f0e80c3">
+
 <img width="1000" alt="Visual2" src="https://github.com/Xon77/Live4Life/assets/1010040/ce30de1d-635b-4988-b3fe-407b903459ca">
 </p>
+
 ***
 
 # Références
