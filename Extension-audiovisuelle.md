@@ -96,6 +96,12 @@ Il emploie également des termes métaphoriques comme « **soleil, éclair, tent
 
 Nous faisons tous des associations entre nos sens(-ations) grâce aux expériences perçues et mémorisées depuis notre enfance. Certaines d’entre-elles sont devenues des conventions, à l’instar de la couleur rouge ou bleue, associée respectivement au chaud et au froid. De la même façon, il existe des correspondances et des relations entre les images et le sonore, que de nombreuses études ont tenté d’explorer et identifier. (Je n’aborderai pas les expériences les plus anciennes comme celles d’Isaac Newton, qui établit une correspondance musicale entre les gammes musicales et les couleurs de l’arc-en-ciel - voire : [https://rhythmiclight.com/visual-music-correspondences/hue-to-pitch](https://rhythmiclight.com/visual-music-correspondences/hue-to-pitch) - mais seulement aux expériences les plus récentes).
 
+Une étude de LipsComb [6], évaluant les correspondances entre quatre dimensions sonores (hauteur, intensité, timbre, durée) et visuelles (couleur, position verticale, forme, taille), démontre (voire tableau 1 et 2, page 24) :
+
+<img width="813" alt="Visual1" src="https://github.com/Xon77/Live4Life/assets/1010040/69ccb671-6927-4af4-8e6a-bc2c6f0e80c3">
+
+<img width="988" alt="Visual2" src="https://github.com/Xon77/Live4Life/assets/1010040/ce30de1d-635b-4988-b3fe-407b903459ca">
+
 ***
 
 # Références
