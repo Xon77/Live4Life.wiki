@@ -110,7 +110,11 @@ Une étude de LipsComb [6], évaluant les correspondances entre quatre dimension
 
 3. Cependant, ces couples ne sont pas uniques et fermés. Ainsi, la couleur peut correspondre aussi bien à la hauteur qu’à l’intensité ; la forme peut s’associer de la même façon au timbre, à la hauteur et à l’intensité. Des couples secondaires et supplémentaires étant donc pertinents (hauteur / taille-couleur, intensité / position- couleur), un paramètre sonore pourrait correspondre de manière efficace à plusieurs paramètres visuels et suggère, comme la seconde expérience de l’étude de LaBRI [5] le démontrera par la suite, que la correspondance entre les paramètres audio-visuels eux-mêmes n’est pas forcément le facteur le plus déterminant dans la relation son-image.
 
+Une étude de LaBRI [5], explorant davantage les correspondances dans une vision 3D entre quatre dimensions sonores (hauteur, intensité, centroïde spectral ou brillance, composante bruitée « Noisiness » – différenciant un son tonique d’un bruit blanc) et de multiples dimensions visuelles (taille, distance, luminosité, transparence, brillance, orientation, distorsion, mouvement de rotation, rugosité), trouve des résultats relativement similaires à la première étude (voire tableau 3 pour la première expérience de l’étude, ci-dessous) :
 
+<p align="center">
+<img width="497" alt="Visual3" src="https://github.com/Xon77/Live4Life/assets/1010040/488ba38c-aa2e-45c2-9b54-23bb0c82bf52">
+</p>
 
 ***
 
