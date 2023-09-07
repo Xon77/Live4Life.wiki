@@ -1,4 +1,4 @@
-Cette section traite des **principes qui ont motivé l'envie de représenter visuellement les données générées par Live 4 Life** via OSC vers différents outils :
+Cette section aborde **les principes qui ont motivé l'envie de représenter visuellement les données générées par Live 4 Life** via OSC vers différents outils :
 
 1. soit hors ligne dans SuperCollider,
 
