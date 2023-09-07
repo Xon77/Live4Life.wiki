@@ -92,6 +92,10 @@ Il emploie également des termes métaphoriques comme « **soleil, éclair, tent
 
 ## Axe scientifique (un langage audiovisuel correspondant et similaire)
 
+### Etudes sur le mapping « global » entre les différents paramètres audiovisuels
+
+Nous faisons tous des associations entre nos sens(-ations) grâce aux expériences perçues et mémorisées depuis notre enfance. Certaines d’entre-elles sont devenues des conventions, à l’instar de la couleur rouge ou bleue, associée respectivement au chaud et au froid. De la même façon, il existe des correspondances et des relations entre les images et le sonore, que de nombreuses études ont tenté d’explorer et identifier. (Je n’aborderai pas les expériences les plus anciennes comme celles d’Isaac Newton, qui établit une correspondance musicale entre les gammes musicales et les couleurs de l’arc-en-ciel, mais seulement aux expériences les plus récentes - voire : [http://rhythmiclight.com/archives/ideas/colorscales.html](http://rhythmiclight.com/archives/ideas/colorscales.html)).
+
 ***
 
 # Références
