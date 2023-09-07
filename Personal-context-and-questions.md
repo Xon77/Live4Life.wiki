@@ -320,4 +320,4 @@ Momentary thought : Although love has been the great business, or rather expecta
 
 “**My afterlife is a frequency. It's not a (concrete) place, but a vibration, a capacity that's not always present.** But when it is, it's very good. [...] These images create impressions. [...] They are mental images, but deep down in our minds, they never reach that degree of materiality or concrete reality... You could say a **state of mind**. [...] **So we're really alone, I can tell you. We had a monologue for two. Several together in a monologue.**“
 
-Attempt at a momentary response: My personal beyond is mainly in the intimate, bodily relationship with a unique being and to a lesser extent in the sharing of experiences with others. Without this main beyond, my here below is only dust unable to vibrate with the other grains of dust.
+Attempt at a momentary response : My personal beyond is mainly in the intimate, bodily relationship with a unique being and to a lesser extent in the sharing of experiences with others. Without this main beyond, my here below is only dust unable to vibrate with the other grains of dust.
