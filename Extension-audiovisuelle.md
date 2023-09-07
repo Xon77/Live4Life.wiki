@@ -130,6 +130,12 @@ Suivant ces différentes études, il est possible d’envisager un mapping « le
 
 C’est pourquoi, il est nécessaire d’envisager une interface de mapping permettant :
 
+1. de modifier les différentes possibilités de mapping (ainsi que le nombre de mapping audiovisuel simultané - de zéro, ou aléatoire, à plusieurs) permettant de construire une certaine « narrativité » ou évolution (décalage, (dé)-synchronisation) visuelle au cours du temps,
+
+2. d’intégrer un pourcentage de correspondance entre chaque dimension visuelle et sonore afin de pouvoir attribuer une ou plusieurs dimensions sonores avec un taux spécifique à une ou plusieurs dimensions visuelles. Ainsi, il serait possible de faire évoluer le mapping, non pas en considérant les combinaisons perceptives les plus pertinentes (qui sont à relativiser), mais en utilisant des analogies avec des modèles de méthodes de composition (comme ceux dans le tableau 6, page 27), où la hauteur agirait sur la majorité des paramètres visuels pour représenter la hiérarchie musicale post-romantique, ou bien où les paramètres sonores agiraient de manière partagée sur le visuel dans l'approche sérielle, ou bien où le timbre engloberait les autres paramètres dans la vision constructiviste (Il serait possible d’ajouter de nombreux modèles de composition imaginaires ou réels, à l’instar de la musique minimaliste répétitive américaine (Steve Reich, Terry Riley, Philip Glass, John Adams...), où le rythme contrôlerait principalement, au delà de l’apparition des événements visuels, les (types de) modifications des objets visuels.). De même, au delà du mapping de chacun des paramètres, une évolution plus globale des stratégies d e mapping (voire tableau 7, page 27), allant d’une correspondance abstraite ou sensorielle, à une représentation iconique concrète ou sémantique, (passant d’un ordre primaire – le territoire - à un ordre secondaire - la carte, et vice-versa) permettrait de développer un « glissement » dans la « narrativité audio-visuelle ».
+ 
+3. de modifier les échelles des mapping, étant donné qu’elles auraient autant, voire plus, d’influence que les mapping eux-mêmes.
+
 ***
 
 # Références
