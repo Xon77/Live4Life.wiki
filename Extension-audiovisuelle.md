@@ -58,10 +58,10 @@ Il souhaitait en créer deux autres dans le début des années 80, notamment au 
 Le Polytope de Montréal, qui a eu lieu au sein du pavillon français de l'exposition universelle de 1967, était constitué de cinq nappes de câbles, où étaient disposées 800 flashes et 400 sources lumineuses colorées (rouges, jaunes, oranges, violettes, vertes, bleues). À chaque heure, cette installation cliquetait et clignotait frénétiquement durant six minutes.
 
 La spatialisation lumineuse jouait sur la théorie des ensembles et sur des opérations logiques pour créer des rythmes et répondre de différentes manières au son d'une composition pour quatre orchestres identiques, diffusée sur de multiples haut-parleurs. Comme le dit Xenakis :
-« Si par exemple, un flash s'allume suivant un rythme donné, il pourra changer de rythme quand une invasion d'un autre rythme arrivera, ou garder son rythme ou ne garder que ce qui est commun aux deux rythmes. C'est une opération logique de conjonction, disjonction, ou de complémentarité. » [8, p. 115]
+« **Si par exemple, un flash s'allume suivant un rythme donné, il pourra changer de rythme quand une invasion d'un autre rythme arrivera, ou garder son rythme ou ne garder que ce qui est commun aux deux rythmes. C'est une opération logique de conjonction, disjonction, ou de complémentarité.** » [8, p. 115]
 
-Chaque medium, à la fois lumineux et sonore, avait sa propre langue :
-« La musique est indépendante du spectacle lumineux. J'ai voulu établir un contraste. Le lumineux dans mon spectacle est une multitude de points avec des arrêts, des départs, etc. La musique est une continuité, les glissandi ! Le son change mais ne s'arrête pas. C'est une musique instrumentale. Les instruments classiques de l'orchestre ! Une musique sans transformation électronique. » [8,  p. 115]
+**Chaque medium, à la fois lumineux et sonore, avait sa propre langue** :
+« **La musique est indépendante du spectacle lumineux. J'ai voulu établir un contraste. Le lumineux dans mon spectacle est une multitude de points avec des arrêts, des départs, etc. La musique est une continuité, les glissandi !** Le son change mais ne s'arrête pas. C'est une musique instrumentale. Les instruments classiques de l'orchestre ! Une musique sans transformation électronique. » [8,  p. 115]
 
 #### Le Polytope de Cluny
 
