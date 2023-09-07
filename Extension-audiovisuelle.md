@@ -65,6 +65,29 @@ Chaque medium, à la fois lumineux et sonore, avait sa propre langue :
 
 #### Le Polytope de Cluny
 
+
+Le polytope de Cluny entre octobre 1972 et novembre 1973 a été un tel succès que le festival d'automne invita Xenakis pour une seconde version entre décembre 1973 et janvier 1974. Les deux versions ont pratiquement accueilli 100.000 spectateurs.
+
+Une partition lumineuse algorithmique créait des figures géométriques et des chemins de lumière en contrôlant :
+- 600 flashes lumineux blancs,
+- 3 rayons laser motorisés (rouge, bleu, vert),
+- 3 réseaux de miroirs rotatifs,
+- 100 miroirs fixes pour réfléchir la lumière.
+
+Bien que la partition lumineuse pouvait être déclenchée à chaque 1/25ème de seconde, il y avait cependant la contrainte d'attendre deux secondes pour répéter un même flash pour éviter la surchauffe. (UbuWeb)
+
+La composition sonore sur sept canaux pouvait être diffusée sur 12 haut-parleurs à deux hauteurs différentes et quatre configurations de volumes différentes (0, -2, -7, -12 db), ce qui offrait à Xenakis 336 possibilités de mixer la musique. (UbuWeb)
+Comme dans le Diatope (dont la musique est intitulée La Légende d’Eer, 1978), la musique combine transformations de sons concrets et synthèse. Le Diatope a la particularité d'inclure pour la première fois de longs passages stochastiques, utilisant principalement les fonctions de Cauchy et la Logistique, ainsi que des fonctions de ces fonctions. Les sons ainsi générés créent des profils mélodiques browniens.
+
+Quand on interroge Xenakis sur la relation entre la lumière et le son pour le Polytope de Cluny en comparaison avec celui de Montréal, qui opère davantage en opposition, il répond :
+« Contraste, oui : entre continuité (en musique) et discontinuité (flashes) ; mais plus au fond, les deux sont indépendants. Deux discours parallèles avec quelques points de rencontre dans le temps, et les accumulations. Pourquoi frapper un coup de cymbale en même temps qu'un éclair ? Pléonasme ! On peut parler deux langues au moins à la fois, non ? » [8, p. 128]
+
+Xenakis utilise différents termes pour décrire ses figures : « surfaces synchrones et asynchrones en effervescence, lignes épaisses, explosions, implosions, rotations, mouvements colossaux (verticalité, horizontalité, obliquité), embrasement global, expansion de galaxies, ruissellements plus ou moins lents (stochastiquement) ». [8, p. 77]
+
+Il emploie également des termes métaphoriques comme « soleil, éclair, tentacules, nuages, labyrinthes, étangs, rivières, qu'il tente de retranscrire et définir avec des formules de propagation (par vagues ou cribles rythmiques) et de progression arithmétiques ». [8, p. 65]
+
+Bien que Xenakis sépare les méthodes de création pour chaque medium en ne prenant en compte aucun mapping, il peut être intéressant d'étudier les différents modèles de mapping afin de pouvoir naviguer entre des moments de connexion ou désynchronisation entre le son et le visuel. _N-Polytope_, qui est une œuvre imaginée dans l'esprit de Xenakis, opère ainsi davantage de fusion entre la lumière et le son que dans les Polytopes de Xenakis, qui laissent émerger la relation (de correspondances à partir d'éléments disparates) seulement dans l'esprit des visiteurs. [9]
+
 ***
 
 ## Axe scientifique
@@ -88,3 +111,5 @@ Chaque medium, à la fois lumineux et sonore, avait sa propre langue :
 [7] N. Sani, « Réflexions sur le rapport entre composition et forme de diffusion de la musique électroacoustique dans la société contemporaine », Dans Académie de Bourges, Actes III, Composition / Diffusion en Musique Electroacoustique (p.161–167), Editions Mnémosyne, 1997.
 
 [8] O. Revault d'Allonnes, « Xenakis : les polytopes », Paris : Balland, 1975.
+
+[9] C. Salter, «  N-Polytope : Behaviors in Light and Sound after Iannis Xenakis », Dans S. Kanach, Xenakis Matters (p.411-421), New York : Pendragon Press, 2012.
