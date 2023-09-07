@@ -116,6 +116,20 @@ Une étude de LaBRI [5], explorant davantage les correspondances dans une vision
 <img width="600" alt="Visual3" src="https://github.com/Xon77/Live4Life/assets/1010040/488ba38c-aa2e-45c2-9b54-23bb0c82bf52">
 </p>
 
+1. Le paramètre visuel préféré pour l’amplitude est la taille (et la distance, qui sont relativement liés), suivi par la luminosité et la transparence. Concernant la hauteur, son pendant visuel est moins clairement identifiable et peut correspondre à la distance (que l’on peut associer à la position verticale dans les autres études), puis à la luminosité et la brillance. Alors que la luminosité, (puis naturellement la brillance visuelle) soit associée de manière significative au centroïde spectral (brillance sonore), il ne se dégage qu’une légère tendance pour la composante bruitée, qui est associée à une texture rugueuse.
+
+2. Cependant, une seconde expérience, détaillant les rapidités d’association sur un panel réduit de possibilités, indique la présence de correspondances multiples voire contradictoires avec la première expérience. Leur interchangeabilité et les commentaires des sujets suggèrent ainsi que le choix de l’échelle des correspondances aurait plus d’importance que la correspondance elle-même. Certains d’entre-eux auraient ainsi préféré des échelles inversées (une hauteur élevée correspondrait à un objet petit et inversement) et des variations rapides étaient plus facilement identifiables.
+
+3. Bien que (curieusement) l’association de quatre paires audiovisuelles n’améliore pas la rapidité d’identification, elle n’en réduit pas non plus la performance. Il est possible de constater que l’on peut traiter au moins jusqu’à quatre combinaisons audiovisuelles simultanément sur un objet. Le nombre d’événements pouvant être perçus simultanément ne pourrait excéder de manière significative ce nombre. En effet, sans nous en rendre compte, nous occultons des pans entiers du monde extérieur, parce que nous nous concentrons sur un objet et une tâche spécifique. Il suffit que quatre ou cinq informations arrivent en même temps pour que notre conscience ou attention soit débordée.
+
+### Proposition de mapping audiovisuel
+
+Suivant ces différentes études, il est possible d’envisager un mapping « le plus naturel ou parlant possible » (voire dans les tableaux 4 et 5 le choix de mapping en fonction de la configuration spatiale, page 26), tout particulièrement pour l’amplitude et la hauteur. Cependant, de nombreuses expériences (Adeli et al., 2014) ont montré des associations diverses possibles :
+- l’intensité sonore avec l’intensité lumineuse, la saturation de couleur et la taille,
+- la hauteur avec l’intensité lumineuse, la forme visuelle (des sons graves et aigus correspondant respectivement à des formes courbées et anguleuses), la taille (des sons aigus étant associés à de petites tailles) et la hauteur (élévation).
+
+C’est pourquoi, il est nécessaire d’envisager une interface de mapping permettant :
+
 ***
 
 # Références
