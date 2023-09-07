@@ -43,7 +43,7 @@ Par la suite, j'analyserai certaines études de Walker [2] et Giannakis [3], exp
 
 Du grec Poly (beaucoup, nombreux, plusieurs) et Topos (place, endroit, territoire), il y a l'idée de nombreux endroits et de beaucoup de place derrière le mot Polytope, qui est un néologisme de Xenakis [8, p. 10]. Les Polytopes sont des spectacles multimédias, combinant musique, projections lumineuses et architecture avec l'idée d'un « spectacle total », sans aucune distinction entre architecture et musique. Au sein de ces installations se déployait un art de l'espace et du temps, où l'espace est ordonné pour faire valoir le temps et ses couches, et un espace immersif avec des trajectoires spatiales.
 
-Xenakis a réalisé 6 Polytopes, qui ont la particularité d'avoir une composition indépendante entre la musique et de la lumière :
+Xenakis a réalisé 6 Polytopes, qui ont la particularité d'avoir **une composition indépendante entre la musique et de la lumière** :
 - Polytope de Montréal (1966-67),
 - Polytope d’Osaka (1970),
 - Polytope de Persépolis (1971),
