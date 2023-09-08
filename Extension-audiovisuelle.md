@@ -35,7 +35,7 @@ Par la suite, j'analyserai certaines études de Walker [2] et Giannakis [3], exp
 
 ***
 
-## 2. Axe artistique (deux langages audiovisuels différents) : Les Polytopes de Xenakis 
+# 2. Axe artistique (deux langages audiovisuels différents) : Les Polytopes de Xenakis 
 
 « Dans certains cas on a essayé et on essaye de lier la musique à d’autres formes d’expression ou à la lumière et au signe visuel, de façon à donner au concert le sens d’un évènement unique. L’un des cas les plus intéressants en ce sens sont les Polytopes de Iannis Xenakis, espaces architecturaux où le spectateur est complètement plongé dans un **bombardement de sons et de lumières**, suivant des cartes de mouvement (ou des migrations, pour utiliser le terme de Xenakis) expressément étudiés. » [7]
 
@@ -51,7 +51,7 @@ Xenakis a réalisé 6 Polytopes, qui ont la particularité d'avoir **une composi
 
 Il souhaitait en créer deux autres dans le début des années 80, notamment au Mexique à Athènes. Mais, il n'a malheureusement pas eu l'occasion de les réaliser. Je me concentrerai principalement sur les modes de composition et diffusion pour le premier de ses Polytopes à Montréal et tout particulièrement celui de Cluny.
 
-#### 2.1. Le Polytope de Montréal
+## 2.1. Le Polytope de Montréal
 
 Le Polytope de Montréal, qui a eu lieu au sein du pavillon français de l'exposition universelle de 1967, était constitué de cinq nappes de câbles, où étaient disposées 800 flashes et 400 sources lumineuses colorées (rouges, jaunes, oranges, violettes, vertes, bleues). À chaque heure, cette installation cliquetait et clignotait frénétiquement durant six minutes.
 
@@ -61,7 +61,7 @@ La spatialisation lumineuse jouait sur la théorie des ensembles et sur des opé
 **Chaque medium, à la fois lumineux et sonore, avait sa propre langue** :
 « **La musique est indépendante du spectacle lumineux. J'ai voulu établir un contraste. Le lumineux dans mon spectacle est une multitude de points avec des arrêts, des départs, etc. La musique est une continuité, les glissandi !** Le son change mais ne s'arrête pas. C'est une musique instrumentale. Les instruments classiques de l'orchestre ! Une musique sans transformation électronique. » [8,  p. 115]
 
-#### 2.2. Le Polytope de Cluny
+## 2.2. Le Polytope de Cluny
 
 Le polytope de Cluny entre octobre 1972 et novembre 1973 a été un tel succès que le festival d'automne invita Xenakis pour une seconde version entre décembre 1973 et janvier 1974. Les deux versions ont pratiquement accueilli 100.000 spectateurs.
 
@@ -87,9 +87,9 @@ Il emploie également des termes métaphoriques comme « **soleil, éclair, tent
 
 ***
 
-## 3. Axe scientifique (un langage audiovisuel correspondant et similaire)
+# 3. Axe scientifique (un langage audiovisuel correspondant et similaire)
 
-### 3.1. Etudes sur le mapping « global » entre les différents paramètres audiovisuels
+## 3.1. Etudes sur le mapping « global » entre les différents paramètres audiovisuels
 
 Nous faisons tous des associations entre nos sens(-ations) grâce aux expériences perçues et mémorisées depuis notre enfance. Certaines d’entre-elles sont devenues des conventions, à l’instar de la couleur rouge ou bleue, associée respectivement au chaud et au froid. De la même façon, il existe des correspondances et des relations entre les images et le sonore, que de nombreuses études ont tenté d’explorer et identifier. (Je n’aborderai pas les expériences les plus anciennes comme celles d’Isaac Newton, qui établit une correspondance musicale entre les gammes musicales et les couleurs de l’arc-en-ciel - voire : [https://rhythmiclight.com/visual-music-correspondences/hue-to-pitch](https://rhythmiclight.com/visual-music-correspondences/hue-to-pitch) - mais seulement aux expériences les plus récentes).
 
@@ -119,7 +119,7 @@ Une étude de LaBRI [5], explorant davantage les correspondances dans une vision
 
 3. Bien que (curieusement) l’association de quatre paires audiovisuelles n’améliore pas la rapidité d’identification, elle n’en réduit pas non plus la performance. Il est possible de constater que l’on peut traiter au moins jusqu’à quatre combinaisons audiovisuelles simultanément sur un objet. Le nombre d’événements pouvant être perçus simultanément ne pourrait excéder de manière significative ce nombre. En effet, sans nous en rendre compte, nous occultons des pans entiers du monde extérieur, parce que nous nous concentrons sur un objet et une tâche spécifique. Il suffit que quatre ou cinq informations arrivent en même temps pour que notre conscience ou attention soit débordée.
 
-### 3.2. Proposition de mapping audiovisuel
+## 3.2. Proposition de mapping audiovisuel
 
 Suivant ces différentes études, il est possible d’envisager un mapping « le plus naturel ou parlant possible » (voire dans les tableaux 4 et 5 le choix de mapping en fonction de la configuration spatiale, page 26), tout particulièrement pour l’amplitude et la hauteur. Cependant, de nombreuses expériences (Adeli et al., 2014) ont montré des associations diverses possibles :
 - l’intensité sonore avec l’intensité lumineuse, la saturation de couleur et la taille,
@@ -132,6 +132,8 @@ C’est pourquoi, il est nécessaire d’envisager une interface de mapping perm
 2. d’intégrer un pourcentage de correspondance entre chaque dimension visuelle et sonore afin de pouvoir attribuer une ou plusieurs dimensions sonores avec un taux spécifique à une ou plusieurs dimensions visuelles. Ainsi, il serait possible de faire évoluer le mapping, non pas en considérant les combinaisons perceptives les plus pertinentes (qui sont à relativiser), mais en utilisant des analogies avec des modèles de méthodes de composition (comme ceux dans le tableau 6, page 27), où la hauteur agirait sur la majorité des paramètres visuels pour représenter la hiérarchie musicale post-romantique, ou bien où les paramètres sonores agiraient de manière partagée sur le visuel dans l'approche sérielle, ou bien où le timbre engloberait les autres paramètres dans la vision constructiviste (Il serait possible d’ajouter de nombreux modèles de composition imaginaires ou réels, à l’instar de la musique minimaliste répétitive américaine (Steve Reich, Terry Riley, Philip Glass, John Adams...), où le rythme contrôlerait principalement, au delà de l’apparition des événements visuels, les (types de) modifications des objets visuels.). De même, au delà du mapping de chacun des paramètres, une évolution plus globale des stratégies d e mapping (voire tableau 7, page 27), allant d’une correspondance abstraite ou sensorielle, à une représentation iconique concrète ou sémantique, (passant d’un ordre primaire – le territoire - à un ordre secondaire - la carte, et vice-versa) permettrait de développer un « glissement » dans la « narrativité audio-visuelle ».
  
 3. de modifier les échelles des mapping, étant donné qu’elles auraient autant, voire plus, d’influence que les mapping eux-mêmes.
+
+## 3.3. Le cas spécifique de l’association de paramètres complexes multi-dimensionnels : Timbre et Forme visuelle
 
 ***
 
