@@ -113,7 +113,7 @@ Une étude de LipsComb [6], évaluant les correspondances entre quatre dimension
 Une étude de LaBRI [5], explorant davantage les correspondances dans une vision 3D entre quatre dimensions sonores (hauteur, intensité, centroïde spectral ou brillance, composante bruitée « Noisiness » – différenciant un son tonique d’un bruit blanc) et de multiples dimensions visuelles (taille, distance, luminosité, transparence, brillance, orientation, distorsion, mouvement de rotation, rugosité), trouve des résultats relativement similaires à la première étude (voire tableau 3 pour la première expérience de l’étude, ci-dessous) :
 
 <p align="center">
-<img width="600" alt="Visual3" src="https://github.com/Xon77/Live4Life/assets/1010040/488ba38c-aa2e-45c2-9b54-23bb0c82bf52">
+<img width="666" alt="Visuel3" src="https://github.com/Xon77/Live4Life/assets/1010040/d5dd779b-8090-4611-beaf-accbe072f7d9">
 </p>
 
 1. Le paramètre visuel préféré pour l’amplitude est la taille (et la distance, qui sont relativement liés), suivi par la luminosité et la transparence. Concernant la hauteur, son pendant visuel est moins clairement identifiable et peut correspondre à la distance (que l’on peut associer à la position verticale dans les autres études), puis à la luminosité et la brillance. Alors que la luminosité, (puis naturellement la brillance visuelle) soit associée de manière significative au centroïde spectral (brillance sonore), il ne se dégage qu’une légère tendance pour la composante bruitée, qui est associée à une texture rugueuse.
