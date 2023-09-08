@@ -165,3 +165,7 @@ C’est pourquoi, il est nécessaire d’envisager une interface de mapping perm
 [9] C. Salter, « N-Polytope : Behaviors in Light and Sound after Iannis Xenakis », Dans S. Kanach, Xenakis Matters (p.411-421), New York : Pendragon Press, 2012.
 
 [10] M. J. Adeli, Rouat, S. Molochinikoff, « Audiovisual correspondence between musical timbre and visual shapes », Frontiers in Human Neuroscience, 8(352), 2014.
+
+[11] M. Laliberté, « Une sensibilité électroacoustique dans le cinéma d’auteur », Actes du 1° Fórum Itinerários Musicaisu, Lisbonne, Portugal, 2018.
+
+[12] M. Haverkamp, « Look at that sound ! Visual aspects of auditory perception », III Congreso Internacional de Sinestesia, Ciencia y Arte, Granada, Espagne, 2009.
