@@ -339,7 +339,7 @@ Réflexion momentanée : Bien que l'amour ait été la grand affaire ou plutôt 
 
 11. Issu d'un entretien avec _Martin Walser_ sur l'au-delà : 
 
-« Je ne me suis jamais demandé : **Où est mon au-delà ? À quoi ressemble t-‘il ?** » 
+« Je ne me suis jamais demandé : **Où est mon au-delà ? À quoi ressemble t'il ?** » 
 
 « **Mon au-delà est une fréquence. Ce n’est pas un lieu (concret), mais une vibration, une capacité qui n’est pas toujours présente.** Mais, quand c’est le cas, c’est très bien. [...] Ces images font naître des impressions. [...] Ce sont des images mentales, mais au fond même dans notre esprit, jamais elles n’atteignent ce degré de matérialité ou de réalité concrète... On pourrait dire un **état d’âme**. [...] **Alors, nous sommes vraiment seuls, je peux vous le dire. Nous avons eu un monologue à deux. Plusieurs ensemble dans un monologue.** »
 
