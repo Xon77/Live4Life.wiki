@@ -168,7 +168,7 @@ Cependant, une étude plus approfondie sur la classification sonore (pas seuleme
 Une association précise est cependant difficile à accomplir, étant donné que les fichiers ne sont pas simplement lus, mais peuvent être complètement modifiés par des algorithmes de synthèse et effets, dont il faudra évaluer les possibilités de perception et les classifier à l’instar des fichiers sons.
 
 <p align="center">
-<img width="1000" alt="Visuel8" src="https://github.com/Xon77/Live4Life/assets/1010040/c479777f-1083-451c-ac31-37d8825211ed">
+<img width="800" alt="Visuel8" src="https://github.com/Xon77/Live4Life/assets/1010040/c479777f-1083-451c-ac31-37d8825211ed">
 </p>
 
 ***
