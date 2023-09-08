@@ -11,7 +11,7 @@ Dans la **partie pratique**, accessible via les liens ci-dessus, j'expose les pa
 
 ***
 
-# 1.1 Origine audiovisuelle
+# 1.1. Origine audiovisuelle
 
 Dans le cadre de ma recherche sonore, qui se focalise sur la spatialisation des musiques électroniques en temps réel, j'ai développé sur la plate-forme open-source SuperCollider, un programme de composition et performance spatiales, pouvant s'adapter à tout type de système de diffusion multiphonique. Cet outil, qui permet de créer des polyrythmies spatiales combinées à des textures enveloppantes, met l’accent sur la construction et la déformation de boucles de paramètres, rythmiques ou spatiales et cherche à questionner le développement spatio- temporel entre les objets sonores ou leurs réflexions.
 
@@ -21,13 +21,13 @@ Aussi, dans mon projet de recherche-création, je m'intéresse à la représenta
 
 ***
 
-# 1.2 Principes perceptifs multi-sensoriels multiples 
+# 1.2. Principes perceptifs multi-sensoriels multiples 
 
 Bien que la musique acousmatique permette de se concentrer sur une seule modalité sensorielle afin de mieux percevoir une information sonore et libérer notre imaginaire, l’intégration multisensorielle aide et a un fort impact non seulement sur la discrimination des objets et le temps de réaction aux évènements, mais aussi sur la réponse émotionnelle, particulièrement dans l’espace péri-personnel [1]. **Les mécanismes perceptifs et cognitifs sont faits pour traiter des signaux qui sont de nature sensorielle multiple.** **En présence d’une information multisensorielle, l’accroissement de la réponse perceptive dépend du degré de coïncidence spatiale et temporelle entre les modalités sensorielles. Etant donné que l’on n’arrive plus à intégrer deux informations sensorielles et à identifier la source de l’évènement lorsque le délai spatial ou temporel est trop important, il est possible de jouer sur des spatialisations audiovisuelles conjointes ou disjointes.**
 
 ***
 
-# 1.3 Axes théoriques
+# Axes théoriques
 
 Ma démarche de lier (ou non) la musique à la lumière et au signe visuel se focalisera principalement sur deux axes théoriques (artistiques et scientifiques). Dans un premier temps, j'étudierai les Polytopes de Iannis Xenakis, notamment celui de Montréal et tout particulièrement celui de Cluny, qui sont des espaces architecturaux où le spectateur est bombardé de sons et de lumières.
 
@@ -35,7 +35,7 @@ Par la suite, j'analyserai certaines études de Walker [2] et Giannakis [3], exp
 
 ***
 
-## 2 Axe artistique (deux langages audiovisuels différents) : Les Polytopes de Xenakis 
+## 2. Axe artistique (deux langages audiovisuels différents) : Les Polytopes de Xenakis 
 
 « Dans certains cas on a essayé et on essaye de lier la musique à d’autres formes d’expression ou à la lumière et au signe visuel, de façon à donner au concert le sens d’un évènement unique. L’un des cas les plus intéressants en ce sens sont les Polytopes de Iannis Xenakis, espaces architecturaux où le spectateur est complètement plongé dans un **bombardement de sons et de lumières**, suivant des cartes de mouvement (ou des migrations, pour utiliser le terme de Xenakis) expressément étudiés. » [7]
 
@@ -51,7 +51,7 @@ Xenakis a réalisé 6 Polytopes, qui ont la particularité d'avoir **une composi
 
 Il souhaitait en créer deux autres dans le début des années 80, notamment au Mexique à Athènes. Mais, il n'a malheureusement pas eu l'occasion de les réaliser. Je me concentrerai principalement sur les modes de composition et diffusion pour le premier de ses Polytopes à Montréal et tout particulièrement celui de Cluny.
 
-#### 2.1 Le Polytope de Montréal
+#### 2.1. Le Polytope de Montréal
 
 Le Polytope de Montréal, qui a eu lieu au sein du pavillon français de l'exposition universelle de 1967, était constitué de cinq nappes de câbles, où étaient disposées 800 flashes et 400 sources lumineuses colorées (rouges, jaunes, oranges, violettes, vertes, bleues). À chaque heure, cette installation cliquetait et clignotait frénétiquement durant six minutes.
 
@@ -61,7 +61,7 @@ La spatialisation lumineuse jouait sur la théorie des ensembles et sur des opé
 **Chaque medium, à la fois lumineux et sonore, avait sa propre langue** :
 « **La musique est indépendante du spectacle lumineux. J'ai voulu établir un contraste. Le lumineux dans mon spectacle est une multitude de points avec des arrêts, des départs, etc. La musique est une continuité, les glissandi !** Le son change mais ne s'arrête pas. C'est une musique instrumentale. Les instruments classiques de l'orchestre ! Une musique sans transformation électronique. » [8,  p. 115]
 
-#### 2.2 Le Polytope de Cluny
+#### 2.2. Le Polytope de Cluny
 
 Le polytope de Cluny entre octobre 1972 et novembre 1973 a été un tel succès que le festival d'automne invita Xenakis pour une seconde version entre décembre 1973 et janvier 1974. Les deux versions ont pratiquement accueilli 100.000 spectateurs.
 
@@ -89,7 +89,7 @@ Il emploie également des termes métaphoriques comme « **soleil, éclair, tent
 
 ## 3. Axe scientifique (un langage audiovisuel correspondant et similaire)
 
-### 3.1 Etudes sur le mapping « global » entre les différents paramètres audiovisuels
+### 3.1. Etudes sur le mapping « global » entre les différents paramètres audiovisuels
 
 Nous faisons tous des associations entre nos sens(-ations) grâce aux expériences perçues et mémorisées depuis notre enfance. Certaines d’entre-elles sont devenues des conventions, à l’instar de la couleur rouge ou bleue, associée respectivement au chaud et au froid. De la même façon, il existe des correspondances et des relations entre les images et le sonore, que de nombreuses études ont tenté d’explorer et identifier. (Je n’aborderai pas les expériences les plus anciennes comme celles d’Isaac Newton, qui établit une correspondance musicale entre les gammes musicales et les couleurs de l’arc-en-ciel - voire : [https://rhythmiclight.com/visual-music-correspondences/hue-to-pitch](https://rhythmiclight.com/visual-music-correspondences/hue-to-pitch) - mais seulement aux expériences les plus récentes).
 
@@ -119,7 +119,7 @@ Une étude de LaBRI [5], explorant davantage les correspondances dans une vision
 
 3. Bien que (curieusement) l’association de quatre paires audiovisuelles n’améliore pas la rapidité d’identification, elle n’en réduit pas non plus la performance. Il est possible de constater que l’on peut traiter au moins jusqu’à quatre combinaisons audiovisuelles simultanément sur un objet. Le nombre d’événements pouvant être perçus simultanément ne pourrait excéder de manière significative ce nombre. En effet, sans nous en rendre compte, nous occultons des pans entiers du monde extérieur, parce que nous nous concentrons sur un objet et une tâche spécifique. Il suffit que quatre ou cinq informations arrivent en même temps pour que notre conscience ou attention soit débordée.
 
-### 3.2.2 Proposition de mapping audiovisuel
+### 3.2. Proposition de mapping audiovisuel
 
 Suivant ces différentes études, il est possible d’envisager un mapping « le plus naturel ou parlant possible » (voire dans les tableaux 4 et 5 le choix de mapping en fonction de la configuration spatiale, page 26), tout particulièrement pour l’amplitude et la hauteur. Cependant, de nombreuses expériences (Adeli et al., 2014) ont montré des associations diverses possibles :
 - l’intensité sonore avec l’intensité lumineuse, la saturation de couleur et la taille,
