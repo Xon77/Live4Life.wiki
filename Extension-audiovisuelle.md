@@ -140,6 +140,11 @@ C’est pourquoi, il est nécessaire d’envisager une interface de mapping perm
  
 3. de modifier les échelles des mapping, étant donné qu’elles auraient autant, voire plus, d’influence que les mapping eux-mêmes.
 
+<p align="center">
+<img width="1000" alt="Visuel7" src="https://github.com/Xon77/Live4Life/assets/1010040/818bc3d5-6eed-4c81-b926-1b7629569fe0">
+<img width="1000" alt="Visuel8" src="https://github.com/Xon77/Live4Life/assets/1010040/a4ed4c1f-47bd-487c-b6d5-dcb7db38d2f3">
+</p>
+
 ## 3.3. Le cas spécifique de l’association de paramètres complexes multi-dimensionnels : Timbre et Forme visuelle
 
 ***
