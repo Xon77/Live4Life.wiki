@@ -99,9 +99,9 @@ Nous faisons tous des associations entre nos sens(-ations) grâce aux expérienc
 Une étude de LipsComb [6], évaluant les correspondances entre quatre dimensions sonores (hauteur, intensité, timbre, durée) et visuelles (couleur, position verticale, forme, taille), démontre (voire tableau 1 et 2, ci-dessous) :
 
 <p align="center">
-<img width="800" alt="Visual1" src="https://github.com/Xon77/Live4Life/assets/1010040/69ccb671-6927-4af4-8e6a-bc2c6f0e80c3">
+<img width="800" alt="Visuel1" src="https://github.com/Xon77/Live4Life/assets/1010040/8f51ae7a-5be2-4517-bc4a-e70ba11cdbcd">
 
-<img width="1000" alt="Visual2" src="https://github.com/Xon77/Live4Life/assets/1010040/ce30de1d-635b-4988-b3fe-407b903459ca">
+<img width="1000" alt="Visuel2" src="https://github.com/Xon77/Live4Life/assets/1010040/28e62d85-0cb6-45a1-9cfe-f2a7ff5fbb30">
 </p>
 
 1. des couples clairement identifiés, telles que la hauteur et la position verticale, l’intensité et la taille (pour environ 80% des 28 participants), et dans une moindre mesure le timbre et la forme (60%). Comme indiqué précédemment, ces couples peuvent être expliqués par les expériences que nous réalisons ou avons réalisées dans la vie quotidienne, qui peuvent être analogues au monde réel : nous avons l’habitude de visualiser les hauteurs dans l’espace vertical d’une portée (en raison d’une éducation scolaire musicale basique), un son fort correspond généralement à un son proche de nous, et les paramètres du timbre sont associés au type d’émetteur et à l’identité de l’objet. De plus, des forts taux (environ 80%) peuvent révéler que l’on attribue (respectivement ou alternativement) visuellement beaucoup plus d’importance à la position et la taille qu’à la forme et à la couleur; et en termes de matière sonore, plus d’importance à la hauteur et à l’intensité qu’au timbre et à la durée, (c’est à dire aux paramètres les plus frappants et identifiables).
