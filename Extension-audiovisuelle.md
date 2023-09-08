@@ -87,7 +87,7 @@ Il emploie également des termes métaphoriques comme « **soleil, éclair, tent
 
 ***
 
-# 3. Axe scientifique (un langage audiovisuel correspondant et similaire)
+# 3. Axe perceptif et associatif (un langage audiovisuel correspondant et similaire)
 
 ## 3.1. Etudes sur le mapping « global » entre les différents paramètres audiovisuels
 
