@@ -143,10 +143,33 @@ C’est pourquoi, il est nécessaire d’envisager une interface de mapping perm
 <p align="center">
 <img width="1000" alt="Visuel6" src="https://github.com/Xon77/Live4Life/assets/1010040/bdfb16af-58e5-40c3-a735-4b81ebb34e90">
 <img width="1000" alt="Visuel7" src="https://github.com/Xon77/Live4Life/assets/1010040/15192d22-0606-4b48-9393-006ebdfe535e">
-
 </p>
 
 ## 3.3. Le cas spécifique de l’association de paramètres complexes multi-dimensionnels : Timbre et Forme visuelle
+
+Bien que le paramètre du timbre soit associé globalement à la forme de l’objet, il apparaît comme la dimension la plus difficile à mapper de manière simple, étant donné sa complexité multi-dimensionnelle (pouvant intégrer d’autres paramètres telles que la hauteur).
+
+Une étude de Giannakis [3] associe le paramètre du timbre à différents paramètres de surface ou de texture (Etant donné que l’étude réduit les dimensions visuelles seulement à la couleur et à la texture, les sujets associent respectivement l’amplitude et la hauteur à la saturation et la brillance de la couleur.), telles que :
+- la consonance / dissonance à l’aspect répétitif ou régulier / irrégulier de la texture visuelle,
+- la composante bruitée / « netteté ou finesse » sonore à l’aspect rugueux de la texture visuelle,
+- le centroïde spectral à la brillance (couleur – Value du paramètre HSV). [5]
+
+Une récente sur internet [10] se concentrant sur les correspondances entre les timbres musicaux de huit instruments différents (violoncelle, guitare classique, piano électrique, marimba, saxophone ténor, triangle, cymbales crash, gong avec des fréquences fondamentales variées pour les instruments le permettant) et des formes visuelles (trois formes courbées, anguleuses ou mixtes avec quatre couleurs - bleu, vert, rouge, jaune - ou quatre dégradés de gris du noir au blanc) confirme clairement une forte association entre le timbre et la forme visuelle : 
+
+un « son dur – harsh sound », comme une cymbale crash ou un gong, correspond à une forme dont les bords sont pointus, alors qu’un « son doux », comme un son de piano ou marimba, est associé à une forme arrondie. Un son contenant à la fois des éléments durs et doux, comme le saxophone, correspond à une forme mixte avec des angles ronds et pointus.
+- De la même façon, des expériences ont montré que des mots abstraits comme « Baluba » ou « Bouba » ou des ondes sinusoïdales sont associés à des formes courbées, alors que « takete » ou « kiki » ou des ondes carrées correspondent davantage à des formes pointues.
+- Bien que la correspondance Timbre-Forme soit très forte et conservée malgré un changement de la fréquence fondamentale (comme pour le saxophone, le marimba et le piano), un changement léger de formes évoluant de formes arrondies vers des formes mixtes a lieu pour le violoncelle et la guitare autour de 200 hz.
+- Bien que l’association reliant le timbre à couleur soit moins forte que celle de la forme visuelle, les sons doux, avec des formes arrondies, sont généralement associés au bleu ou vert (ou gris clair) et les sons avec des formes mixtes ou dures au jaune et rouge (ou gris foncé ou noir).
+
+Cependant, une étude plus approfondie sur la classification sonore (pas seulement provenant d’instruments musicaux traditionnels, mais aussi de sons « naturels »), notamment perceptive, nous permettrait éventuellement de déterminer différentes liaisons détaillées et mapping possibles entre le timbre et la forme de l’objet (type de forme).
+
+À partir de la proposition de catégorisation sonore décrite dans le tableau 8, ci-dessous, (à évaluer, développer et affiner), développée à partir de différentes classifications (la typologie sonore - TARTYP de Pierre Schaeffer, la spectro-morphologie de Denis Smalley, la morphologie sonore naturelle de Trevor Wishart ou la classification sonore concrète et contextuelle de Robert Murray Schafer), il serait nécessaire de qualifier chaque buffer de son de manière automatique (en amont)11, afin de pouvoir les transmettre à Processing ou tout autre logiciel graphique et effectuer une association visuelle pertinente avec les formes qui devront être classifiées de la même manière. Ainsi, il sera possible d’associer à certaines paramètres d’une forme visuelle des caractéristiques spectrales perceptives et de faire évoluer la forme visuelle en fonction du profil temporel. (Une synthèse des différentes dimensions, représentées par un chiffre (une moyenne), est facilement envisageable, mais une représentation globale ne peut être finement détaillée et c’est dans les détails que l’essentiel peut parfois se révéler. Il serait particulièrement intéressant de récupérer pour chaque dimension une enveloppe ou une séquence de chiffres appropriée (25 ou 50 fois / seconde), mais cela représenterait une charge de traitement non négligeable (mais éventuellement possible si quelques fois / seconde).)
+
+Une association précise est cependant difficile à accomplir, étant donné que les fichiers ne sont pas simplement lus, mais peuvent être complètement modifiés par des algorithmes de synthèse et effets, dont il faudra évaluer les possibilités de perception et les classifier à l’instar des fichiers sons.
+
+<p align="center">
+<img width="1000" alt="Visuel8" src="https://github.com/Xon77/Live4Life/assets/1010040/c479777f-1083-451c-ac31-37d8825211ed">
+</p>
 
 ***
 
