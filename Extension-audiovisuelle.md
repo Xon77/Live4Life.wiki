@@ -121,7 +121,14 @@ Une étude de LaBRI [5], explorant davantage les correspondances dans une vision
 
 ## 3.2. Proposition de mapping audiovisuel
 
-Suivant ces différentes études, il est possible d’envisager un mapping « le plus naturel ou parlant possible » (voire dans les tableaux 4 et 5 le choix de mapping en fonction de la configuration spatiale, page 26), tout particulièrement pour l’amplitude et la hauteur. Cependant, de nombreuses expériences (Adeli et al., 2014) ont montré des associations diverses possibles :
+Suivant ces différentes études, il est possible d’envisager un mapping « le plus naturel ou parlant possible » (voire dans les tableaux 4 et 5 le choix de mapping en fonction de la configuration spatiale, ci-dessous), tout particulièrement pour l’amplitude et la hauteur.
+
+<p align="center">
+<img width="1000" alt="Visuel4" src="https://github.com/Xon77/Live4Life/assets/1010040/1a777a3c-0f75-49dd-86a7-a6b11ce0245b">
+<img width="1000" alt="Visuel5" src="https://github.com/Xon77/Live4Life/assets/1010040/59fed8ef-10f3-41ab-bc5a-85fe362b955a">
+</p>
+
+Cependant, de nombreuses expériences [10] ont montré des associations diverses possibles :
 - l’intensité sonore avec l’intensité lumineuse, la saturation de couleur et la taille,
 - la hauteur avec l’intensité lumineuse, la forme visuelle (des sons graves et aigus correspondant respectivement à des formes courbées et anguleuses), la taille (des sons aigus étant associés à de petites tailles) et la hauteur (élévation).
 
@@ -155,4 +162,6 @@ C’est pourquoi, il est nécessaire d’envisager une interface de mapping perm
 
 [8] O. Revault d'Allonnes, « Xenakis : les polytopes », Paris : Balland, 1975.
 
-[9] C. Salter, «  N-Polytope : Behaviors in Light and Sound after Iannis Xenakis », Dans S. Kanach, Xenakis Matters (p.411-421), New York : Pendragon Press, 2012.
+[9] C. Salter, « N-Polytope : Behaviors in Light and Sound after Iannis Xenakis », Dans S. Kanach, Xenakis Matters (p.411-421), New York : Pendragon Press, 2012.
+
+[10] M. J. Adeli, Rouat, S. Molochinikoff, « Audiovisual correspondence between musical timbre and visual shapes », Frontiers in Human Neuroscience, 8(352), 2014.
