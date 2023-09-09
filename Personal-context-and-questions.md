@@ -22,7 +22,7 @@ I knew the Faculty of Music of Montreal at a time of transition: In the past, at
 
 Although I have cut off my relations with the University of Montréal (at least with certain professors), this will not prevent me from returning there on occasion to see certain interesting conferences. But, just like the SAT, I try to avoid these places as much as possible, because I don't need to surround myself with people who toughen me up. I only need people who soften me up.
 
-My vision, philosophy or belief are obviously to be moderated and time and life (if it gives me the time) will surely perhaps help me to do so...
+My vision, philosophy or belief are obviously to be moderated and time and life (if it gives me the time) will surely perhaps help me to do so... As a Wolf Biermann song says: ”Only he who changes his ideas remains true to himself.”
 
 ***
 
