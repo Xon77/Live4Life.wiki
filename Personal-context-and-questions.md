@@ -326,6 +326,8 @@ Momentary thought : Although love has been the great business, or rather expecta
 
 And here he says : **I would like to be dead in this terrible world, in other words, I would like to commit suicide, in other words, I would like to get the hell out, go off on a tangent, desert, extract myself from what Heinrich Heine called the war of liberation of humanity. But I can't, because if I leave this world, I'll have to leave you, my darling. But it doesn't matter... you, the loved one, the unique and irreplaceable being, I'll leave you stranded in this dreadful world... I would never do that. It's this unique being who can't be replaced by anyone else, it's this love that gives me the strength to endure humanity, i.e. human quarrels, life.** For people like you, who have been shaped in the West, this may not be too bad, but it's not very original either. You already knew about it, but I didn't know about it. For someone like me, who's been educated, it's mind-boggling. So that's it : **I have to love a unique and irreplaceable being and keep him by my side for life and death in order to be able to put up with humanity.** Well, for me, strange as it may seem, it was a revelation.“
 
+Attempt at a momentary question : Have I found or will I find that unique being who will keep me going in this world ?
+
 ***
 
 12. From an interview with Martin Walser on the afterlife :
