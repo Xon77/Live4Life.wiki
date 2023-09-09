@@ -28,7 +28,7 @@ Ce qu'est devenue l'université ne m'intéresse malheureusement plus, s'il ne s'
 
 Bien que j'ai coupé mes relations avec l'université de Montréal (en tout cas avec certains profresseurs), ceci ne va pas m'empêcher d'y retourner à l'occasion pour voir certaines conférences intéressantes. Mais, tout comme la SAT, j'essaie d'éviter ces lieux autant que possible, car je n'ai aucun besoin de m'entourer de gens qui m'endurcissent. Je n'ai besoin que des gens qui m'attendrissent.
 
-Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et la vie (si elle m'en donne le temps) m'aideront sûrement peut-être à le faire...
+Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et la vie (si elle m'en donne le temps) m'aideront sûrement peut-être à le faire... Comme le dit une chanson de Wolf Biermann : « Seul celui qui change ses idées reste fidèle à lui-même. »
 
 ***
 
