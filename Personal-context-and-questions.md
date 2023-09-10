@@ -116,6 +116,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 “In our time, it is no longer conceivable to “not deal with politics”. All problems are political problems, and politics itself is nothing but a collection of lies, red herrings, foolishness, hatred and schizophrenia.” _George Orwell_
 
+“It took me a whole lifetime - half my life, in fact - to finally have the courage to break with my childhood faith, and to realise that I was on the wrong track towards a pseudo-Marxist paradise of an ideal human society, as in Schiller's Ode to Joy : all men become brothers. It will never happen, and that's no big deal. The world is not a fool's paradise. Quite the opposite, in fact. It is complex, contradictory, unpleasant, beautiful, ugly, pleasant and unbearable. But the way to the final solution of these problems (I use the Nazi term “final solution“ on purpose, which was applied to the question of the Jews, whom Hitler wanted to wipe out with the holocaust), because there is also a final solution to the social question, and anyone who advocates it is in the camp of my enemies. Not only did they fail to build communism, they turned it into a veritable dictatorship. To put it in biblical terms, those who wanted to take us to heaven have led us to hell. [...] I have come across many intelligent and courageous people who, with this ideology in their minds and hearts, ended up becoming the worst kind of bastards. And it's not just about individuals, it's about a whole system. [...] An imperfect democracy is a thousand times better than a perfect dictatorship.“ Wolf Biermann
+
 “The main enemy of truth is not lying, it is belief.” _Friedrich Nietzsche_
 
 ***
