@@ -80,7 +80,7 @@ Mais dans un sens c'est normal.
 Cela ne signifie pas nécessairement qu'on va devenir fou.
 Je pense que presque tout le monde a des attentes au travail, dans son mariage ou autre, mais qui ne se réalisent pas toujours. » _Patricia Highsmith_
 
-« A propos du pessimisme, je m’en tiens à la jolie formule d’Antonio Gramsci, qui est le pendant italien de Rosa Luxembourg : « Je suis pessimiste par l’intelligence et optimiste par l’action. » En d’autres termes, il faut toujours s’attendre au pire, mais en même temps chercher à obtenir ce qu’il y a de mieux, en mobilisant sa force, son ingéniosité, son habileté par tous les moyens. Et quand on est capable de supporter ce paradoxe, d’être à la fois profondément désespéré, mais aussi plein d’espoir, sans tomber dans les extrêmes d’un côté ou de l’autre, pour ne pas sombrer dans la mélancolie, alors on peut vivre pleinement sa vie. » Wolf Biermann
+« A propos du pessimisme, je m’en tiens à la jolie formule d’Antonio Gramsci, qui est le pendant italien de Rosa Luxembourg : « Je suis pessimiste par l’intelligence et optimiste par l’action. » En d’autres termes, il faut toujours s’attendre au pire, mais en même temps chercher à obtenir ce qu’il y a de mieux, en mobilisant sa force, son ingéniosité, son habileté par tous les moyens. Et quand on est capable de supporter ce paradoxe, d’être à la fois profondément désespéré, mais aussi plein d’espoir, sans tomber dans les extrêmes d’un côté ou de l’autre, pour ne pas sombrer dans la mélancolie, alors on peut vivre pleinement sa vie. » _Wolf Biermann_
 
 ## - la vie, la mort et l'art
 
