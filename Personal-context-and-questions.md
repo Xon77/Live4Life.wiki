@@ -320,7 +320,20 @@ Momentary thought : Although love has been the great business, or rather expecta
 
 “Yes, I was brought up to believe that I had to save humanity. And I agreed to do it. And then I translated Shakespeare's famous sonnet. He wrote 154 of them, and to my mind they're just as important as his plays. And the most famous of Shakespeare's sonnets is the 66th. “Tired with all these, from these would I be gone.“ And now I'm going to tell you why. It's because it has taught me what the people of the West surely knew long ago. They didn't need Shakespeare to discover it. **But, for me, it was an emergency.** Why ? A sonnet has 14 lines. In Shakespeare's case, they are not constructed in two quatrains and two tercets, as in Petrarch's, but in three quatrains and a distich. It's like a good joke, with an unexpected punch line that makes the reader laugh out loud. Shakespeare says the same thing a dozen times, but with variations to keep us awake : the world is ugly, the world is ugly, ugly, ugly, ugly, ugly; I cannot live in this horrible world; I wish I were dead already. And it ends with a punchline, the unexpected opening of the last two lines :
 
-“**Tired with all these, from these would I be gone,**
+“Tired with all these, for restful death I cry,
+As to behold desert a beggar born,
+And needy nothing trimm'd in jollity,
+And purest faith unhappily forsworn,
+And gilded honour shamefully misplaced,
+And maiden virtue rudely strumpeted,
+And right perfection wrongfully disgraced,
+And strength by limping sway disabled,
+And art made tongue-tied by authority,
+And folly, doctor-like, controlling skill,
+And simple truth miscall'd simplicity,
+And captive good attending captain ill:
+
+**Tired with all these, from these would I be gone,**
 
 **Save that, to die, I leave my love alone.**“
 
