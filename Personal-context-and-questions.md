@@ -38,6 +38,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 “I am not a man of reflection, I work on feelings and my feelings go out to the crippled, the tortured, the damned, the lost, not out of compassion but out of fraternity, because I am one of them, lost, helpless, indecent, shabby, scared, cowardly, unjust, with brief flashes of kindness; badly affected and conscious of being so, this lucidity is of no help to me, instead of curing me it weighs me down. (I live in luxury because my pockets are full of dreams...)” _Charles Bukowski_
 
+“My grandmother used to say: “Wisdom makes you stupid“. If you try too hard to be intelligent, you become stupid. And why is that ? She knew that the sharpest people, those who know more things, who have received more education, are even dumber than the others. Why is that ? Because they're capable of making other people see the light at the end of the tunnel. They know how to wrap things up as they see fit. They are capable of explaining and making acceptable anything and everything. And that's why simple people are sometimes more intelligent than the big shots.“ _Wolf Biermann_
+
 “...I share her silence, for I, too, no longer have my heart in my mouth.“ _Jean-Luc Godard_
 
 ## - Love
