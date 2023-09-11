@@ -1,4 +1,8 @@
-Cette section aborde **les études et principes (artistiques et perceptifs) qui ont motivé l'envie de représenter visuellement les données générées par Live 4 Life** vers différents outils :
+Un objet audiovisuel pourra être composé en transmettant via le protocole OSC les paramètres de synthèse de chaque événement audio du langage SuperCollider vers un langage de programme visuel comme Processing, Open Frameworks ou même TouchDesigner ou Resolume, afin de représenter chaque objet sonore avec un objet graphique virtuel, un symbole, une vidéo ou une image, dont la position, la vitesse de lecture, le décalage, la transparence, le mouvement ou d’autres effets vidéos seraient contrôlés par les paramètres des synthèses sonores. 
+
+Par exemple, plusieurs images pourraient être empilées les unes sur les autres et le déclenchement des événements sonores peut faire changerait la transparence de certaines zones de l’image du dessus pour faire apparaître l’image du dessous. Ainsi, une image globale fusionnant toutes les autres serait récréée à partir de toutes les autres en fonction du rythme et des événements sonores. Le même principe pourrait être appliqué à des vidéos, où certaines zones de l’image seraient lues à différentes vitesses selon les événements sonores, représentant une vision instantanée de différentes vidéos dans toutes leurs temporalités. Des images de sons pourraient tourner comme sur des tourne-disques en fonction de leurs vitesses de lecture. La composition audiovisuelle pourrait aussi être utilisée pour générer des partitions symboliques, afin que cette représentation éclaire le processus de composition et d’improvisation.
+
+Cette page aborde **les études et principes (artistiques et perceptifs) qui ont motivé l'envie de représenter visuellement les données générées par Live 4 Life** vers différents outils :
 
 1. soit hors ligne dans SuperCollider,
 
@@ -7,7 +11,7 @@ Cette section aborde **les études et principes (artistiques et perceptifs) qui 
   - [Processing](https://github.com/Xon77/Live4Life/wiki/Processing-(Fr)),
   - TouchDesigner.
 
-Dans la **partie pratique**, accessible via les liens ci-dessus, j'expose les paramètres de synthèse transmis via le protocole OSC de chaque évènement audio du langage SuperCollider, afin de **représenter chaque objet sonore avec un objet graphique virtuel, un symbole, une vidéo ou une image, dont la position, la vitesse de lecture, le décalage, la transparence, le mouvement ou d’autres effets vidéos seraient contrôlés par les paramètres de la synthèse sonore**. Différents types de visuels géométriques, issus des données des évènements sonores sont ainsi présentés à partir de points (sphères), lignes, cubes et rectangles.
+Dans la **partie pratique**, accessible via les liens ci-dessus, j'expose les paramètres de synthèse transmis via le protocole OSC de chaque évènement audio du langage SuperCollider, afin de **représenter chaque objet sonore avec un objet graphique virtuel**. Différents types de visuels géométriques, issus des données des évènements sonores sont ainsi présentés à partir de points (sphères), lignes, cubes et rectangles. Bien que j’aie développé un patch de base avec Processing ou TouchDesigner avec des formes simples, je recherche des collaborations avec des artistes développeurs en audiovisuel, qui pourraient améliorer le code la structure de programmation visuelle, qu’il serait possible d’étendre par la suite avec des effets visuels et des shaders.
 
 ***
 
