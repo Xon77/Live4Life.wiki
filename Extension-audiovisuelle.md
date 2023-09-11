@@ -13,7 +13,7 @@ Cette page aborde **les études et principes (artistiques et perceptifs) qui ont
   - [Processing](https://github.com/Xon77/Live4Life/wiki/Processing-(Fr)),
   - TouchDesigner.
 
-Dans la **partie pratique**, accessible via les liens ci-dessus, j'expose les paramètres de synthèse transmis via le protocole OSC de chaque évènement audio du langage SuperCollider, afin de **représenter chaque objet sonore avec un objet graphique virtuel**. Différents types de visuels géométriques, issus des données des évènements sonores sont ainsi présentés à partir de points (sphères), lignes, cubes et rectangles. Bien que j’aie développé un patch de base avec Processing ou TouchDesigner avec des formes simples, je recherche des collaborations avec des artistes développeurs en audiovisuel, qui pourraient améliorer le code la structure de programmation visuelle, qu’il serait possible d’étendre par la suite avec des effets visuels et des shaders.
+Dans la **partie pratique**, accessible via les liens ci-dessus, j'expose les paramètres de synthèse transmis via le protocole OSC de chaque évènement audio du langage SuperCollider, afin de **représenter chaque objet sonore avec un objet graphique virtuel**. Différents types de visuels géométriques, issus des données des évènements sonores sont ainsi présentés à partir de points (sphères), lignes, cubes et rectangles. Bien que j’aie développé un patch de base avec Processing ou TouchDesigner avec des formes simples, je recherche des collaborations avec des artistes développeurs en audiovisuel, qui pourraient améliorer la partie visuelle et sa structure de programmation et de contrôle visuelle, en l'étendant entre autres avec des effets visuels et des _shaders_.
 
 ***
 
