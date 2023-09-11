@@ -60,6 +60,8 @@ Il aurait été intéressant d'utiliser les informations de bas-niveau pour dét
 
 # Mapping actuel
 
+Actuellement, je génère seulement des formes simples à partir des données des évènements sonores, distinguant les sons percussifs avec des cubes, des autres avec des sphères. Le mapping choisi est celui du tableau 4, ci-dessous.  En effectuant différents types de transformations (rotations et étirements sur différents angles) à différents endroits de la boucle de rafraîchissement visuelle dans Processing, ou bien en les cumulant, il est possible de générer, comme le démontre les figures, une très grande quantité de formes et figures.
+
 ***
 
 # Mapping à développer
