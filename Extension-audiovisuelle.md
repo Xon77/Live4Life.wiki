@@ -1,4 +1,4 @@
-Cette section aborde **les principes qui ont motivé l'envie de représenter visuellement les données générées par Live 4 Life** vers différents outils :
+Cette section aborde **les études et principes (artistiques et perceptifs) qui ont motivé l'envie de représenter visuellement les données générées par Live 4 Life** vers différents outils :
 
 1. soit hors ligne dans SuperCollider,
 
