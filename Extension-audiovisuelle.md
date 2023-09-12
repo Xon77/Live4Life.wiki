@@ -13,9 +13,9 @@ Cette page aborde **les études et principes (artistiques et perceptifs) qui ont
   - [Processing](https://github.com/Xon77/Live4Life/wiki/Processing-(Fr)),
   - TouchDesigner.
 
-Dans la **partie pratique**, accessible via les liens ci-dessus, j'expose les paramètres de synthèse transmis via le protocole OSC de chaque évènement audio du langage SuperCollider, afin de **représenter chaque objet sonore avec un objet graphique virtuel**. Différents types de visuels géométriques, issus des données des évènements sonores sont ainsi présentés à partir de points (sphères), lignes, cubes et rectangles.
+Dans la **partie pratique**, accessible via les liens ci-dessus, j'expose les paramètres de synthèse transmis via le protocole OSC de chaque évènement audio du langage SuperCollider, afin de **représenter chaque objet sonore avec un objet graphique virtuel**. Différents types de visuels géométriques, comme des points (sphères), lignes, cubes et rectangles, avec différents paramètres comme la position, la taille, la forme ou la couleur, sont générés, apparaissent et disparaissent en même temps que les événements sonores.
 
-Bien que j’aie développé un patch de base avec [Processing](https://github.com/Xon77/Live4Life/wiki/Processing-(Fr)) ou TouchDesigner avec des formes simples, je recherche des collaborations avec des artistes développeurs en audiovisuel, qui pourraient améliorer la partie visuelle et sa structure de programmation et de contrôle visuelle, en l'étendant entre autres avec des effets visuels et des _shaders_.
+Bien que j’aie développé un patch de base avec [Processing](https://github.com/Xon77/Live4Life/wiki/Processing-(Fr)) ou TouchDesigner avec des formes simples, comme indiqué dans la section [Contribute du Read Me](https://github.com/Xon77/Live4Life#contribute), je recherche des collaborations avec des artistes développeurs en audiovisuel, qui pourraient améliorer la partie visuelle et sa structure de programmation et de contrôle visuelle, en l'étendant entre autres avec des effets visuels et des _shaders_.
 
 ***
 
