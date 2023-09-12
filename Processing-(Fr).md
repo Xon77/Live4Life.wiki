@@ -1,4 +1,4 @@
-# Génération d'objets audiovisuels
+# 0. Exemples de génération d'objets audiovisuels
 
 La vidéo ci-dessous montre quelques captures d'écran de la représentation visuelle d'objets sonores réalisée dans Processing. 
 
@@ -6,7 +6,7 @@ https://github.com/Xon77/Live4Life/assets/1010040/389c4627-e439-4364-9c99-6f9b13
 
 ***
 
-# Mise en place
+# 1. Mise en place
 
 Le code dans [Processing](https://processing.org/download), qui est disponible [dans ce dossier](https://github.com/Xon77/Live4Life/tree/main/L4L_Visuals/Processing/Live4Life_to_Processing13), fonctionne avec la version 4.3 de Processing et nécessite l'installation dans Processing de la librairie externe oscP5, disponible [dans ce dossier](https://github.com/Xon77/Live4Life/tree/main/L4L_Visuals/Processing/Processing_libraries/oscP5) ou directement [sur internet](https://sojamo.de/libraries/oscp5/).
 
@@ -16,11 +16,11 @@ Afin que les données sonores dans SuperCollider soient transmises via OSC dans 
 
 ***
 
-# Détails des données sonores générées à partir de SuperCollider et transmises via OSC à Processing
+# 2. Détails des données sonores générées à partir de SuperCollider et transmises via OSC à Processing
 
 Globalement, deux types d'informations sonores sont transmises à Processing :
 
-## Les informations de haut niveau :
+## 2.1 Les informations de haut niveau :
 
 1. sur chacun des événements sonores (contrôlés par l'interface graphique) venant du langage, comme : 
 - [le numéro de piste](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4817) ou éventuellement de séquence, 
@@ -48,7 +48,7 @@ Cette liste de paramètres pour chaque événement sonore déclenché n'est pas 
   - la dispersion spectrale (FFTSpread),
   - la dissonance (SensoryDissonance : consonance = 0 et dissonance = 1),
 
-## Les informations de bas niveau :
+## 2.2 Les informations de bas niveau :
 
 1. La représentation spectrale du signal sonore venant du server audio : les données FFT du spectre sonore, 
 
@@ -58,10 +58,10 @@ Il aurait été intéressant d'utiliser les informations de bas-niveau pour dét
 
 ***
 
-# Mapping actuel
+# 3. Mapping actuel
 
 Actuellement, je génère seulement des formes simples à partir des données des évènements sonores, distinguant les sons percussifs avec des cubes, des autres avec des sphères. Le mapping choisi est celui du tableau 4, ci-dessous.  En effectuant différents types de transformations (rotations et étirements sur différents angles) à différents endroits de la boucle de rafraîchissement visuelle dans Processing, ou bien en les cumulant, il est possible de générer, comme le démontre les figures, une très grande quantité de formes et figures.
 
 ***
 
-# Mapping à développer
+# 4. Mapping à développer
