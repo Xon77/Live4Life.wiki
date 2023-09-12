@@ -20,7 +20,7 @@ Afin que les données sonores dans SuperCollider soient transmises via OSC dans 
 
 Globalement, deux types d'informations sonores sont transmises à Processing :
 
-## 2.1 Les informations de haut niveau :
+## 2.1. Les informations de haut niveau :
 
 1. sur chacun des événements sonores (contrôlés par l'interface graphique) venant du langage, comme : 
 - [le numéro de piste](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4817) ou éventuellement de séquence, 
@@ -48,7 +48,7 @@ Cette liste de paramètres pour chaque événement sonore déclenché n'est pas 
   - la dispersion spectrale (FFTSpread),
   - la dissonance (SensoryDissonance : consonance = 0 et dissonance = 1),
 
-## 2.2 Les informations de bas niveau :
+## 2.2. Les informations de bas niveau :
 
 1. La représentation spectrale du signal sonore venant du server audio : les données FFT du spectre sonore, 
 
