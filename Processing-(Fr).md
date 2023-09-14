@@ -66,8 +66,10 @@ En effectuant [différents types de transformations](https://github.com/Xon77/Li
 
 ***
 
-# 4. Mapping à développer
+# 4. Mapping à développer (TO DO)
 
-TO DO :
+1. Elaboration d'un visuel s'écartant d'un mapping littéral, où le visuel ait son propre langage.
 
-1. Représentation précise de la position dans l'espace des objets sonores, aussi bien en stéréo que dans l'espace 3D
+2. Amélioration de l'objet visuel via : 
+
+3. Représentation précise de la position dans l'espace des objets sonores, aussi bien en stéréo que dans l'espace 3D.
