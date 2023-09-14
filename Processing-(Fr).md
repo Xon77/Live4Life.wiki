@@ -60,8 +60,14 @@ Il aurait été intéressant d'utiliser les informations de bas-niveau pour dét
 
 # 3. Mapping actuel
 
-Actuellement, je génère seulement des formes simples à partir des données des évènements sonores, distinguant les sons percussifs avec des cubes, des autres avec des sphères. Le mapping choisi est celui du [tableau 4 de la page `Extension audiovisuelle`](https://github.com/Xon77/Live4Life/wiki/Extension-audiovisuelle#32-proposition-de-mapping-audiovisuel).  En effectuant différents types de transformations (rotations et étirements sur différents angles) à différents endroits de la boucle de rafraîchissement visuelle dans Processing, ou bien en les cumulant, il est possible de générer, comme le démontre les figures, une très grande quantité de formes et figures.
+Actuellement, je génère seulement des formes simples à partir des données des évènements sonores, distinguant les sons percussifs avec des cubes, des autres avec des sphères. Le mapping choisi est celui du [tableau 4 de la page `Extension audiovisuelle`](https://github.com/Xon77/Live4Life/wiki/Extension-audiovisuelle#32-proposition-de-mapping-audiovisuel) et ne représente qu'une partie très limitée des données spatiales, en l'occurence le panning stéréo fixe des événements sonores.
+
+En effectuant [différents types de transformations](https://github.com/Xon77/Live4Life/blob/main/L4L_Visuals/Processing/Live4Life_to_Processing13/Live4Life_to_Processing13.pde#L443-L475) (rotations et étirements sur différents angles) à [différents endroits de la boucle de rafraîchissement visuelle dans Processing](https://github.com/Xon77/Live4Life/blob/main/L4L_Visuals/Processing/Live4Life_to_Processing13/Live4Life_to_Processing13.pde#L536-L548), ou bien en les cumulant, il est possible de générer, comme le démontre les figures en haut de cette page, une très grande quantité de formes et figures.
 
 ***
 
 # 4. Mapping à développer
+
+TO DO :
+
+1. Représentation précise de la position dans l'espace des objets sonores, aussi bien en stéréo que dans l'espace 3D
