@@ -1,12 +1,12 @@
 # **A research on how to link and associate rhythm and space of sound events with dynamic, finite event-based spatialisation**
 
-## 1. Input-based spatialisation & (vs) layer- and event-based spatialisation
+## 1. Continuous input-based spatialisation & (vs) Dynamic layer- and event-based spatialisation
 
-Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporality (rhythm, density, duration and amplitude) of spatialised sound events (as you can see with a [graphical representation of a sequence](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)).
+Here, we propose a distinction between continuous input- based spatialiation vs finite event-based spatialisation. Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporality (rhythm, density, duration and amplitude) of spatialised sound events (as you can see with a [graphical representation of a sequence](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)).
 
-1. In **continuous input-based spatialisation, you choose the position or trajectory of each continuous input** (like in most spatialisation plugins such as Ircam Spat). **It tends to create more simple and clear spatialisation.**
+1. By **continuous input-based spatialisation, we mean that the user selects the position or trajectory of each continuous input** (like in most spatialisation plugins such as Ircam Spat). According to my experience, **it tends to create more simple and clear spatialisation.**
 
-2. In **finite event-based spatialisation, you choose (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as _Live 4 Life_ or Sound Particles). **It tends to create more complex and confusing spatialisation.**
+2. By **finite event-based spatialisation, we mean that the user selects (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as _Live 4 Life_ or Sound Particles). According to my experience, **it tends to create more complex and confusing spatialisation.**
 
 ***
 
