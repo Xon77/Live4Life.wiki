@@ -343,7 +343,15 @@ Réflexion momentanée : Bien que l'amour ait été la grand affaire ou plutôt 
 
 ***
 
-11. Issu d'un entretien avec _Wolf Biermann_ : 
+12. Issu du film _Les amours d'Anaïs_ : 
+
+« (Toi et moi, on aura vécu un moment vibrant, intense, sincère. C’est beau et c’est précieux.) **Tu as raison de prendre l’amour au sérieux. Mais ne lui donne pas toute la place. Ne te perds pas, ne t’oublie pas! Fais quelque chose de ce que tu vis, avec ce que tu vis, ce que tu es!** »
+
+Tentative de questionnement et reflexion momentané : Peut-on se perdre par manque d'amour à force de le chercher et de l'attendre ? Pour moi, oui, car cela a été, est et sera mon moteur dans la vie, et toute réalisation ne peut désormais qu'advenir ou provenir que de l'amour d'êtres (je ne parle que pour moi)...
+
+***
+
+12. Issu d'un entretien avec _Wolf Biermann_ : 
 
 - La chanson « Und als wir ans Ufer kamen » ne parle pas seulement de dialectique entre deux personnes, mais aussi entre la politique mondiale et cette histoire d’amour personnel ?
 
@@ -361,7 +369,7 @@ Tentative de questionnement momentané : (V)Ai(s)-je trouvé cet être unique qu
 
 ***
 
-12. Issu d'un entretien avec _Martin Walser_ sur l'au-delà : 
+13. Issu d'un entretien avec _Martin Walser_ sur l'au-delà : 
 
 « Je ne me suis jamais demandé : **Où est mon au-delà ? À quoi ressemble t'il ?** » 
 
