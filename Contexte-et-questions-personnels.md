@@ -347,7 +347,7 @@ Réflexion momentanée : Bien que l'amour ait été la grand affaire ou plutôt 
 
 « (Toi et moi, on aura vécu un moment vibrant, intense, sincère. C’est beau et c’est précieux.) **Tu as raison de prendre l’amour au sérieux. Mais ne lui donne pas toute la place. Ne te perds pas, ne t’oublie pas! Fais quelque chose de ce que tu vis, avec ce que tu vis, ce que tu es!** »
 
-Tentative de questionnement et reflexion momentané : Peut-on se perdre par manque d'amour à force de le chercher et de l'attendre ? Pour moi, oui, car cela a été, est et sera mon moteur dans la vie, qui prend toute la place actuellement. Je ne parle que pour moi, mais toute réalisation ne peut désormais qu'advenir ou provenir que de l'amour présent d'êtres. Autrefois, j'ai mis en avant la création par manque d'amour, mais à un certain stade, la création et les efforts pour s'exprimer autrement sont épuisés, sans la présence de sa personne aimée. 
+Tentative de questionnement et reflexion momentané : Peut-on se perdre par manque d'amour à force de le chercher et de l'attendre ? Pour moi, oui, car cela a été, est et sera mon moteur dans la vie, qui prend toute la place actuellement. Je ne parle que pour moi, mais toute réalisation ne peut désormais qu'advenir ou provenir que de l'amour présent d'êtres. Autrefois, j'ai mis en avant la création par manque d'amour, mais à un certain stade, la création et les efforts pour s'exprimer autrement sont épuisés, sans la présence de sa personne aimée. J'ai appris à m'aimer et je veux seulement partager cela avec un autre être présent.
 
 ***
 
