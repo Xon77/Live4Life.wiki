@@ -320,7 +320,14 @@ Momentary thought : Although love has been the great business, or rather expecta
 
 ***
 
-11. From an interview with Wolf Biermann : 
+11. From the film _Les amours d'Anaïs_ :
+“(You and I will have experienced a vibrant, intense, sincere moment. It's beautiful and precious). **You're right to take love seriously. But don't give it all the space. Don't lose yourself, don't forget yourself! Do something with what you're experiencing, with what you're experiencing, with what you are!**“
+
+Attempt at questioning and momentary reflection : **Can we lose ourselves through a lack of love by dint of looking for it and waiting for it ?** For me, yes, because that has been, is and will continue to be my driving force in life, which is taking up all the space at the moment. I'm only speaking for myself, but from now on any achievement can only come from the love of others. In the past, I emphasised creation because of a lack of love, but at a certain stage, creation and efforts to express oneself in other ways are exhausted, without the presence of one's loved one.  I've learnt to love myself and I just want to share that with another being present.
+
+***
+
+12. From an interview with Wolf Biermann : 
 
 “The song _Und als wir ans Ufer kamen_ is not just about the dialectic between two people, but also between world politics and this personal love story ?“ 
 
@@ -349,7 +356,7 @@ Attempt at a momentary question : Have I found or will I find that unique being 
 
 ***
 
-12. From an interview with Martin Walser on the afterlife :
+13. From an interview with Martin Walser on the afterlife :
 
 “I've never asked myself : **Where is my afterlife ? What does it look like ?**“
 
