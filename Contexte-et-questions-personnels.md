@@ -343,7 +343,7 @@ Réflexion momentanée : Bien que l'amour ait été la grand affaire ou plutôt 
 
 ***
 
-12. Issu du film _Les amours d'Anaïs_ : 
+11. Issu du film _Les amours d'Anaïs_ : 
 
 « (Toi et moi, on aura vécu un moment vibrant, intense, sincère. C’est beau et c’est précieux.) **Tu as raison de prendre l’amour au sérieux. Mais ne lui donne pas toute la place. Ne te perds pas, ne t’oublie pas! Fais quelque chose de ce que tu vis, avec ce que tu vis, ce que tu es!** »
 
