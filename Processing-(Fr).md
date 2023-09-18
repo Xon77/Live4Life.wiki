@@ -60,7 +60,11 @@ Il aurait été intéressant d'utiliser les informations de bas-niveau pour dét
 
 # 3. Mapping actuel
 
-Actuellement, je génère seulement des formes simples à partir des données des évènements sonores, distinguant les sons percussifs avec des cubes, des autres avec des sphères. Le mapping choisi est celui du [tableau 4 de la page `Extension audiovisuelle`](https://github.com/Xon77/Live4Life/wiki/Extension-audiovisuelle#32-proposition-de-mapping-audiovisuel) et ne représente qu'une partie très limitée des données spatiales, en l'occurence le panning stéréo fixe des événements sonores.
+Actuellement, je génère : 
+
+1. à partir des informations de haut niveau des des évènements sonores : des formes simples, qui apparaissent au premier plan et s'éloignent pour finalement disparaître dans le lointain à la fin de l'événement. Ces formes distinguent actuellement seulement les sons percussifs avec des cubes, des autres avec des sphères. Le mapping choisi est celui du [tableau 4 de la page `Extension audiovisuelle`](https://github.com/Xon77/Live4Life/wiki/Extension-audiovisuelle#32-proposition-de-mapping-audiovisuel) et ne représente qu'une partie très limitée des données spatiales, en l'occurence le panning stéréo fixe des événements sonores.
+
+2. à partir des informations de bas niveau des données FFT du signal sonore : des lignes verticales en arrière fond représentant linéairement l'amplitude de chaque bande spectrale avec l'alpha (plus ou moins visible). L'intensité sonore agit sur la hauteur globale des bandes verticales.
 
 En effectuant [différents types de transformations](https://github.com/Xon77/Live4Life/blob/main/L4L_Visuals/Processing/Live4Life_to_Processing13/Live4Life_to_Processing13.pde#L443-L475) (rotations et étirements sur différents angles) à [différents endroits de la boucle de rafraîchissement visuelle dans Processing](https://github.com/Xon77/Live4Life/blob/main/L4L_Visuals/Processing/Live4Life_to_Processing13/Live4Life_to_Processing13.pde#L536-L548), ou bien en les cumulant, il est possible de générer, comme le démontre les figures capturées dans la vidéo en haut de cette page, une très grande quantité de formes et figures.
 
