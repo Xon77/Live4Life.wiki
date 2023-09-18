@@ -30,4 +30,4 @@ Broadly speaking, two types of sound information are transmitted to Processing:
 - [the type of spatialisation,](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4832),
 - [the send to speaker numbers or other spatial parameters depending on the type of spatialization](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4834-L4835),
 - [the send to effects tracks](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4836-L4837), 
-- as well as [certain parameter variables associated with the type of synthesis.](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4828-L4831).
+- as well as [certain parameter variables associated with the type of synthesis](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4828-L4831).
