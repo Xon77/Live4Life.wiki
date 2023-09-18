@@ -68,7 +68,7 @@ En effectuant [différents types de transformations](https://github.com/Xon77/Li
 
 # 4. Mapping à développer (TO DO)
 
-1. Elaboration d'un visuel s'écartant d'un mapping littéral, où le visuel ait son propre langage.
+1. Elaboration d'un visuel s'écartant d'un mapping littéral, où le visuel aurait son propre langage.
 
 2. Amélioration de l'objet visuel via : 
 
