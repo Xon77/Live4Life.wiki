@@ -6,6 +6,8 @@ In order to be able to see easily the information panel on the 1st server (green
 
 2. on Windows, to put the task bar on the side, e.g. on the right side.
 
+# Live 4 Life Setup
+
 # Record your improvisation
 
 to come...
