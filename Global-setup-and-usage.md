@@ -9,6 +9,7 @@ In order to be able to see easily the information panel on the 1st server (green
 # Live 4 Life Setup
 
 Follow the [setup section in the ReadMe](https://github.com/Xon77/Live4Life#setup).
+More to come...
 
 # Record your improvisation
 
