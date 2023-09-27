@@ -9,7 +9,8 @@
 * [Global setup and usage](https://github.com/Xon77/Live4Life/wiki/Global-setup-and-usage)
   * [Spatial loudspeaker configurations](https://github.com/Xon77/Live4Life/wiki/Spatial-loudspeaker-configurations)
   * [Organising a database of sound files](https://github.com/Xon77/Live4Life/wiki/Organising-a-database-of-sound-files)
-  * [Build an improvisation](https://github.com/Xon77/Live4Life/wiki/Build-an-improvisation)
+  * [Build a spatial improvisation](https://github.com/Xon77/Live4Life/wiki/Build-an-improvisation)
+  * [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
 * [GUI-views](https://github.com/Xon77/Live4Life/wiki/GUI-views)
   * [Control Panel](https://github.com/Xon77/Live4Life/wiki/Control-Panel)
   * [Sequence View](https://github.com/Xon77/Live4Life/wiki/Sequence-View)
@@ -24,7 +25,6 @@
   * [Graphical off-line representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-off-line-representation-in-SuperCollider)
   * [Visual realtime representation in](https://github.com/Xon77/Live4Life/wiki/Visual-realtime-representation-in)
     * [Processing](https://github.com/Xon77/Live4Life/wiki/Processing)
-* [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
 
 ### **Version française (à venir)**
 * [Relation à l'outil](https://github.com/Xon77/Live4Life/wiki/Relation-à-l'outil)
