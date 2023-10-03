@@ -351,11 +351,11 @@ Tentative de questionnement et reflexion momentané : Peut-on se perdre par manq
 
 12. Issu d'un interview  avec _Jacques Brel_ :
 
-« - Vous avez donné, sans le vouloir, une des plus belles définitions du couple, que l'on puisse donner ?
+« Q : Vous avez donné, sans le vouloir, une des plus belles définitions du couple, que l'on puisse donner ?
 
-- Il arrivait certainement dans la vie, je crois, où un homme peut se dire : ça y est, je peux être malade, enfin malade de n'importe quelle façon... Quelqu'un me tiendra debout. C'est encore peut-être une idée que je me fais. C'est peut-être de mauvais goût...
+JB : Il arrivait certainement dans la vie, je crois, où un homme peut se dire : ça y est, je peux être malade, enfin malade de n'importe quelle façon... Quelqu'un me tiendra debout. C'est encore peut-être une idée que je me fais. C'est peut-être de mauvais goût...
 
-- Je pense que cela sert à ça d'être deux, aussi !. »
+Q : Je pense que cela sert à ça d'être deux, aussi !. »
 
 ***
 
