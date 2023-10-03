@@ -341,8 +341,6 @@ Tentative de questionnement momentané : Peut-on ou puis-je réellement expérim
 
 Réflexion momentanée : Bien que l'amour ait été la grand affaire ou plutôt attente de ma vie, je ne crois pas avoir été aimé par les rares compagnes que j'ai pu aimé d'amour, autant que j'ai pu les aimer, car elles n'ont encore jamais voulu s'engager avec moi. **Je ne suis devenu qu'un SDF, mendiant ou Kleenex de l'amour** dans une société de consommation, où l'engagement dans le temps sont difficiles à faire perdurer, où en tout cas je n'y ai jamais réussi jusqu'à ce jour. Nous ne sommes que des espoirs, qui rarement se réalisent. Je peux partiellement remercier la vie pour m'avoir fait rencontré de magnifiques personnes, mais je ne remercierai jamais la vie entièrement pour ne pas avoir eu l'occasion d'être durablement à leurs côtés. À ma solitude amoureuse, on m'a parfois maladroitement répondu d'avoir un chat pour compenser le manque de tendresse. À cette proposition inadaptée, je peux rétorquer ironiquement dans la même veine que certains chats ou animaux reçoivent plus d'amour et de tendresse de leurs propriétaires que certains hommes. Bien que je puisse aimer les animaux, je me concentre sûrement trop sur le genre humain, aussi pour sa complexité, bien qu'il puisse faire mal. Je ne dirai jamais que je préférerai les animaux aux hommes, car ce n'est tout simplement pas comparable, en partie car les animaux sont généralement à notre merci... Comme le dit la chanson, « Everybody Needs Somebody to Love ».
 
-***
-
 11. Issu du film _Les amours d'Anaïs_ : 
 
 « (Toi et moi, on aura vécu un moment vibrant, intense, sincère. C’est beau et c’est précieux.) **Tu as raison de prendre l’amour au sérieux. Mais ne lui donne pas toute la place. Ne te perds pas, ne t’oublie pas! Fais quelque chose de ce que tu vis, avec ce que tu vis, ce que tu es!** »
@@ -351,7 +349,17 @@ Tentative de questionnement et reflexion momentané : Peut-on se perdre par manq
 
 ***
 
-12. Issu d'un entretien avec _Wolf Biermann_ : 
+12. Issu d'un interview  avec _Jacques Brel_ :
+
+« - Vous avez donné, sans le vouloir, une des plus belles définitions du couple, que l'on puisse donner ?
+
+- Il arrivait certainement dans la vie, je crois, où un homme peut se dire : ça y est, je peux être malade, enfin malade de n'importe quelle façon... Quelqu'un me tiendra debout. C'est encore peut-être une idée que je me fais. C'est peut-être de mauvais goût...
+
+- Je pense que cela sert à ça d'être deux, aussi !. »
+
+***
+
+13. Issu d'un entretien avec _Wolf Biermann_ : 
 
 - La chanson « Und als wir ans Ufer kamen » ne parle pas seulement de dialectique entre deux personnes, mais aussi entre la politique mondiale et cette histoire d’amour personnel ?
 
@@ -369,7 +377,7 @@ Tentative de questionnement momentané : (V)Ai(s)-je trouvé cet être unique qu
 
 ***
 
-13. Issu d'un entretien avec _Martin Walser_ sur l'au-delà : 
+14. Issu d'un entretien avec _Martin Walser_ sur l'au-delà : 
 
 « Je ne me suis jamais demandé : **Où est mon au-delà ? À quoi ressemble t'il ?** » 
 
