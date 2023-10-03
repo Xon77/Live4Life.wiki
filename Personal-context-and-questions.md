@@ -328,6 +328,16 @@ Attempt at questioning and momentary reflection : **Can we lose ourselves throug
 
 ***
 
+From an interview with Jacques Brel:
+
+“Q : Without meaning to, you gave one of the most beautiful definitions of a couple that anyone could give ?
+
+JB : There certainly came a time in life, I think, when a man could say to himself : that's it, I can be sick, sick in any way... Someone will stand up for me. Maybe that's just an idea I have. Maybe it's just bad taste...
+
+Q : I think that's what being two is for!“
+
+***
+
 12. From an interview with Wolf Biermann : 
 
 “The song _Und als wir ans Ufer kamen_ is not just about the dialectic between two people, but also between world politics and this personal love story ?“ 
