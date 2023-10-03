@@ -328,7 +328,7 @@ Attempt at questioning and momentary reflection : **Can we lose ourselves throug
 
 ***
 
-From an interview with Jacques Brel:
+From an interview with Jacques Brel :
 
 “Q : Without meaning to, you gave one of the most beautiful definitions of a couple that anyone could give ?
 
