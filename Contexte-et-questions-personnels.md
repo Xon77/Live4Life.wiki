@@ -357,7 +357,7 @@ Tentative de questionnement et reflexion momentané : Peut-on se perdre par manq
 
 JB : Il arrivait certainement dans la vie, je crois, où un homme peut se dire : ça y est, je peux être malade, enfin malade de n'importe quelle façon... Quelqu'un me tiendra debout. C'est encore peut-être une idée que je me fais. C'est peut-être de mauvais goût...
 
-Q : Je pense que cela sert à ça d'être deux, aussi !. »
+Q : Je pense que cela sert à ça d'être deux, aussi ! »
 
 ***
 
