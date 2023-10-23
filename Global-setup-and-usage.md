@@ -1,6 +1,6 @@
 # Desktop configuration preferences
 
-In order to be able to see easily the information panel on the 1st server (green numbers when the server is booted) at the bottom right the SC IDE and get more space, it is better : 
+In order to be able to see easily the information panel on the 1st audio server (green numbers when the server is booted) at the bottom right the SC IDE and get more space, it is better : 
 
 1. on Mac, to check the box "hide/show automatically the dock" within the preferences system of the dock and menu bar.
 
