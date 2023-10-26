@@ -21,6 +21,7 @@
     * [Playback modes](https://github.com/Xon77/Live4Life/wiki/Playback-modes)
   * [Global View](https://github.com/Xon77/Live4Life/wiki/Global-View)
   * [FX Views](https://github.com/Xon77/Live4Life/wiki/FX-Views)
+* [Code details](https://github.com/Xon77/Live4Life/wiki/Code-details)
 * [Audiovisual extension](https://github.com/Xon77/Live4Life/wiki/Audiovisual-extension)
   * [Graphical off-line representation in SuperCollider](https://github.com/Xon77/Live4Life/wiki/Graphical-off-line-representation-in-SuperCollider)
   * [Visual realtime representation in](https://github.com/Xon77/Live4Life/wiki/Visual-realtime-representation-in)
