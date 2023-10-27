@@ -9,4 +9,4 @@ If you want to add a Synth definition, you have several steps to change in diffe
 
 3. In the file [Init_Pattern](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_183.scd), you have to change some keys, in this case `\prepsyn2` and `\prepsynExt`, by adding +1 to the number of glissandi synthDefs if you have only added one synthDef.
 
-\durenv
+4. In the same file [Init_Pattern](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_183.scd), you have to define how your synth Definition will handle duration of the event by modifying the key `\durenv`.
