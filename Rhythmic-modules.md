@@ -51,10 +51,9 @@ Addition of multiple sliders and popumenu to control Sc Grids and Euclidean vari
 
 **2. SC Grids variations** (As in SC Grids algorithm, proBjor3 [Bi] determines the bias and the proDrumType must be chosen between Kick, hihat and snare.) :
 
-There is visual feedback only when the button for slider playback is on `Mul`. 
-  It can also be changed via the code : 
-  - `~visuelSliderView.valueAction_(0);` to be on `Mul`,
-  - `~visuelSliderView.valueAction_(1);` to be on `Sli`.
+There is visual feedback only when the button for slider playback is on `Mul`. It can also be changed via the code : 
+- `~visuelSliderView.valueAction_(0);` to be on `Mul`,
+- `~visuelSliderView.valueAction_(1);` to be on `Sli`.
 
 - [**_19. Grids_**] (args: proWeight [We]) : SC Grids with the probability defined by [We] to add notes (instead of silences) where the vertical RangeView determines the range of the volume, which is randomised.
 - [**_20. Gri_D_**] (args: proWeight, proBjor4 [Px]) : SC Grids taking into account the previous value and decreasing it according to the value of multiplication of [Px] and the same probability defined by [We] to add notes as in the previous algorithm 19. The best one to explore with the previous one.
