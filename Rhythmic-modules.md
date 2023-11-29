@@ -53,7 +53,9 @@ Addition of multiple sliders and popumenu to control Sc Grids and Euclidean vari
 
 There is visual feedback only when the button for slider playback is on `Mul`. 
 It can also be changed via the code : 
+
 - `~visuelSliderView.valueAction_(0);` to be on `Mul`,
+
 - `~visuelSliderView.valueAction_(1);` to be on `Sli`.
 
 - [**_19. Grids_**] (args: proWeight [We]) : SC Grids with the probability defined by [We] to add notes (instead of silences) where the vertical RangeView determines the range of the volume, which is randomised.
