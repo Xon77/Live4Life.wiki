@@ -41,7 +41,7 @@ Addition of multiple sliders and popumenu to control Sc Grids and Euclidean vari
 
 **Addition of multiple algorithm variations (Euclidean & SC Grids) in the popup menu of the module PRO :**
 
-**1. Euclidean variations** (no visual feedback) :
+**1. Euclidean variations** (visual feedback only at the end of the sequence) :
 
 - [**_14. EuWe_**] (args: proWeight [We], proBjor3 [H2]) : Euclidean algorithm with the probability to alternate with 1 depending on [We]. [H2] determines the duration of the Euclidean sequence.
 - [**_15. Eu2X_**] (args: proBjor3 [H2], proBjor4 [O2]) : Two Euclidean sequences alternating according to [Pxrand](https://depts.washington.edu/dxscdoc/Help/Classes/Pxrand.html). [H2] determines the hits and [O2] the offset of the second sequence.
@@ -51,9 +51,7 @@ Addition of multiple sliders and popumenu to control Sc Grids and Euclidean vari
 
 **2. SC Grids variations** (As in SC Grids algorithm, proBjor3 [Bi] determines the bias and the proDrumType must be chosen between Kick, hihat and snare.) :
 
-There is visual feedback only when the button for slider playback is on `Mul`. It can also be changed via the code : 
-1. `~visuelSliderView.valueAction_(0);` to be on `Mul`,
-2. `~visuelSliderView.valueAction_(1);` to be on `Sli`.
+There is visual feedback at the end of the sequence only when the button for slider playback is on `Mul`. It can also be changed via the code : 1. `~visuelSliderView.valueAction_(0);` to be on `Mul`, or 2. `~visuelSliderView.valueAction_(1);` to be on `Sli`.
 
 - [**_19. Grids_**] (args: proWeight [We]) : SC Grids with the probability defined by [We] to add notes (instead of silences) where the vertical RangeView determines the range of the volume, which is randomised.
 - [**_20. Gri_D_**] (args: proWeight, proBjor4 [Px]) : SC Grids taking into account the previous value and decreasing it according to the value of multiplication of [Px] and the same probability defined by [We] to add notes as in the previous algorithm 19. The best one to explore with the previous one.
