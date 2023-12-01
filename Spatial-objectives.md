@@ -2,7 +2,7 @@
 
 ## 1. Continuous input-based spatialisation & (vs) Dynamic layer- and event-based spatialisation
 
-Here, we propose a distinction between continuous input-based spatialiation vs finite event-based spatialisation. Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporality (rhythm, density, duration and amplitude) of spatialised sound events (as you can see with a [graphical representation of a sequence](https://github.com/Xon77/Live4Life/wiki/Graphical-representation-in-SuperCollider)).
+Here, we propose a distinction between continuous input-based spatialiation vs finite event-based spatialisation. Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporality (rhythm, density, duration and amplitude) of spatialised sound events (as you can see with a [graphical representation of a sequence](https://github.com/Xon77/Live4Life/wiki/Graphical-off-line-representation-in-SuperCollider)).
 
 1. By **continuous input-based spatialisation, we mean that the user selects the position or trajectory of each continuous input** (like in most spatialisation plugins such as Ircam Spat). According to my experience, **it tends to create more simple and clear spatialisation.**
 
