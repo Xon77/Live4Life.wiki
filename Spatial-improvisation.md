@@ -14,6 +14,8 @@ As **Claude Como**, a visual artist who creates vertical tapestries on large wal
 
 Similar to the German poet **Friedrich Hölderlin, I also allow myself to multiply sketches and rework creations made a long time ago**. In opposition to the majority of compositions of the acousmatic world, I accept the **unfinished form**. I no longer feel obliged to finish a creation definitively and no longer wish to do so, as life is an unfinished form. I can thus **leave fragments as they are**, quite simply because there is something fragmented, broken in my perception, like Friedrich Hölderlin.
 
+**Due to my loneliness, I symbolically ally myself with other composers (like Bernard Parmegiani and Francis Dhomont), by re-exploiting and recycling their own compositions and sound materials, like a spatial DJ of modified electroacoustic samples. However, I do not belong to the electroacoustic community, who "sanctify" fixed, finished compositions above everything,  and I am not really considered by this community, since my co-creations / re-interpretations / improvisations are not considered as new interesting propositions by the acousmatic community, partly since they come from old, past compositions by other composers. I prefer working and learning from traditions or from the past.**
+
 As any novel can be a biography of its author, like the Charterhouse of Parma for / by Stendahl, by taking up Bernard Parmegiani and Francis Dhomont, I show the secrets, feelings and perceptions of my soul and my life. As the painter Basil Hallward says, any portrait painted with feeling is a portrait of the artist, not of the sitter or model.
 
 ***
