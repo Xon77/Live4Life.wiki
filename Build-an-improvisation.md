@@ -1,6 +1,6 @@
 When you have built and stored a sufficient number of preset sequences, you can organise your preset sequences in tracks and build your improvisation session, as you can see in the [previous page](https://github.com/Xon77/Live4Life/wiki/Global-View). 
 
-**In order to build your improvisation session, code examples are provided in the file [_0_Init_Presets.scd](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Presets.scd)**, so that you can : 
+**In order to build your improvisation session, code examples are provided in the file [_0C_Init_Presets.scd](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0C_Init_Presets.scd)**, so that you can : 
 1. **[initialise some default values](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Presets.scd#L3-L41)**. 
 2. **[load](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Presets.scd#L44-L58) and [store](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Presets.scd#L61-L68) the organisation of preset sequences in tracks**, as well as the selection of rangesliders of tracks in a ~presetsTracksFile. In the file [Utility1_Tracks.scd](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_Utility1_Tracks.scd), there is also an example of code to copy sequences from a track to another track.
 3. **[define random sections of preset sequences and a way to colorise them](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Presets.scd#L76-L164)**, in order to have a better visual feedback in the Global View.
