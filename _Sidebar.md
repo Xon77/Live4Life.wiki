@@ -11,6 +11,7 @@
   * [Organising a database of sound files](https://github.com/Xon77/Live4Life/wiki/Organising-a-database-of-sound-files)
   * [Build a spatial improvisation](https://github.com/Xon77/Live4Life/wiki/Build-an-improvisation)
   * [Creation models in Live 4 Life](https://github.com/Xon77/Live4Life/wiki/Creation-models-in-Live-4-Life)
+  * [Binauralisation](https://github.com/Xon77/Live4Life/wiki/Binauralisation)
 * [GUI-views](https://github.com/Xon77/Live4Life/wiki/GUI-views)
   * [Control Panel](https://github.com/Xon77/Live4Life/wiki/Control-Panel)
   * [Sequence View](https://github.com/Xon77/Live4Life/wiki/Sequence-View)
