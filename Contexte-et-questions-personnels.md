@@ -82,6 +82,8 @@ Je pense que presque tout le monde a des attentes au travail, dans son mariage o
 
 « A propos du pessimisme, je m’en tiens à la jolie formule d’Antonio Gramsci, qui est le pendant italien de Rosa Luxembourg : « **Je suis pessimiste par l’intelligence et optimiste par l’action.** » En d’autres termes, il faut toujours s’attendre au pire, mais en même temps chercher à obtenir ce qu’il y a de mieux, en mobilisant sa force, son ingéniosité, son habileté par tous les moyens. Et quand on est capable de supporter ce paradoxe, d’être à la fois profondément désespéré, mais aussi plein d’espoir, sans tomber dans les extrêmes d’un côté ou de l’autre, pour ne pas sombrer dans la mélancolie, alors on peut vivre pleinement sa vie. » _Wolf Biermann_
 
+« **Suis je pessimiste ? Non, je crois que la force biologique, animale, est supérieure à celle de la lucidité. L'action prévaut sur la réflexion, génératrice d'anxiété.** » _Claude Sautet_
+
 ## - la vie, la mort et l'art
 
 « On doit se percevoir comme une terre fertile à cultiver. Si on ne le fait pas, on pourrit comme une vache qu'on ne trait pas. Tout ce qu'on n'exploite pas en soi meurt, gâché. » _Patricia Highsmith_
