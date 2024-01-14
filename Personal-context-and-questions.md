@@ -70,6 +70,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ”On the subject of pessimism, I would like to quote Antonio Gramsci, the Italian equivalent of Rosa Luxembourg: ”**I am a pessimist by intelligence and an optimist by action.**” In other words, we must always expect the worst, but at the same time seek to obtain the best, by mobilising our strength, ingenuity and skill in every way possible. And when you are able to bear this paradox, to be both deeply despairing and hopeful, without falling into extremes of one side or the other, so as not to sink into melancholy, then you can live life to the full.” _Wolf Biermann_
 
+”Am I a pessimist ? No, I believe that biological, animal strength is superior to lucidity. Action prevails over reflection, which generates anxiety.” _Claude Sautet_
+
 ## - Life, death and art
 
 ”We have to see ourselves as fertile land to be cultivated. If we don't, we rot like a cow that we don't milk. Everything we don't exploit in ourselves dies, spoiled.” _Patricia Highsmith_
