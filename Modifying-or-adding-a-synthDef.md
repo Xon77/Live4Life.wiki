@@ -3,7 +3,7 @@
 # Adding a synthDef
 
 If you want to add a Synth definition, you have several steps to change in different files : 
-1. In the file [Init_BuffersSynths](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_1_Init_BuffersSynths_132.scd#L3876-L3936), you have to add in the array of the _variable_ `~allSynthsGUI` the name of your synthDef and a number for your synthDef. I recommend to add it before the glissandi versions at the end of the [line 3897](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_1_Init_BuffersSynths_132.scd#L3887).
+1. In the file [Init_BuffersSynths](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_1_Init_BuffersSynths_132.scd#L3876-L3936), you have to add in the array of the _variable_ `~allSynthsGUI` the name of your synthDef and a number for your synthDef. I recommend to add it before the glissandi versions at the end of the [line 3888](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_1_Init_BuffersSynths_132.scd#L3888).
 
 2. In the same file, you have to add your new synth definition, where you want within [the code in parentheses from line 4008 to line 7261](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_1_Init_BuffersSynths_132.scd#L4008-7261), by copying another synth definition and changing it following the structure of other synth definition examples.
 
