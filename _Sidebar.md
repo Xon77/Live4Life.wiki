@@ -31,8 +31,9 @@
 
 ### **Version française (à venir)**
 * [Relation à l'outil](https://github.com/Xon77/Live4Life/wiki/Relation-à-l'outil)
-* [Improvisation spatiale](https://github.com/Xon77/Live4Life/wiki/Improvisation-spatiale)
-* [Contexte et questions personnels](https://github.com/Xon77/Live4Life/wiki/Contexte-et-questions-personnels)
+* [Motivations derrière _Live 4 Life_](https://github.com/Xon77/Live4Life/wiki/Motivations-derrière-Live-4-Life)
+  * [Contexte et questions personnels](https://github.com/Xon77/Live4Life/wiki/Contexte-et-questions-personnels)
+  * [Improvisation spatiale](https://github.com/Xon77/Live4Life/wiki/Improvisation-spatiale)
 * [Configurations spatiales de haut-parleurs](https://github.com/Xon77/Live4Life/wiki/Configurations-spatiales-de-haut-parleurs)
 * [Raccourcis clavier](https://github.com/Xon77/Live4Life/wiki/Raccourcis-clavier)
 * [Extension audiovisuelle](https://github.com/Xon77/Live4Life/wiki/Extension-audiovisuelle)
