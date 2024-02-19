@@ -4,7 +4,7 @@
 
 Comme le compositeur Francis Dhomont, mes principales préoccupations en musique, en art et dans la vie ne concernent pas celles de la "musique pure", se référant uniquement à elle-même, mais touchent à des thèmes extra-musicaux (capitalisme, les _Free party_ et la solitude).
 
-Je pourrais qualifier mes improvisations sonores de la même manière que Francis Dhomont le fait pour sa pièce _Phœnix XXI_ : "une musique qui est abstraite dans sa réalisation, mais figurative dans son intentionnalité".
+Je pourrais qualifier mes improvisations sonores de la même manière que Francis Dhomont le fait pour sa pièce _Phœnix XXI_ : « une musique qui est abstraite dans sa réalisation, mais figurative dans son intentionnalité ».
 
 Mes improvisations interrogent ainsi, via l'outil et la manière de créer, les thèmes les plus importants de ma vie et offrent mon interprétation de la société, comme exprimé par Luigi Nono, qui est cité par Joshua D. Parmenter (un développeur de longue date de SuperCollider) dans chaque email sur les listes de diffusion SuperCollider :
 
