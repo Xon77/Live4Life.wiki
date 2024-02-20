@@ -26,7 +26,7 @@ L'absence de contrôle direct et facilement modifiable des paramètres spatiaux,
 
 ***
 
-## 2. Mixing object-based & (vs) channel-based paradigms
+## 2. Mélange de paradigmes basés sur les objets et (vs) sur les canaux
 
 1. An **object-based paradigm (sound sent to a virtual 3D position)** involves that spatialisation can be easily reproduced to other different spatial configurations. According to my experience, the spatial algorithm **tends to make forgive the presence of loudspeakers and be more CPU demanding**, which has the effect of lowering the maximum number of spatialised events in real time.
 
