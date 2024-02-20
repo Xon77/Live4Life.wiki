@@ -1,6 +1,6 @@
-# **A research on how to link and associate rhythm and space of sound events with dynamic, finite event-based spatialisation**
+# **Une recherche sur la manière de lier et d'associer le rythme et l'espace des événements sonores avec une spatialisation dynamique, basée sur des événements finis**
 
-## 1. Continuous input-based spatialisation & (vs) Dynamic layer- and event-based spatialisation
+## 1. Spatialisation continue basée sur des entrées & (vs) Spatialisation dynamique basée sur des couches et des événements
 
 Here, we propose a distinction between continuous input-based spatialisation vs finite event-based spatialisation. Contrary to most tools with **input-based spatialisation** from a fixed number of tracks, the tool is based on **layer- and event-based spatialisation**, which allows to control the temporality (rhythm, density, duration and amplitude) of spatialised sound events (as you can see with a [graphical representation of a sequence](https://github.com/Xon77/Live4Life/wiki/Graphical-off-line-representation-in-SuperCollider)).
 
