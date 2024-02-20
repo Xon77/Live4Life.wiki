@@ -18,6 +18,8 @@ De manière similaire au poète allemand **Friedrich Hölderlin, je me permets d
 
 Comme tout roman peut être une biographie de son auteur, comme _la Chartreuse de Parme_ pour / par Stendahl, en reprenant Bernard Parmegiani et Francis Dhomont, je montre les secrets, les sentiments et les perceptions de mon âme et de ma vie. Comme le dit le peintre Basil Hallward, tout portrait peint avec émotion est un portrait de l'artiste et non du modèle.
 
+***
+
 # Pourquoi la performance en temps réel ?
 
 ## Pour être plus vrai et combattre la réalité
