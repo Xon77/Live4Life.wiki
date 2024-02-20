@@ -29,3 +29,9 @@ Le projet _Live 4 Life_, qui est une forme de résistance à ce monde imposé, e
 ## Contradictions et limites : Le business est partout
 
 **J'ai aussi mes contradictions et mes limites de développement**, dans le sens où j'utilise aussi des produits commerciaux, notamment avec les contrôleurs ou l'ordinateur Mac. **Cependant, j'essaie de tendre vers le libre, du moins en ce qui concerne les logiciels.** Actuellement, je n'utilise pas Linux, car beaucoup de systèmes de spatialisation que j'ai utilisés étaient connectés en ethernet avec Dante, qui n'offre des pilotes que pour Mac et Windows. L'utilisation de Linux aurait alors nécessité l'achat d'une carte son coûteuse et encombrante. Et, si j'ai choisi d'utiliser des contrôleurs physiques commerciaux bon marché et professionnels, c'est pour que chacun puisse s'approprier l'outil, sans avoir à construire ses propres interfaces.
+
+***
+
+## Vision anticapitaliste : Les _Free Party_ survivront
+
+Sur la tombe de Karl Marx, on peut lire l'épitaphe suivante : « Les philosophes n'ont fait qu'interpréter le monde de diverses manières. L'important, c'est de le changer ». Le développement, la promotion et l'utilisation quasi exclusive de logiciels libres représentaient ma façon utopique de changer mon monde, même si c'est de façon minime, comme une petite poussière pour arrêter la machine capitaliste.
