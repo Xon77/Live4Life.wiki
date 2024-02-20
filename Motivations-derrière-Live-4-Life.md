@@ -2,7 +2,7 @@
 
 ## Focalisation sur des thèmes extra-musicaux dans les créations : Capitalisme, Fêtes libres, Solitude
 
-**Comme le compositeur Francis Dhomont, mes principales préoccupations en musique, en art et dans la vie ne concernent pas celles de la "musique pure", se référant uniquement à elle-même, mais touchent à des thèmes extra-musicaux (capitalisme, les _Free party_ et la solitude).**
+**Comme le compositeur Francis Dhomont, mes principales préoccupations en musique, en art et dans la vie ne concernent pas celles de la « musique pure », se référant uniquement à elle-même, mais touchent à des thèmes extra-musicaux (capitalisme, les _Free party_ et la solitude).**
 
 Je pourrais qualifier mes improvisations sonores de la même manière que Francis Dhomont le fait pour sa pièce _Phœnix XXI_ : « **une musique qui est abstraite dans sa réalisation, mais figurative dans son intentionnalité** ».
 
@@ -44,7 +44,7 @@ Sur la tombe de Karl Marx, on peut lire l'épitaphe suivante : « Les philosophe
 
 Un jour, j'ai entendu un artiste ingénieur dire qu'il ne se souciait pas de ce que le public pensait de sa performance ou de sa façon de créer. Cette vision d'un artiste uniquement préoccupé par son monde sonore ou son expression, sans réel engagement pour la société dans son art, ne m'intéresse pas de la même manière. **Je ne recherche plus l'intelligence ou la beauté de ce que font les artistes, mais leur bonté, leur générosité ou leur exemple pour le monde.**
 
-Selon Jacques T. Godbout, "**l'œuvre d'art est un don parce que le don, [...] c'est ce qui nous confirme les uns aux autres que nous ne sommes pas des choses**".
+Selon Jacques T. Godbout, « **l'œuvre d'art est un don parce que le don, [...] c'est ce qui nous confirme les uns aux autres que nous ne sommes pas des choses** ».
 
 * **Comment alors exprimer ce don en musique, en performance électronique ou en art numérique ?**
 * **Montrer ou entendre une expérience ou une composition est-il une forme suffisante d'expression ou de partage ?**
