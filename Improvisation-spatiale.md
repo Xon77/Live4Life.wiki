@@ -30,10 +30,9 @@ L'artiste Steven Cohen dit : « Vous savez ce que je ressens vraiment quand je j
 
 Ayant tendance naturellement à trop me focaliser sur le lourd passé ou l'avenir qui se dérobe, j'ai choisi le temps réel pour mieux apprendre et appréhender la vie de l'instant et un certain bonheur. Je poursuis le même désir et pensée que le sculpteur Luben Boykov, quand il dit : « **Au fil des ans, je suis passée de la durabilité à la temporalité, à la vulnérabilité, aux objets qui ne durent pas. Je m'éloigne vraiment de ce désir traditionnel que nous avons tous de transcender la mortalité.** Cette substitution de la chair et des os par des herbes, des grappes de raisin, des cactus, des fibres est une fonction de ma conviction qu'il n'y a pas de frontières physiques entre toutes les formes de vie. Si un jour, je peux **faire de la sculpture avec de l'air et manipuler l'air** au point qu'il puisse transmettre, au moins pour une brève période de temps, une certaine pensée, idée, émotion, sentiment... C'est la direction que je prends. **Plus c'est fragile, mieux c'est.** »
 
-Comme le dit Erri de Luca dans son livre _Valeur_, « J'attache de la valeur à ce qui demain ne vaudra plus rien et à ce qui aujourd'hui vaut encore peu de choses. »
-
-
 Comme le dit, Nietzsche dans Généalogie de la morale : « L'homme qui est incapable de s'asseoir au seuil de l'instant en oubliant tous les événements du passé, celui qui ne peut pas sans vertige et sans peur se dresser un instant tout debout comme une victoire, ne saura jamais ce qu'est un bonheur, et ce qui est pire, il ne fera jamais rien pour donner du bonheur aux autres. »
+
+Comme le dit Erri de Luca dans son livre _Valeur_, « J'attache de la valeur à ce qui demain ne vaudra plus rien et à ce qui aujourd'hui vaut encore peu de choses. »
 
 Cette remarque est typique d'un compositeur d'œuvre fixes, qui pense avant tout à l'œuvre finale et n'a aucune considération pour les simples outils, en utilisant n'importe lequel pour arriver à son objectif. Mais pour un improvisateur, la relation à l'outil, surtout quand il le developpe personnellement depuis des années et joue avec celui-ci, est tout aussi importante que l'œuvre finale, qui est en constante évolution for the improviser.
 
