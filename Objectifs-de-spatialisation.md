@@ -10,7 +10,7 @@ Nous proposons ici une distinction entre la spatialisation continue basée sur d
 
 ***
 
-# **A way to mix different spatialisation concepts and paradigms**
+# **Un moyen de combiner et mixer différents concepts et paradigmes de spatialisation**
 
 ## 1. Mixing slow textural & (vs) dynamic quick rhythmic spatialisation
 
