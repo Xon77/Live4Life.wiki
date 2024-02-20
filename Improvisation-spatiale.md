@@ -1,5 +1,13 @@
 # Pourquoi l'improvisation ? Improviser avec le chaos de la vie
 
+L'outil de performance spatiale Live 4 Life est destiné à représenter d'une certaine manière la vie (et son chaos, dans lequel nous nous efforçons de lutter et de construire quelque chose). Contrairement à Oscar Wilde, pour qui la vie imite l'art, mon outil et mes créations sont basés sur la relation inverse, où l'art imite (le chaos de) la vie.
+
+Chaque improvisation avec une configuration spatiale différente est différente et ne peut être reproduite (en partie à cause des spatialisations basées sur les canaux).
+
+Comme le dit également James Yorke dans sa théorie du chaos, nous devons être prêts à changer nos plans à tout moment : "Dans la vie, il est important d'être flexible. Je ne planifie plus les choses. Je préfère les découvrir.
+
+Les compositions fixes ne m'intéressent plus, car elles n'intègrent pas ou ne représentent pas le caractère aléatoire et éphémère de la Vie...
+
 De manière similaire au poète allemand Friedrich Hölderlin, je me permet de multiplier les ébauches et retravaille des création réalisées depuis longtemps. En opppostion aux compositions du monde acousmatique, j'accepte la forme inachevée. Je ne me sens plus obligé de terminer une création définitivement et ne le souhaite plus, comme la vie est une forme inachevée. Je peux ainsi laisser des fragments tels quels, tout simplement parce qu’il y a qqch de fragmenté, brisé dans ma perception, à l'instar de Friedrich Hölderlin.
 
 L'improvisation est aussi une manière de créer et de détruire la création, à mesure que le temps passe, tout comme dans la vie, si elle n'est pas enregistrée (ce qui est un processus que je ne fais généralement pas ou sur lequel je ne me concentre pas). Peu d'artistes ont détruit ou effacé leurs propres créations. L'artiste plastique espagnol Joan Miró l'a fait avec ses toiles ou ses tapisseries brûlées. De même, au Collège des architectes de Catalogne, juste en dessous de la frise Picasso, Joan Miro jouait l'artiste de rue, en peignant sur toute la surface vitrée du bâtiment, et trois jours après, il procédait à la destruction publique de son œuvre.
