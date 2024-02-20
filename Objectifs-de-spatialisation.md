@@ -4,9 +4,9 @@
 
 Nous proposons ici une distinction entre la spatialisation continue basée sur des entrées et la spatialisation finie basée sur des événements. Contrairement à la plupart des outils de **spatialisation avec une entrée à partir d'un nombre fixe de pistes**, l'outil est basé sur la **spatialisation par couches et par événements**, ce qui permet de contrôler la temporalité (rythme, densité, durée et amplitude) des événements sonores spatialisés (comme vous pouvez le voir dans [la représentation graphique d'une séquence](https://github.com/Xon77/Live4Life/wiki/Graphical-off-line-representation-in-SuperCollider)).
 
-1. By **continuous input-based spatialisation, we mean that the user selects the position or trajectory of each continuous input** (like in most spatialisation plugins such as Ircam Spat). According to my experience, **it tends to create more simple and clear spatialisation.**
+1. Par **spatialisation basée sur des entrées continues, nous entendons que l'utilisateur sélectionne la position ou la trajectoire de chaque entrée continue** (comme dans la plupart des plugins de spatialisation tels que Ircam Spat). D'après mon expérience, **cela tend à créer une spatialisation plus simple et plus claire**.
 
-2. By **finite event-based spatialisation, we mean that the user selects (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as _Live 4 Life_ or Sound Particles). According to my experience, **it tends to create more complex and confusing spatialisation.**
+2. Par **spatialisation basée sur des événements finis, nous entendons que l'utilisateur sélectionne (parmi une bibliothèque prédéfinie) la position et la trajectoire de plusieurs couches d'événements avec des temps de début et des durées différents** (comme dans certains systèmes de création permettant de contrôler à la fois le temps et l'espace des événements, tels que Live 4 Life ou Sound Particles). D'après mon expérience, **cela tend à créer une spatialisation plus complexe et plus confuse**.
 
 ***
 
