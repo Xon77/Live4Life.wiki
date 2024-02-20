@@ -42,12 +42,12 @@ Sur la tombe de Karl Marx, on peut lire l'épitaphe suivante : « Les philosophe
 
 ## L'importance de l'engagement social de l'artiste : Partager et donner tout ce que l'on peut
 
-Un jour, j'ai entendu un artiste ingénieur dire qu'il ne se souciait pas de ce que le public pensait de sa performance ou de sa façon de créer. Cette vision d'un artiste uniquement préoccupé par son monde sonore ou son expression, sans réel engagement pour la société dans son art, ne m'intéresse pas de la même manière. Je ne recherche plus l'intelligence ou la beauté de ce que font les artistes, mais leur bonté, leur générosité ou leur exemple pour le monde.
+Un jour, j'ai entendu un artiste ingénieur dire qu'il ne se souciait pas de ce que le public pensait de sa performance ou de sa façon de créer. Cette vision d'un artiste uniquement préoccupé par son monde sonore ou son expression, sans réel engagement pour la société dans son art, ne m'intéresse pas de la même manière. **Je ne recherche plus l'intelligence ou la beauté de ce que font les artistes, mais leur bonté, leur générosité ou leur exemple pour le monde.**
 
-Selon Jacques T. Godbout, "l'œuvre d'art est un don parce que le don, [...] c'est ce qui nous confirme les uns aux autres que nous ne sommes pas des choses".
+Selon Jacques T. Godbout, "**l'œuvre d'art est un don parce que le don, [...] c'est ce qui nous confirme les uns aux autres que nous ne sommes pas des choses**".
 
-* Comment alors exprimer ce don en musique, en performance électronique ou en art numérique ?
-* Montrer ou entendre une expérience ou une composition est-il une forme suffisante d'expression ou de partage ?
+* **Comment alors exprimer ce don en musique, en performance électronique ou en art numérique ?**
+* **Montrer ou entendre une expérience ou une composition est-il une forme suffisante d'expression ou de partage ?**
 * Comment transmettre davantage et créer des liens plus forts avec les autres, en faisant en sorte que la barrière qui sépare l'artiste chercheur du public s'estompe et que ces derniers échangent leurs rôles ?
 
 Ma pratique des outils et des technologies vise à se concentrer non pas seulement sur ce qui est créé et sur le divertissement, mais aussi sur le comment et la manière dont le travail est effectué à travers le partage de codes et de futurs ateliers de formation ou des installations de performances participatives.
