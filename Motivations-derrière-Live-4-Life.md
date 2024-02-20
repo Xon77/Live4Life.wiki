@@ -52,6 +52,8 @@ Selon Jacques T. Godbout, « **l'œuvre d'art est un don parce que le don, [...]
 
 **Ma pratique des outils et des technologies vise à se concentrer non pas seulement sur ce qui est créé et sur le divertissement, mais aussi sur le comment et la manière dont le travail est effectué à travers le partage de codes et de futurs ateliers de formation ou des installations de performances participatives.**
 
+***
+
 ## Origine et conséquences : La solitude
 
 L'art devrait être au service de notre libération. **Cependant, en persévérant dans cette position radicale, je me suis aussi exclu du « monde », car je ne considère plus la profusion de productions électroniques réalisées avec des logiciels commerciaux, même si je les aime, parce qu'elles ne transmettent pas intrinsèquement l'idée de partage et n'ont pas vocation à remettre en cause les positions dominantes dans la société.**
