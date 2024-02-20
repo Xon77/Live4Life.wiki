@@ -50,4 +50,4 @@ Selon Jacques T. Godbout, "**l'œuvre d'art est un don parce que le don, [...] c
 * **Montrer ou entendre une expérience ou une composition est-il une forme suffisante d'expression ou de partage ?**
 * Comment transmettre davantage et créer des liens plus forts avec les autres, en faisant en sorte que la barrière qui sépare l'artiste chercheur du public s'estompe et que ces derniers échangent leurs rôles ?
 
-Ma pratique des outils et des technologies vise à se concentrer non pas seulement sur ce qui est créé et sur le divertissement, mais aussi sur le comment et la manière dont le travail est effectué à travers le partage de codes et de futurs ateliers de formation ou des installations de performances participatives.
+**Ma pratique des outils et des technologies vise à se concentrer non pas seulement sur ce qui est créé et sur le divertissement, mais aussi sur le comment et la manière dont le travail est effectué à travers le partage de codes et de futurs ateliers de formation ou des installations de performances participatives.**
