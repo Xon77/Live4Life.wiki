@@ -40,4 +40,12 @@ Cette remarque est typique d'un compositeur d'œuvre fixes, qui pense avant tout
 
 « **Moi, c'est mon corps qui pense. Il est plus intelligent que mon cerveau. Il ressent plus finement, plus complètement que mon cerveau. Toute ma peau a une âme.** » _Colette_
 
+# Autres citations :
 
+« Il faut avoir le chaos en soi pour donner naissance à une étoile dansante. » Nietzsche
+
+« On a souvent défendu l'art en disant que la vie est un chaos et que nous avons donc besoin de l'art pour échapper à la vie. J'aimerais avoir un art si déroutant, complexe et illogique que nous revenons à la vie avec un grand plaisir. » John Cage
+
+« Comment rendre un mouvement vivant, avec ou sans technique ? Comment conserver au geste, même s'il est étudié et répété depuis longtemps, la même spontanéité que celle d'un chat ? C'est pour moi une question de foi et de croyance permanente en la surprise de l'instant. » Merce Cunnigham
+
+Question personnelle par analogie avec Merce Cunnigham : Comment rendre un instant de vie / d'art vraiment vivant ?
