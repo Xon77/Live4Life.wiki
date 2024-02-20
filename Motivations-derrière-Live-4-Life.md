@@ -1,6 +1,6 @@
 # Un rêve pour un Art vivant libre et open source
 
-## Focalisation sur des thèmes extra-musicaux dans les créations : Capitalisme, Fêtes libres, Solitude
+## Focalisation sur des thèmes extra-musicaux dans les créations : le Capitalisme, les _Free Party_, la Solitude
 
 **Comme le compositeur Francis Dhomont, mes principales préoccupations en musique, en art et dans la vie ne concernent pas celles de la « musique pure », se référant uniquement à elle-même, mais touchent à des thèmes extra-musicaux (capitalisme, les _Free party_ et la solitude).**
 
