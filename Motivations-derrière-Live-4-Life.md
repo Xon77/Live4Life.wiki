@@ -32,6 +32,6 @@ Le projet _Live 4 Life_, qui est une forme de résistance à ce monde imposé, e
 
 ***
 
-## Vision anticapitaliste : Les _Free Party_ survivront
+## Vision anticapitaliste : _Free parties will survive_
 
 Sur la tombe de Karl Marx, on peut lire l'épitaphe suivante : « Les philosophes n'ont fait qu'interpréter le monde de diverses manières. L'important, c'est de le changer ». Le développement, la promotion et l'utilisation quasi exclusive de logiciels libres représentaient ma façon utopique de changer mon monde, même si c'est de façon minime, comme une petite poussière pour arrêter la machine capitaliste.
