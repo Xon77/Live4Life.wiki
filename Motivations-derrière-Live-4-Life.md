@@ -37,3 +37,17 @@ Le projet _Live 4 Life_, qui est une forme de résistance à ce monde imposé, e
 Sur la tombe de Karl Marx, on peut lire l'épitaphe suivante : « Les philosophes n'ont fait qu'interpréter le monde de diverses manières. L'important, c'est de le changer ». Le développement, la promotion et l'utilisation quasi exclusive de logiciels libres représentaient ma façon utopique de changer mon monde, même si c'est de façon minime, comme une petite poussière pour arrêter la machine capitaliste.
 
 [Ma série de performances sur le capitalisme _Free parties will survive_], aborde le rapport à l'argent, à la propriété et ce désir d'en vouloir toujours plus. Elle représente ma haine de ce système inhumain pour moi, en l'utilisant et en l'opposant à des sons hardcore des free party des années 2000, tout aussi durs, symbolisant un certain désir de révolte, de liberté, d'anarchie. **Selon moi, le système capitaliste exacerbe et utilise les travers de l'homme tels que l'égoïsme. Contrairement à Adam Smith, qui s'appuie notamment sur ce trait de caractère pour poser les grands principes du libéralisme économique, je ne peux croire qu'en un système qui promeut et encourage les valeurs d'équité et de partage.** A l'instar du compositeur [Raphaël Cendo](https://vimeo.com/240664490), je tente de résister à ce système capitaliste en m'intéressant peu à la production d'un objet (musical) pour un objet ou à la transmission d'une perception, mais à la manière concrète de réaliser un objet partageable ou de transmettre une expérience. Cependant, je considère que le discours a peu de portée sans un acte volontaire accompagnant la pensée. C'est pourquoi mon seul moyen de faire face au capitalisme, a été de proposer des improvisations à partir d'outils de création et de production libres et open source.
+
+***
+
+## L'importance de l'engagement social de l'artiste : Partager et donner tout ce que l'on peut
+
+Un jour, j'ai entendu un artiste ingénieur dire qu'il ne se souciait pas de ce que le public pensait de sa performance ou de sa façon de créer. Cette vision d'un artiste uniquement préoccupé par son monde sonore ou son expression, sans réel engagement pour la société dans son art, ne m'intéresse pas de la même manière. Je ne recherche plus l'intelligence ou la beauté de ce que font les artistes, mais leur bonté, leur générosité ou leur exemple pour le monde.
+
+Selon Jacques T. Godbout, "l'œuvre d'art est un don parce que le don, [...] c'est ce qui nous confirme les uns aux autres que nous ne sommes pas des choses".
+
+* Comment alors exprimer ce don en musique, en performance électronique ou en art numérique ?
+* Montrer ou entendre une expérience ou une composition est-il une forme suffisante d'expression ou de partage ?
+* Comment transmettre davantage et créer des liens plus forts avec les autres, en faisant en sorte que la barrière qui sépare l'artiste chercheur du public s'estompe et que ces derniers échangent leurs rôles ?
+
+Ma pratique des outils et des technologies vise à se concentrer non pas seulement sur ce qui est créé et sur le divertissement, mais aussi sur le comment et la manière dont le travail est effectué à travers le partage de codes et de futurs ateliers de formation ou des installations de performances participatives.
