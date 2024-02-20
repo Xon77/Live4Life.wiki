@@ -16,7 +16,7 @@ Nous proposons ici une distinction entre la spatialisation continue basée sur d
 
 ### La composition de l'espace
 
-The lack of direct, easily modifiable control of spatial parameters combined with symetrical and blurred space perception makes that space is generally not considered as a whole dimension in composition, particularly given that our auditory spatial perception is more a comparison mechanism than an analysis tool. In absence of simple and flexible tools to experience spatial perceptions and a common, detailed space vocabulary with different scales, composers generally work on global notions and registers of space and their contraries (front vs back, bottom vs top, near vs distant, static vs moving, precise locations vs enveloping sensation, inside vs outside). 
+L'absence de contrôle direct et facilement modifiable des paramètres spatiaux, combinée à une perception symétrique et floue de l'espace, font que l'espace n'est généralement pas considéré comme une dimension à part entière dans la composition, d'autant plus que notre perception spatiale auditive est davantage un mécanisme de comparaison qu'un outil d'analyse. En l'absence d'outils simples et flexibles pour expérimenter les perceptions spatiales et d'un vocabulaire spatial commun et détaillé à différentes échelles, les compositeurs travaillent généralement sur des notions et des registres globaux de l'espace et de leurs contraires (avant/arrière, bas/haut, proche/lointain, statique/mouvement, emplacements précis/sensation enveloppante, intérieur/extérieur).
 
 **In order to highlight the spatial aspect, sonic elements are generally kept simple, or other parameters tend to be slowed down, as Stockhausen writes in the comments of Oktophonie score:**
 
