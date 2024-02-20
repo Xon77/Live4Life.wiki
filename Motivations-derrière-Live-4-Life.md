@@ -23,3 +23,9 @@ Le projet _Live 4 Life_, qui est une forme de résistance à ce monde imposé, e
 **Pour pouvoir partager avec le monde entier, j'ai aussi tendance à me concentrer sur le code et son immatérialité grâce à un ordinateur générique.** Si je m'étais concentré sur des outils et des machines spécifiques ou sur des systèmes modulaires matériels spécifiques, je n'aurais pas été en mesure de le partager facilement avec d'autres, puisqu'ils auraient dû acheter une machine ou une marque spécifique.
 
 **Je n'ai donc plus rien à dire sur les personnes ou les artistes qui s'adaptent uniquement au monde ou aux outils commerciaux et qui ne créent pas leurs propres mondes open source pour pouvoir les partager et essayer de donner un exemple libre et personnel contre ce monde commercial. Je n'ai que de l'admiration pour les gens qui peuvent proposer et nous offrir une nouvelle vision libre de ce monde.**
+
+***
+
+## Contradictions et limites : Le business est partout
+
+J'ai aussi mes contradictions et mes limites de développement, dans le sens où j'utilise aussi des produits commerciaux, notamment avec les contrôleurs ou l'ordinateur Mac. Cependant, j'essaie de tendre vers le libre, du moins en ce qui concerne les logiciels. Actuellement, je n'utilise pas Linux, car beaucoup de systèmes de spatialisation que j'ai utilisés étaient connectés en ethernet avec Dante, qui n'offre des pilotes que pour Mac et Windows. L'utilisation de Linux aurait alors nécessité l'achat d'une carte son coûteuse et encombrante. Et, si j'ai choisi d'utiliser des contrôleurs physiques commerciaux bon marché et professionnels, c'est pour que chacun puisse s'approprier l'outil, sans avoir à construire ses propres interfaces.
