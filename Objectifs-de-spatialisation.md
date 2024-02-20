@@ -12,9 +12,9 @@ Nous proposons ici une distinction entre la spatialisation continue basée sur d
 
 # **Un moyen de combiner et mixer différents concepts et paradigmes de spatialisation**
 
-## 1. Mixing slow textural & (vs) dynamic quick rhythmic spatialisation
+## 1. Mélange de textures lentes & (vs) de spatialisation rythmique rapide et dynamique
 
-### Space composition
+### La composition de l'espace
 
 The lack of direct, easily modifiable control of spatial parameters combined with symetrical and blurred space perception makes that space is generally not considered as a whole dimension in composition, particularly given that our auditory spatial perception is more a comparison mechanism than an analysis tool. In absence of simple and flexible tools to experience spatial perceptions and a common, detailed space vocabulary with different scales, composers generally work on global notions and registers of space and their contraries (front vs back, bottom vs top, near vs distant, static vs moving, precise locations vs enveloping sensation, inside vs outside). 
 
