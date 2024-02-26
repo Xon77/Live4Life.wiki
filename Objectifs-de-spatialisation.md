@@ -40,10 +40,10 @@ Cette volonté de mélanger ces deux paradigmes, et de s'éloigner de la standar
 
 ## 3. Mixing abstract & (vs) concrete spatialisation techniques
 
-As I wrote in [an article for International Computer Music Conference in 2018](https://www.researchgate.net/publication/327058300_Live_4_Life_-_A_spatial_performance_tool_focused_on_rhythm_and_parameter_loops), in the same way as Pierre Schaeffer contrasts the term **concrete music**, that implies direct manipulation on sound objects, with **abstract music**, that requires a score to be written and played by performers, **I categorise two main kinds of spatialisation from the point of view of the composer : Abstract and Concrete spatialisation techniques**. 
+Comme je l'ai écrit dans [un article de l'International Music Conference en 2018](https://www.researchgate.net/publication/327058300_Live_4_Life_-_A_spatial_performance_tool_focused_on_rhythm_and_parameter_loops) ainsi que dans ma thèse de doctorat, de la même façon que Pierre Schaeffer oppose le terme de musique abstraite, qui nécessite le concours d’une écriture sur partition et des interprètes pour donner à entendre l’œuvre, à celui de musique concrète, qui implique un travail direct sur la matière sonore, je distingue deux grandes catégories au sein des techniques de spatialisation sonore : les techniques de spatialisation abstraites et concrètes. 
 
-1. In abstract **spatialisation techniques**, you think first **in terms of trajectories or positions**, which determine indirectly phase, amplitude and spectral differences applied to a sound in each loudspeaker to perceive a specific direction.
-2. The starting point in **concrete spatialisation** are the **temporal and spectral parameters of the sound material**, on which you act directly to broaden the sound field.
+1. Dans la **spatialisation abstraite**, la prémisse de départ est la **trajectoire ou la position spatiale**, qui définit indirectement les différences de phase, d’amplitude et spectrales de manière coordonnée qu’il faut appliquer sur le son dans chacun des haut-parleurs pour percevoir une trajectoire ou direction précise. 
+2. Dans la **spatialisation concrète**, on part du **matériau sonore, en agissant directement sur ses paramètres internes (temporels, amplitude, fréquence, phase)**, sans aucune définition préalable d’une trajectoire précise, ce qui aboutit généralement à créer un espace immersif avec des formes spatiales larges et diffuses.
 
 ### Abstract spatialisation
 
