@@ -12,7 +12,7 @@ Nous proposons ici une distinction entre la spatialisation continue basée sur d
 
 # **Un moyen de combiner et mixer différents concepts et paradigmes de spatialisation**
 
-## 1. Mélange de textures lentes & (vs) de spatialisation rythmique rapide et dynamique
+## 1. Mélange de textures lentes & (vs) des spatialisations rythmiques rapides et dynamiques
 
 ### La composition de l'espace
 
@@ -26,7 +26,7 @@ L'absence de contrôle direct et facilement modifiable des paramètres spatiaux,
 
 ***
 
-## 2. Mélange de paradigmes basés sur les objets et (vs) sur les canaux
+## 2. Mélange de paradigmes basés sur les objets & (vs) sur les canaux
 
 1. **Un paradigme basé sur les objets (le son est envoyé à une position 3D virtuelle)** implique que la spatialisation peut être facilement reproduite dans des configurations spatiales différentes. D'après mon expérience, l'algorithme de spatialisation **tend à faire oublier la présence de haut-parleurs et à être plus exigeant en termes de CPU**, ce qui a pour effet de réduire le nombre maximum d'événements spatialisés en temps réel.
 
@@ -38,7 +38,7 @@ Cette volonté de mélanger ces deux paradigmes, et de s'éloigner de la standar
 
 ***
 
-## 3. Mixing abstract & (vs) concrete spatialisation techniques
+## 3. Mélange des techniques de spatialisation abstraites & (vs) concrètes
 
 Comme je l'ai écrit dans [un article de l'International Music Conference en 2018](https://www.researchgate.net/publication/327058300_Live_4_Life_-_A_spatial_performance_tool_focused_on_rhythm_and_parameter_loops) ainsi que dans ma thèse de doctorat, de la même façon que Pierre Schaeffer oppose le terme de musique abstraite, qui nécessite le concours d’une écriture sur partition et des interprètes pour donner à entendre l’œuvre, à celui de musique concrète, qui implique un travail direct sur la matière sonore, je distingue deux grandes catégories au sein des techniques de spatialisation sonore : les techniques de spatialisation abstraites et concrètes. 
 
