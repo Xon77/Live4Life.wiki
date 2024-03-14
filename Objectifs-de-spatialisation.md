@@ -73,56 +73,56 @@ La spatialisation ne sert pas qu’à révéler l’espace, mais aussi et surtou
 
 [1] K. Stockhausen, Score Oktophonie: ElektronischeMusik vom Dienstag aus Licht. Kürten, Allemagne: Stockhausen-Verlag, 1994.
 
-[2] G. S. Kendall, “Spatial Perception and Cognition in Multichannel Audio for Electroacoustic Music”, Organised Sound, vol. 15, no. 3, pp. 228–238, 2010.
+[2] G. S. Kendall, « Spatial Perception and Cognition in Multichannel Audio for Electroacoustic Music », Organised Sound, vol. 15, no. 3, pp. 228–238, 2010.
 
-[3] J. Chowning, “Turenas : the realization of a dream”, in Proceedings of Journées d’Informatique Musicale,Saint-Etienne, France, 2011.
+[3] J. Chowning, « Turenas : the realization of a dream », dans Proceedings of Journées d’Informatique Musicale,Saint-Etienne, France, 2011.
 
-[4] M. Meneghini, “An analysis of the compositional techniques in John Chowning’s Stria”, Computer Music Journal, vol. 31, no. 3, pp. 26–37, 2007.
+[4] M. Meneghini, « An analysis of the compositional techniques in John Chowning’s Stria », Computer Music Journal, vol. 31, no. 3, pp. 26–37, 2007.
 
 [5] A. S. Bregman, Auditory Scene Analysis : The Perceptual Organisation of Sound. Cambridge, Massachusetts: MIT Press, 1994.
 
-[6] L. Pottier, “Le contrôle de la spatialisation”, in La spatialisation des musiques électroniques, L. Pottier, Ed. Saint-Etienne, France : Publications de l’Université de Saint-Etienne, 2012, pp. 81–104.
+[6] L. Pottier, « Le contrôle de la spatialisation », dans La spatialisation des musiques électroniques, L. Pottier, Ed. Saint-Etienne, France : Publications de l’Université de Saint-Etienne, 2012, pp. 81–104.
 
-[7] R. Gottfried, “Studies on the compositional use of space”, IRCAM Research Report, 2012.
+[7] R. Gottfried, « Studies on the compositional use of space », IRCAM Research Report, 2012.
 
-[8] E. Lyon, “Image-based spatialization”, in Proceedings of International Computer Music Conference, Ljubljana, Slovenia, 2012.
+[8] E. Lyon, « Image-based spatialization », dans Proceedings of International Computer Music Conference, Ljubljana, Slovenia, 2012.
 
-[9] A. Boiteau, “Intégration de l’espace dans les processus compositionnels d’Emanuel Nunes : le cas de Lichtung I”, Master’s thesis, IRCAM - Paris, 1997.
+[9] A. Boiteau, « Intégration de l’espace dans les processus compositionnels d’Emanuel Nunes : le cas de Lichtung I », Master’s thesis, IRCAM - Paris, 1997.
 
-[10] B. Truax, “Composition et diffusion : espace du son dans l’espace”, in Académie de Bourges, Actes III, Composition / Diffusion en Musique Electroacoustique. Editions Mnémosyne, 1997, pp. 177–181.
+[10] B. Truax, « Composition et diffusion : espace du son dans l’espace », dans Académie de Bourges, Actes III, Composition / Diffusion en Musique Electroacoustique. Editions Mnémosyne, 1997, pp. 177–181.
 
-[11] J. Mooney and D. Moore, “Resound : open-SourceLive Sound Spatialisation”, in Proceedings of International Computer Music Conference, Belfast, N. Ireland, 2008.
+[11] J. Mooney and D. Moore, « Resound : open-SourceLive Sound Spatialisation », dans Proceedings of International Computer Music Conference, Belfast, N. Ireland, 2008.
 
-[12] M. Clarke and P. Manning, “The influence of technology on the composition of Stockhausen’s Octophonie, with particular reference to the issues of spatialisation in a three-dimensional listening environment”, Organised Sound, vol. 13, no. 3, pp. 177–187, 2008.
+[12] M. Clarke and P. Manning, « The influence of technology on the composition of Stockhausen’s Octophonie, with particular reference to the issues of spatialisation in a three-dimensional listening environment », Organised Sound, vol. 13, no. 3, pp. 177–187, 2008.
 
-[13] P. C. Chagas, “Composition in circular sound space : Migration - 12-channel electronic music (1995-97)”, Organised Sound, vol. 13, no. 3, pp. 189–198, 2008.
+[13] P. C. Chagas, « Composition in circular sound space : Migration - 12-channel electronic music (1995-97) », Organised Sound, vol. 13, no. 3, pp. 189–198, 2008.
 
-[14] H. Lynch and R. Sazdov, “An investigation into theperception of spatial techniques used in multi-channel electroacoustic music”, in Proceedings of International Computer Music Conference, Perth, Australia, 2013.
+[14] H. Lynch and R. Sazdov, « An investigation into theperception of spatial techniques used in multi-channel electroacoustic music », dans Proceedings of International Computer Music Conference, Perth, Australia, 2013.
 
-[15] H. Vaggione, “Décorrélation microtemporelle, morphologies et figurations spatiales du son musical”, in Espaces sonores, A. Sédès, Ed. Paris, France : Editions musicales transatlantiques, 2002, pp. 17–29.
+[15] H. Vaggione, « Décorrélation microtemporelle, morphologies et figurations spatiales du son musical », dans Espaces sonores, A. Sédès, Ed. Paris, France : Editions musicales transatlantiques, 2002, pp. 17–29.
 
-[16] G. S. Kendall, “The decorrelation of audio signals andits impact on spatial imagery”, Computer Music Journal, vol. 19, no. 4, pp. 71–87, 1995.
+[16] G. S. Kendall, « The decorrelation of audio signals andits impact on spatial imagery », Computer Music Journal, vol. 19, no. 4, pp. 71–87, 1995.
 
-[17] F. Cavanese, F. Giomi, D. Meacci, and K. Schwoon, “Asymmetrical envelope shapes in sound spatialization”, in Proceedings of Sound and Music Computing Conference, Berlin, Germany, 2008.
+[17] F. Cavanese, F. Giomi, D. Meacci, and K. Schwoon, « Asymmetrical envelope shapes in sound spatialization », dans Proceedings of Sound and Music Computing Conference, Berlin, Germany, 2008.
 
-[18] M. C. Negrao, “ImmLib - A new library for immersive spatial composition”, in Proceedings of International Computer Music Conference, Athens, Greece, 2014.
+[18] M. C. Negrao, « ImmLib - A new library for immersive spatial composition », dans Proceedings of International Computer Music Conference, Athens, Greece, 2014.
 
-[19] R. Boesch, “Composition / diffusion en électroacoustique”, in Académie de Bourges, Actes III, Composition / Diffusion en Musique Electroacoustique, F. Barrière and G. Bennett, Eds. Bourges, France : Editions Mnémosyne, 1997, pp. 39–43.
+[19] R. Boesch, « Composition / diffusion en électroacoustique », dans Académie de Bourges, Actes III, Composition / Diffusion en Musique Electroacoustique, F. Barrière and G. Bennett, Eds. Bourges, France : Editions Mnémosyne, 1997, pp. 39–43.
 
-[20] G. Potard and I. Burnett, “Decorrelation techniques for the rendering of apparent sound source width in 3D audio displays”, in Proceedings of Conference on Digital Audio Effects, Naples, Italy, 2004.
+[20] G. Potard and I. Burnett, « Decorrelation techniques for the rendering of apparent sound source width in 3D audio displays », dans Proceedings of Conference on Digital Audio Effects, Naples, Italy, 2004.
 
-[21] R. Normandeau, “Timbre spatialisation : the medium is the space”, Organised Sound, vol. 14, no. 3, pp. 277–285, 2009.
+[21] R. Normandeau, « Timbre spatialisation : the medium is the space », Organised Sound, vol. 14, no. 3, pp. 277–285, 2009.
 
-[22] R. H. Torchia and C. Lippe, “Techniques for Multi-Channel Real-Time Spatial Distribution Using Frequency-Domain Processing”, in Proceedings of International Computer Music Conference, 2003.
+[22] R. H. Torchia and C. Lippe, « Techniques for Multi-Channel Real-Time Spatial Distribution Using Frequency-Domain Processing », dans Proceedings of International Computer Music Conference, 2003.
 
-[23] D. Kim-Boyle, “Spectral spatialization - an overview”, in Proceedings of International Computer Music Conference, Belfast, N. Ireland, 2008.
+[23] D. Kim-Boyle, « Spectral spatialization - an overview », dans Proceedings of International Computer Music Conference, Belfast, N. Ireland, 2008.
 
-[24] S. Wilson, “Spatial swarm granulation”, in Proceedings of International Computer Music Conference, Belfast, Ireland, 2008. 
+[24] S. Wilson, « Spatial swarm granulation », dans Proceedings of International Computer Music Conference, Belfast, Ireland, 2008. 
 
-[25] D. Kim-Boyle, “Spectral and granular spatialization with boids”, in Proceedings of International Computer Music Conference, New Orleans, USA, 2006.
+[25] D. Kim-Boyle, « Spectral and granular spatialization with boids », dans Proceedings of International Computer Music Conference, New Orleans, USA, 2006.
 
-[26] S. James, “From Autonomous to Performative Control of Timbral Spatialisation”, in Proceedings of Australasian Computer Music Conference, Brisbane, Australia, 2012.
+[26] S. James, « From Autonomous to Performative Control of Timbral Spatialisation », dans Proceedings of Australasian Computer Music Conference, Brisbane, Australia, 2012.
 
-[27] E. Deleflie and G. Schiemer, “Images as spatial soundmaps”, in Proceedings of Conference on New Interfaces for Musical Expression, Sydney, Australia, 2010.
+[27] E. Deleflie and G. Schiemer, « Images as spatial soundmaps », dans Proceedings of Conference on New Interfaces for Musical Expression, Sydney, Australia, 2010.
 
-[28] C. Clozier, “Composition - diffusion / interprétation en musique électroacoustique”, in Académie de Bourges, Actes III, Composition / Diffusion en musique électroacoustique, F. Barrière and G. Bennett, Eds. Bourges, France : Editions Mnémosyne, 1997, pp. 52–85.
+[28] C. Clozier, « Composition - diffusion / interprétation en musique électroacoustique », dans Académie de Bourges, Actes III, Composition / Diffusion en musique électroacoustique, F. Barrière and G. Bennett, Eds. Bourges, France : Editions Mnémosyne, 1997, pp. 52–85.
