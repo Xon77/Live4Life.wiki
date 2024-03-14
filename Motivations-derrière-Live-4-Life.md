@@ -1,4 +1,4 @@
-# Un rêve pour un Art vivant libre et open source
+# Un rêve pour un Art vivant libre, gratuit et open source
 
 ## Focalisation sur des thèmes extra-musicaux dans les créations : le Capitalisme, les _Free Party_, la Solitude
 
