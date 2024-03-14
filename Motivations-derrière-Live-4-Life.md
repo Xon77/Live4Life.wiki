@@ -56,4 +56,4 @@ Selon Jacques T. Godbout, « **l'œuvre d'art est un don parce que le don, [...]
 
 ## Origine et conséquences : La solitude
 
-L'art devrait être au service de notre libération. **Cependant, en persévérant dans cette position radicale, je me suis aussi exclu du « monde », car je ne considère plus la profusion de productions électroniques réalisées avec des logiciels commerciaux, même si je les aime, parce qu'elles ne transmettent pas intrinsèquement l'idée de partage et n'ont pas vocation à remettre en cause les positions dominantes dans la société.**
+L'art devrait être au service de notre libération. **Cependant, en persévérant dans cette position radicale, je me suis aussi exclu du « monde », car je ne considère plus la profusion de productions électroniques réalisées avec des logiciels commerciaux, même si je peux les aimer, parce qu'elles ne transmettent pas intrinsèquement l'idée de partage et n'ont pas vocation à remettre en cause les positions dominantes dans la société.**
