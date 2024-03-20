@@ -393,4 +393,4 @@ Tentative de réponse momentanée : Mon au-delà personnel est principalement da
 
 « **La vie n'est supportable que si l'on y introduit non pas de l'utopie, mais de la poésie, c'est à dire de l'intensité, de la fête, de la joie, de la communion, du bonheur et de l'amour.** » 
 
-Réflexion momentanée : J'ai peut-être trop cherché l'utopie, de plus de justice dans un monde déséquilibré, au lieu de me concentrer sur la joie, même si le monde et la vie est injuste, par essence, et de l'accepter tel quel, sans attente. Puis je trouver un équilibre, où je continuerai mon utopie dans une vision du changement illusoire du monde et persister à être heureux dans un monde déséquilibré de solitudes.
+Réflexion momentanée : J'ai peut-être trop cherché l'utopie, de plus de justice dans un monde déséquilibré, au lieu de me concentrer sur la joie, même si le monde et la vie sont injustes, par essence, et de les accepter tel quels, sans attente. Puis je trouver un équilibre, où je continuerai mon utopie dans une vision du changement illusoire du monde et persister à être heureux dans un monde déséquilibré de solitudes ?
