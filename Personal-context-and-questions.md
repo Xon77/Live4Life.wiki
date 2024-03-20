@@ -369,10 +369,15 @@ Attempt at a momentary question : Have I found or will I find that unique being 
 
 ***
 
-13. From an interview with Martin Walser on the afterlife :
+15. From an interview with Martin Walser on the afterlife :
 
 “I've never asked myself : **Where is my afterlife ? What does it look like ?**“
 
 “**My afterlife is a frequency. It's not a (concrete) place, but a vibration, a capacity that's not always present.** But when it is, it's very good. [...] These images create impressions. [...] They are mental images, but deep down in our minds, they never reach that degree of materiality or concrete reality... You could say a **state of mind**. [...] **So we're really alone, I can tell you. We had a monologue for two. Several together in a monologue.**“
 
 Attempt at a momentary response : My personal beyond is mainly in the intimate, bodily relationship with a unique being and to a lesser extent in the sharing of experiences with others. Without this main beyond, my here below is only dust unable to vibrate with the other grains of dust.
+
+From a quote by Edgar Morin:
+"Life is bearable only if we introduce into it not utopia, but poetry, that is, intensity, celebration, joy, communion, happiness and love."
+
+Momentary reflection: Maybe I've been looking too hard for utopia, for more justice in an unbalanced world, instead of focusing on joy, even if the world and life are unjust, in essence, and accepting them as they are, without expectation. Can I find a balance, where I continue my utopia in a vision of illusory world change and persist in being happy in an unbalanced world of solitudes?
