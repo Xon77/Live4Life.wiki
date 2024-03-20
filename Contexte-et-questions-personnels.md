@@ -389,6 +389,8 @@ Tentative de questionnement momentané : (V)Ai(s)-je trouver cet être unique qu
 
 Tentative de réponse momentanée : Mon au-delà personnel est principalement dans la relation intime et corporelle avec un être unique et dans une moindre mesure dans le partage d'expériences avec les autres. Sans cet au-delà principal, mon ici-bas n'est que poussière incapable de vibrer avec les autres grains de poussière.
 
+***
+
 15. Issu d'une citation d'Edgar Morin :
 
 « **La vie n'est supportable que si l'on y introduit non pas de l'utopie, mais de la poésie, c'est à dire de l'intensité, de la fête, de la joie, de la communion, du bonheur et de l'amour.** » 
