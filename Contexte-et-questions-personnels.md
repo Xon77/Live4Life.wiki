@@ -388,3 +388,9 @@ Tentative de questionnement momentané : (V)Ai(s)-je trouver cet être unique qu
 « **Mon au-delà est une fréquence. Ce n’est pas un lieu (concret), mais une vibration, une capacité qui n’est pas toujours présente.** Mais, quand c’est le cas, c’est très bien. [...] Ces images font naître des impressions. [...] Ce sont des images mentales, mais au fond même dans notre esprit, jamais elles n’atteignent ce degré de matérialité ou de réalité concrète... On pourrait dire un **état d’âme**. [...] **Alors, nous sommes vraiment seuls, je peux vous le dire. Nous avons eu un monologue à deux. Plusieurs ensemble dans un monologue.** »
 
 Tentative de réponse momentanée : Mon au-delà personnel est principalement dans la relation intime et corporelle avec un être unique et dans une moindre mesure dans le partage d'expériences avec les autres. Sans cet au-delà principal, mon ici-bas n'est que poussière incapable de vibrer avec les autres grains de poussière.
+
+15. Issu d'une citation d'Edgar Morin :
+
+« **La vie n'est supportable que si l'on y introduit non pas de l'utopie, mais de la poésie, c'est à dire de l'intensité, de la fête, de la joie, de la communion, du bonheur et de l'amour.** » 
+
+Réflexion momentanée : J'ai peut-être trop cherché l'utopie, de plus de justice dans un monde déséquilibré, au lieu de me concentrer sur la joie, même si le monde et la vie est injuste, par essence, et de l'accepter tel quel, sans attente. Puis je trouver un équilibre, où je continuerai mon utopie dans une vision du changement illusoire du monde et persister à être heureux dans un monde déséquilibré de solitudes.
