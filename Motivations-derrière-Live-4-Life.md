@@ -52,6 +52,9 @@ Selon Jacques T. Godbout, « **l'œuvre d'art est un don parce que le don, [...]
 
 **Ma pratique des outils et des technologies vise à se concentrer non pas seulement sur ce qui est créé et sur le divertissement, mais aussi sur le comment et la manière dont le travail est effectué à travers le partage de codes et de futurs ateliers de formation ou des installations de performances participatives.**
 
+En partageant ce code, il s'agissait donc de : « rendre visible le mécanisme pour que les gens comprennent comment cela marche et s’en empare, afin que l’on retrouve le bien commun. », de manière similaire à [Feda Werdak](https://www.youtube.com/watch?v=dfAqGN_ddKY), qui fait des installations machines mobiles, ludiques, qui bougent avec le courant de l'eau, avec la force humaine, avec le vent, qui s'activent avec les énergies qui existent (bien 
+
+
 ***
 
 ## Origine et conséquences : La solitude
