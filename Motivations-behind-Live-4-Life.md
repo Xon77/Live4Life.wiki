@@ -52,6 +52,8 @@ According to Jacques T. Godbout, “**the work of art is a gift because the gift
 
 **My tool and technology practice aims to focus not just on what is created and entertainment, but on the how and how the work is done through code sharing and future training workshops or participative performance installations.**
 
+By sharing this code, the aim was to: “make the mechanism visible so that people can understand how it works and get hold of it, so that we can rediscover the common good”, in a similar vein to [Feda Werdak](https://www.youtube.com/watch?v=dfAqGN_ddKY), who makes playful, mobile machine installations that move with the current of the water, with human power, with the wind, that are activated by the energies that exist.
+
 ***
 
 ## Origin and consequences : Loneliness
