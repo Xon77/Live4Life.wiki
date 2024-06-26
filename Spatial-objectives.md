@@ -8,6 +8,11 @@ Here, we propose a distinction between continuous input-based spatialisation vs 
 
 2. By **finite event-based spatialisation, we mean that the user selects (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as _Live 4 Life_ or Sound Particles). According to my experience, **it tends to create more complex and confusing spatialisation.**
 
+<img width="1227" alt="Capture d’écran, le 2024-06-26 à 10 09 35" src="https://github.com/Xon77/Live4Life/assets/1010040/43c3e2f1-e16d-4b04-b119-910aab714689">
+<img width="1227" alt="Capture d’écran, le 2024-06-26 à 10 09 55" src="https://github.com/Xon77/Live4Life/assets/1010040/0dcaefee-de81-4e64-8d39-486fe97a3bbf">
+<img width="1227" alt="Capture d’écran, le 2024-06-26 à 10 10 39" src="https://github.com/Xon77/Live4Life/assets/1010040/a7dd4ab6-555d-4912-bab7-90f21769e6a3">
+<img width="1227" alt="Capture d’écran, le 2024-06-26 à 10 10 59" src="https://github.com/Xon77/Live4Life/assets/1010040/5f4cfd37-3e3a-4ecc-983a-6332216273ff">
+
 ***
 
 # **A way to mix different spatialisation concepts and paradigms**
