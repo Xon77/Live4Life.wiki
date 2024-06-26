@@ -6,9 +6,10 @@ Here, we propose a distinction between continuous input-based spatialisation vs 
 
 1. By **continuous input-based spatialisation, we mean that the user selects the position or trajectory of each continuous input** (like in most spatialisation plugins such as Ircam Spat). According to my experience, **it tends to create more simple and clear spatialisation.**
 
+<img width="1837" alt="Capture d’écran, le 2024-06-26 à 10 29 45" src="https://github.com/Xon77/Live4Life/assets/1010040/05ac1954-dc50-4b56-9cee-ec0d44c388b3">
+
 2. By **finite event-based spatialisation, we mean that the user selects (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as _Live 4 Life_ or Sound Particles). According to my experience, **it tends to create more complex and confusing spatialisation.**
 
-<img width="1837" alt="Capture d’écran, le 2024-06-26 à 10 29 45" src="https://github.com/Xon77/Live4Life/assets/1010040/05ac1954-dc50-4b56-9cee-ec0d44c388b3">
 <img width="1839" alt="Capture d’écran, le 2024-06-26 à 10 30 14" src="https://github.com/Xon77/Live4Life/assets/1010040/610cc80d-d054-4c16-8d88-eb7f6b79620b">
 <img width="1839" alt="Capture d’écran, le 2024-06-26 à 10 30 37" src="https://github.com/Xon77/Live4Life/assets/1010040/ddeceae3-9b3c-4795-8912-6fe3ca8ae300">
 <img width="1839" alt="Capture d’écran, le 2024-06-26 à 10 30 55" src="https://github.com/Xon77/Live4Life/assets/1010040/4a4dbb4c-6026-4a91-8eed-f7055035481d">
