@@ -8,10 +8,13 @@ Here, we propose a distinction between continuous input-based spatialisation vs 
 
 2. By **finite event-based spatialisation, we mean that the user selects (among a pre-defined library) the position and trajectory for several layers of events with different times of beginning and durations** (like in some creation systems allowing to control both time and space of events, such as _Live 4 Life_ or Sound Particles). According to my experience, **it tends to create more complex and confusing spatialisation.**
 
-<img width="1227" alt="Capture d’écran, le 2024-06-26 à 10 09 35" src="https://github.com/Xon77/Live4Life/assets/1010040/43c3e2f1-e16d-4b04-b119-910aab714689">
-<img width="1227" alt="Capture d’écran, le 2024-06-26 à 10 09 55" src="https://github.com/Xon77/Live4Life/assets/1010040/0dcaefee-de81-4e64-8d39-486fe97a3bbf">
-<img width="1227" alt="Capture d’écran, le 2024-06-26 à 10 10 39" src="https://github.com/Xon77/Live4Life/assets/1010040/a7dd4ab6-555d-4912-bab7-90f21769e6a3">
-<img width="1227" alt="Capture d’écran, le 2024-06-26 à 10 10 59" src="https://github.com/Xon77/Live4Life/assets/1010040/5f4cfd37-3e3a-4ecc-983a-6332216273ff">
+<img width="1837" alt="Capture d’écran, le 2024-06-26 à 10 29 45" src="https://github.com/Xon77/Live4Life/assets/1010040/05ac1954-dc50-4b56-9cee-ec0d44c388b3">
+<img width="1839" alt="Capture d’écran, le 2024-06-26 à 10 30 14" src="https://github.com/Xon77/Live4Life/assets/1010040/610cc80d-d054-4c16-8d88-eb7f6b79620b">
+<img width="1839" alt="Capture d’écran, le 2024-06-26 à 10 30 37" src="https://github.com/Xon77/Live4Life/assets/1010040/ddeceae3-9b3c-4795-8912-6fe3ca8ae300">
+<img width="1839" alt="Capture d’écran, le 2024-06-26 à 10 30 55" src="https://github.com/Xon77/Live4Life/assets/1010040/4a4dbb4c-6026-4a91-8eed-f7055035481d">
+<img width="1839" alt="Capture d’écran, le 2024-06-26 à 10 31 23" src="https://github.com/Xon77/Live4Life/assets/1010040/ed449d13-856c-4486-952c-27ffdc258999">
+<img width="1839" alt="Capture d’écran, le 2024-06-26 à 10 31 58" src="https://github.com/Xon77/Live4Life/assets/1010040/c369c408-9571-4f7d-a15f-f74fc4037622">
+
 
 ***
 
