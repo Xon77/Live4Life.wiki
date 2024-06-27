@@ -10,7 +10,7 @@ The code in [Processing](https://processing.org/download), which is available in
 
 In order for the sound data in SuperCollider to be transmitted via OSC in Processing :
 1. The `~visualizeProcessing` variable must be equal to 1 in the [`_0_Init_Live4Life.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Live4Life.scd#L20) file. It is therefore necessary to evaluate the line after changing the variable to 1. See [the start of the installation process in the ReadMe](https://github.com/Xon77/Live4Life#installation) for information on how to evaluate a command line in SuperCollider.
-2. The [`_3_Init_Pattern_182.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd) file must be evaluated, either by selecting the whole file or simply with [this line in the `_0_Init_Live4Life.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Live4Life.scd#L156) file. If this line has already been evaluated, stop the execution of certain language functions via Stop in the Language menu or the keyboard shortcut Control (on Windows) / Command (on Mac) + . and re-evaluate the [`_3_Init_Pattern_182.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd) file as indicated above.
+2. The [`_3_Init_Pattern_185.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_185.scd) file must be evaluated, either by selecting the whole file or simply with [this line in the `_0_Init_Live4Life.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_0_Init_Live4Life.scd#L156) file. If this line has already been evaluated, stop the execution of certain language functions via Stop in the Language menu or the keyboard shortcut Control (on Windows) / Command (on Mac) + . and re-evaluate the [`_3_Init_Pattern_185.scd`](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_185.scd) file as indicated above.
 
 # 2. Details of sound data generated from SuperCollider and transmitted via OSC to Processing
 
@@ -19,9 +19,9 @@ Broadly speaking, two types of sound information are transmitted to Processing:
 ## 2.1. High-level information :
 
 1. on each of the sound events (controlled by the GUI) coming from the language, such as : 
-- [the track number](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4817) or sequence number, 
-- [the duration of the event](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4815), 
-- [the number of the type of synthesis used](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4817), 
+- [the track number](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_185.scd#L4817) or sequence number, 
+- [the duration of the event](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_185.scd#L4815), 
+- [the number of the type of synthesis used](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_185.scd#L4817), 
 - [the amplitude](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4819), 
 - [the type of volume envelope](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4820) (percussive, Gaussian, etc.), 
 - [the playback speed or frequency](https://github.com/Xon77/Live4Life/blob/main/L4L_Project/_3_Init_Pattern_182.scd#L4821-L4822), 
