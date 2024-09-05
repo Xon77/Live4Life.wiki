@@ -29,7 +29,7 @@
   * [Visual realtime representation in](https://github.com/Xon77/Live4Life/wiki/Visual-realtime-representation-in)
     * [Processing](https://github.com/Xon77/Live4Life/wiki/Processing)
 
-### **Version française (à venir)**
+### **Version française (partielle)**
 * [Relation à l'outil](https://github.com/Xon77/Live4Life/wiki/Relation-à-l'outil)
 * [Motivations derrière _Live 4 Life_](https://github.com/Xon77/Live4Life/wiki/Motivations-derrière-Live-4-Life)
   * [Contexte et questions personnels](https://github.com/Xon77/Live4Life/wiki/Contexte-et-questions-personnels)
