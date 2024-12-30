@@ -23,4 +23,6 @@ The **spatial performance tool** ***Live 4 Life*** aims to simplify the creation
 
 # **Why is this project unconventional in terms of development with SuperCollider ?**
 
-to come
+This "maximalist" goes against the rules that some professional developers, like [Nathan Ho](https://nathan.ho.name/posts/supercollider-beginner-advice/), would advise for beginners, such as:
+- Don’t install tons of quarks or third-party plugins
+- Don’t build ambitious software projects in SC
