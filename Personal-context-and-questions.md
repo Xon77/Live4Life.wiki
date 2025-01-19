@@ -10,7 +10,7 @@ So I currently no longer wish to “interact” with people who use and promote 
 
 # Why did I cut off the contacts with some people at the University of Montréal ?
 
-I would first like to thank my former research director, Robert Normandeau, who supported and helped me as best he could during my research at the University of Montréal.
+First, I would like to thank my former research director, Robert Normandeau, who supported and helped me as best he could during my research at the University of Montréal.
 
 However, after more than ten years of work and research on my spatial performance tool, the frustration stemming from the low opportunities to play in concert (due to multiple reasons, partly to myself, to the low recognition of the spatialised improvisation in the electroacoustic environment, which prefers finished compositions, so as not to take risks, and for simplicity in relation to the lack of prior preparation time in concert to adapt an improvisation) and finally, a pandemic leading to my defense for my doctorate on spatial improvisation via Zoom (which is ironic), I could not accept certain comments and insinuations from a member of the jury of the University of Montréal on my thesis, which I did not consider to be benevolent, constructive and which were likely to diminish my [power to act (reference to Spinoza, p. 7)](https://www.webdeleuze.com/docs/spinoza/fr/1978_00_02.pdf), even momentarily, especially since I never had technical assistance during my studies (exclusively from the [SuperCollider online community](https://scsynth.org)). It was the straw (too much) that broke the camel's back (in overall frustration).
 
