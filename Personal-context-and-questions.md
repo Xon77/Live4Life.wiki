@@ -384,3 +384,11 @@ Attempt at a momentary response : My personal beyond is mainly in the intimate, 
 “**Life is bearable only if we introduce into it not utopia, but poetry, that is, intensity, celebration, joy, communion, happiness and love.**“
 
 Momentary thought : Maybe I've been looking too hard for utopia, for more justice in an unbalanced world, instead of focusing on joy, even if the world and life are unjust, in essence, and accepting them as they are, without expectation. Can I find a balance, where I continue my utopia in a vision of illusory world change and persist in being happy in an unbalanced world of solitudes ?
+
+***
+
+16. From an interview with Paul Newman :
+
+“**Well, I figure out, i've pretty Much had more than i ever bargained for. I mean, my aspirations as a young man did not emcompass anything like this. So, i could tune out tomorrow and feel that i've had a life that's probably richer and better and more fun and had a kind of thickness that I would Never have anticipated as a youngster.**“
+
+Momentary thought and question : I'd love to be able to say the same thing to myself at the end of my life and even now. But the more time passes, the less I feel able to say it. My dreams of love as a little boy were probably too big. It's true that not everyone can have the life of Paul Newman, who at just 40 years of age already had 6 children, was a world-famous movie star and was making his dreams come true. The other day, I met a man, maybe 10 years older than me, who had been married for 28 years to his love. Although it hasn't been easy, I think it's beautiful to have a shoulder or a chest in winter that lasts that long. I also told him that it's unlikely to happen to me, as I'm probably too old to live through such an experience. Time may have passed, and is passing without my sweetheart by my side. Even if I think I've just met her, life is forcing distance on me today. What remains of a distant love, where the person is never physically there ? That's probably why I'm not interested in the virtual world. I'm probably too much in need of a truly physical, present world.
