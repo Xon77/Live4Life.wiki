@@ -42,6 +42,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 “...I share her silence, for I, too, no longer have my heart in my mouth.“ _Jean-Luc Godard_
 
+“...Indifference, Indifference, not as contempt for the world, on the contrary, not as disinterest in the world, on the contrary. Indifference as concentration. Concentration solely on what pleases your heart. What pleases your heart ?“ _Wajdi Mouawad_
+
 ## - Love
 
 ”**Love does not want duration; It wants the instant and eternity.**” _Friedrich Nietzsche_
