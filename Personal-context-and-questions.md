@@ -52,7 +52,7 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ”**I believe that love always goes hand in hand with love, you can't love on your own, I don't believe in that, I don't believe in desperate loves that we experience alone. He loved me so much that I had to love him, he wanted me so much that I had to want him. It's not possible to love someone who doesn't like you at all, who totally annoys you, I don't believe in that.**” _Marguerite Duras_ in _The Material Life_
 
-”**Remember not to ne angry. Remember when we fell in love. Remember what made me want to love her. Remember her expression, intimidated, her smile, red with pleasure, just from looking at me. If people remembered, they'd never leave each other.** (It's beautiful, even if it's a little sappy.)” from the québec movie _You will remember me_
+”**Remember not to be angry with her. Remember when we fell in love. Remember what made me want to love her. Remember her expression, intimidated, her smile, red with pleasure, just from looking at me. If people remembered, they'd never leave each other.** (It's beautiful, even if it's a little sappy.)” from the québec movie _You will remember me_
 
 ”**He who misses out on the most beautiful story of his life will only be as old as his regrets, and all the sighs in the world won't be able to lull his soul to sleep.**” _Yasmina Khadra_ in _What the Day Owes to the Night_
 
