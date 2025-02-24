@@ -72,6 +72,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ”Am I a pessimist ? No, I believe that biological, animal strength is superior to lucidity. Action prevails over reflection, which generates anxiety.” _Claude Sautet_
 
+”I do not accept any cheap optimism. When somebody tries to convince me that in spite all of the problems there is a light at the end of the tunnel. My instant reply is yes and it's probably another train coming towards us.” _Slavoj Zizk_
+
 ## - Life, death and art
 
 ”We have to see ourselves as fertile land to be cultivated. If we don't, we rot like a cow that we don't milk. Everything we don't exploit in ourselves dies, spoiled.” _Patricia Highsmith_
