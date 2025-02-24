@@ -84,6 +84,8 @@ Je pense que presque tout le monde a des attentes au travail, dans son mariage o
 
 « **Suis je pessimiste ? Non, je crois que la force biologique, animale, est supérieure à celle de la lucidité. L'action prévaut sur la réflexion, génératrice d'anxiété.** » _Claude Sautet_
 
+« Je n'accepte pas l'optimisme bon marché. Lorsque quelqu'un essaie de me convaincre qu'en dépit de tous les problèmes, il y a une lumière au bout du tunnel. Ma réponse immédiate est oui et c'est probablement un autre train qui vient vers nous. » _Slavoj Zizk_
+
 ## - la vie, la mort et l'art
 
 « On doit se percevoir comme une terre fertile à cultiver. Si on ne le fait pas, on pourrit comme une vache qu'on ne trait pas. Tout ce qu'on n'exploite pas en soi meurt, gâché. » _Patricia Highsmith_
