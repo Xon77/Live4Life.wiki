@@ -48,6 +48,8 @@ Ma vision, philosophie ou croyance sont à modérer évidemment et le temps et l
 
 « ... Je partage son silence, car moi aussi, je n’ai plus mon coeur dans ma bouche. » _Jean-Luc Godard_
 
+« ... Indifférence, Indifférence, non pas comme mépris du monde, au contraire, non pas comme désintérêt du monde, au contraire. Indifférence comme concentration. Concentration uniquement à ce qui plaît à ton coeur. Qu'est ce qui plaît à ton coeur ? » _Wajdi Mouawad_
+
 ## - l'amour
 
 « **L'amour ne veut pas la durée; il veut l'instant et l'éternité.** » _Friedrich Nietzsche_
