@@ -60,6 +60,8 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ”**Sex should be a religion. I have no other.** [...] **I made an hour last an eternity.**” _Patricia Highsmith_
 
+”**If the love of humanity is powerless to make the hour of liberation sound on the fraternitary clock – the hour when crime will longer have a place – indignation will see to it. Hate is pure as steel, sharp as an ax; and if love is fruitless, long live hate !.**” from Last thought by _louise Michel_
+
 ## - Utopy, hope and belief
 
 ”**And even if nothing were to turn out the way we'd hoped, that wouldn't change our hopes. Hopes would remain, utopia would be necessary, not as an illusion or a mirage, but as the very condition of our existence. For if we were to lose hope in a better world, in a fairer society, in a brighter tomorrow, then we would also lose the meaning of our commitment, the strength of our resistance and the impetus of our creativity. Utopia, far from being a pipe dream, is the driving force that keeps us imagining, dreaming and fighting for a future where freedom, equality and fraternity are not just empty words, but tangible realities. So, even if nothing turns out as we had hoped, our hopes will remain, eternal and indispensable, carrying with them the promise of a better world, a world to come where dreams become reality.**” _Jean-Luc Godard_
