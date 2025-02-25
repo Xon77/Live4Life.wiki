@@ -68,6 +68,8 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 « **Le sexe devrait être une religion. Je n'en ai pas d'autre.** [...] **J'ai fait duré une heure une éternité.** » _Patricia Highsmith_
 
+« **Si l'amour de l'humanité est impuissant à faire sonner l'heure libératrice à l'Horloge fraternitaire -- heure où le crime n'aura plus de place -- l'indignation s'en chargera. La haine est pure comme l'acier, forte comme la hache ; et si l'amour est stérile, vive la haine !**» de Pensée Dernière par _louise Michel_
+
 ## - l'utopie, l'espoir et la croyance
 
 « **Et même si rien ne devait être comme nous l’avions espéré, cela ne changerait rien à nos espérances. Les espérances resteraient, l’utopie serait nécessaire, non pas comme une illusion ou un mirage, mais comme la condition même de notre existence. Car si nous perdions l’espoir en un monde meilleur, en une société plus juste, en des lendemains plus lumineux, alors nous perdrions également le sens de notre engagement, la force de notre résistance et l’élan de notre créativité. L’utopie, loin d’être une chimère, est le moteur qui nous pousse à continuer d’imaginer, de rêver et de lutter pour un avenir où la liberté, l’égalité et la fraternité ne seraient pas de vains mots, mais des réalités tangibles. Ainsi, même si rien ne devait être comme nous l’avions espéré, nos espérances demeureraient, éternelles et indispensables, portant en elles la promesse d’un monde meilleur, d’un monde à venir où les rêves deviendraient réalité.** » _Jean-Luc Godard_
