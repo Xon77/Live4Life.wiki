@@ -68,7 +68,7 @@ Ce n'est pas possible d'aimer quelqu'un à qui vous ne plaisez pas du tout, que 
 
 « **Le sexe devrait être une religion. Je n'en ai pas d'autre.** [...] **J'ai fait duré une heure une éternité.** » _Patricia Highsmith_
 
-« **Si l'amour de l'humanité est impuissant à faire sonner l'heure libératrice à l'Horloge fraternitaire -- heure où le crime n'aura plus de place -- l'indignation s'en chargera. La haine est pure comme l'acier, forte comme la hache ; et si l'amour est stérile, vive la haine !**» de Pensée Dernière par _louise Michel_
+« **Si l'amour de l'humanité est impuissant à faire sonner l'heure libératrice à l'Horloge fraternitaire -- heure où le crime n'aura plus de place -- l'indignation s'en chargera. La haine est pure comme l'acier, forte comme la hache ; et si l'amour est stérile, vive la haine !**» de Pensée Dernière par _Louise Michel_
 
 ## - l'utopie, l'espoir et la croyance
 
