@@ -60,7 +60,7 @@ My vision, philosophy or belief are obviously to be moderated and time and life 
 
 ”**Sex should be a religion. I have no other.** [...] **I made an hour last an eternity.**” _Patricia Highsmith_
 
-”**If the love of humanity is powerless to make the hour of liberation sound on the fraternitary clock – the hour when crime will longer have a place – indignation will see to it. Hate is pure as steel, sharp as an ax; and if love is fruitless, long live hate !.**” from Last thought by _louise Michel_
+”**If the love of humanity is powerless to make the hour of liberation sound on the fraternitary clock – the hour when crime will longer have a place – indignation will see to it. Hate is pure as steel, sharp as an ax; and if love is fruitless, long live hate !.**” from Last thought by _Louise Michel_
 
 ## - Utopy, hope and belief
 
